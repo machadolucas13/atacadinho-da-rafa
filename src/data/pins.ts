@@ -16,6 +16,311 @@ export interface Pin {
 
 export const pins: Pin[] = [
   {
+    "id": "pin-achados-de-celulares-shopee",
+    "slug": "achados-de-celulares-shopee",
+    "locale": "pt",
+    "titulo": "56 ofertas de celulares na Shopee para comparar por preço",
+    "descricao": "Do iPhone XR recondicionado de R$ 652,28 ao Moto G17 de 128 GB por R$ 759,00, veja os anúncios em ordem de preço inicial. O Galaxy A17 aparece em versões 4G e 5G, e há opções de iPhone de vitrine, usados e anunciados como lacrados.",
+    "imagem": "/assets/images/capa-achados-celulares.webp",
+    "destaque": true,
+    "categoriaId": "tecnologia",
+    "publicadoEm": "2026-11-30",
+    "tags": [
+      "celulares",
+      "smartphones",
+      "Motorola",
+      "Samsung",
+      "iPhone",
+      "POCO",
+      "Redmi"
+    ],
+    "dicaUso": "Preços, versões e condições são os informados pelos vendedores. Se o anúncio reúne vários modelos, selecione o aparelho e a capacidade antes de comparar o preço. RAM Boost inclui memória virtual. Em aparelhos de vitrine, usados ou recondicionados, confira a saúde da bateria, as fotos da unidade e a garantia. Os links são de afiliado e os valores podem mudar.",
+    "links": [
+      {
+        "nome": "iPhone XR recondicionado • 64 GB, preto, anunciado em bom estado",
+        "preco": "R$ 652,28",
+        "url": "https://s.shopee.com.br/3VmE59VD1M"
+      },
+      {
+        "nome": "Motorola Moto G17 4G roxo • 128 GB, 4 GB de RAM, selfie de 32 MP e bateria de 5.200 mAh",
+        "preco": "R$ 759,00",
+        "url": "https://s.shopee.com.br/9fMrPYzcGm"
+      },
+      {
+        "nome": "Samsung Galaxy A07 • 128 GB, 4 GB de RAM, opções em preto, verde ou violeta",
+        "preco": "R$ 791,19",
+        "url": "https://s.shopee.com.br/1W19h6zNia"
+      },
+      {
+        "nome": "POCO C71 global • 64 ou 128 GB, dual SIM",
+        "preco": "R$ 864,71",
+        "url": "https://s.shopee.com.br/AAJ80rxA3d"
+      },
+      {
+        "nome": "Motorola Moto G06 • 128 GB, 4 GB de RAM + 8 GB de RAM Boost, bateria de 5.200 mAh",
+        "preco": "R$ 887,78",
+        "url": "https://s.shopee.com.br/1qe05IdszQ"
+      },
+      {
+        "nome": "Samsung Galaxy A07 4G preto • 128 GB, dual chip e câmera principal de 50 MP",
+        "preco": "R$ 899,00",
+        "url": "https://s.shopee.com.br/5qA8qbCX8T"
+      },
+      {
+        "nome": "Hotwav A17 Pro Max global • 256 GB, dual SIM e tela de 6,75″",
+        "preco": "R$ 899,00 a R$ 1.499,00",
+        "url": "https://s.shopee.com.br/1LhjUfu2HK"
+      },
+      {
+        "nome": "Motorola Moto G06 4G • 128 GB, 4 GB de RAM, tela de 6,9″ e câmera de 50 MP",
+        "preco": "R$ 949,00",
+        "url": "https://s.shopee.com.br/9AQaooWg66"
+      },
+      {
+        "nome": "Samsung Galaxy A17 4G azul • 128 GB, 4 GB de RAM e NFC",
+        "preco": "R$ 991,95",
+        "url": "https://s.shopee.com.br/gS2i1rJQ2"
+      },
+      {
+        "nome": "Samsung Galaxy A17 5G • 128 GB, 4 GB de RAM e tela de 6,7″",
+        "preco": "R$ 1.049,00",
+        "url": "https://s.shopee.com.br/5fqieH01s9"
+      },
+      {
+        "nome": "Redmi 14C 4G global • 256 GB, tela de 6,88″ e 120 Hz",
+        "preco": "R$ 1.069,00",
+        "url": "https://s.shopee.com.br/AUvyPRsMy5"
+      },
+      {
+        "nome": "Samsung Galaxy A17 SM-A175F/DS • 128 ou 256 GB, 4 ou 8 GB de RAM",
+        "preco": "R$ 1.099,90 a R$ 1.499,00",
+        "url": "https://s.shopee.com.br/LpCIYrVjQ"
+      },
+      {
+        "nome": "Motorola Moto G17 4G rosa • 128 GB, tela FHD+ de 6,7″ e 12 GB anunciados com RAM Boost",
+        "preco": "R$ 1.199,00",
+        "url": "https://s.shopee.com.br/7fbn266n6j"
+      },
+      {
+        "nome": "Samsung Galaxy A17 5G • 128 GB, 4 GB de RAM e tela de 6,7″",
+        "preco": "R$ 1.199,00",
+        "url": "https://s.shopee.com.br/9AQaotDP3S"
+      },
+      {
+        "nome": "Samsung Galaxy S21 FE • 128 GB, 6 GB de RAM e tela de 6,4″",
+        "preco": "R$ 1.221,76",
+        "url": "https://s.shopee.com.br/8AY3eA2fsa"
+      },
+      {
+        "nome": "Cubot KingKong ES preto e laranja • 128 GB",
+        "preco": "R$ 1.230,00",
+        "url": "https://s.shopee.com.br/6q2g2gFWU4"
+      },
+      {
+        "nome": "POCO C85 4G global • tela de 6,9″ e 120 Hz, NFC e bateria anunciada de 6.000 mAh",
+        "preco": "R$ 1.299,00 a R$ 1.700,00",
+        "url": "https://s.shopee.com.br/80EdQlUmFU"
+      },
+      {
+        "nome": "BML “Galaxy S26 Ultra” • 512 GB segundo o anúncio",
+        "preco": "R$ 1.311,00",
+        "url": "https://s.shopee.com.br/9zzhoMT6MS",
+        "dica": "O vendedor identifica a marca como BML. A origem Samsung não foi confirmada."
+      },
+      {
+        "nome": "BML “Galaxy S26 Ultra” • 512 GB segundo o anúncio",
+        "preco": "R$ 1.311,00",
+        "url": "https://s.shopee.com.br/AAJ81l5Om1",
+        "dica": "O vendedor identifica a marca como BML. A origem Samsung não foi confirmada."
+      },
+      {
+        "nome": "Samsung Galaxy A36 5G • 128 GB, 6 GB de RAM e tela de 6,7″",
+        "preco": "R$ 1.449,00",
+        "url": "https://s.shopee.com.br/9V3RDi6spD"
+      },
+      {
+        "nome": "Motorola Moto G17 4G roxo • 256 GB, tela FHD+ de 6,7″ e 12 GB anunciados com RAM Boost",
+        "preco": "R$ 1.449,99",
+        "url": "https://s.shopee.com.br/114t5gE8vf"
+      },
+      {
+        "nome": "iPhone 11 de vitrine • 128 GB",
+        "preco": "R$ 1.468,23",
+        "url": "https://s.shopee.com.br/AUvyPprPBs"
+      },
+      {
+        "nome": "Samsung Galaxy A17 5G cinza • 256 GB e 8 GB de RAM",
+        "preco": "R$ 1.606,90",
+        "url": "https://s.shopee.com.br/6VPpeDzYMU"
+      },
+      {
+        "nome": "iPhone 12 de vitrine • 128 GB, com garantia anunciada",
+        "preco": "R$ 1.660,51",
+        "url": "https://s.shopee.com.br/60TZ3WR0HJ"
+      },
+      {
+        "nome": "Samsung Galaxy S22 • 128 GB, 8 GB de RAM e tela de 6,1″",
+        "preco": "R$ 1.660,51",
+        "url": "https://s.shopee.com.br/8fUKEyYKPK"
+      },
+      {
+        "nome": "HONOR Magic7 Lite 5G • 256 GB, 12 GB de RAM, tela de 120 Hz e câmera de 108 MP",
+        "preco": "R$ 1.712,17",
+        "url": "https://s.shopee.com.br/2LaGhV5BZa"
+      },
+      {
+        "nome": "Samsung Galaxy A57 5G cinza • 128 GB e tela Super AMOLED",
+        "preco": "R$ 1.747,91",
+        "url": "https://s.shopee.com.br/8pnkR4lKcL"
+      },
+      {
+        "nome": "Samsung Galaxy A57 5G • 8 GB de RAM, câmera tripla e selfie de 12 MP",
+        "preco": "R$ 1.998,89 a R$ 2.443,00",
+        "url": "https://s.shopee.com.br/9Kk113C8rR"
+      },
+      {
+        "nome": "Samsung Galaxy Note20 Ultra 5G recondicionado • 256 GB, 12 GB de RAM, Mystic Black",
+        "preco": "R$ 2.023,08",
+        "url": "https://s.shopee.com.br/9pgHdCJ8UO"
+      },
+      {
+        "nome": "Redmi Note 15 Pro 5G global • 256 ou 512 GB, NFC",
+        "preco": "R$ 2.032,28",
+        "url": "https://s.shopee.com.br/1qe05hY7P9"
+      },
+      {
+        "nome": "iPhone 13, 13 Pro ou 13 Pro Max • 128 GB",
+        "preco": "R$ 2.059,88",
+        "url": "https://s.shopee.com.br/8fUKEEzmHm"
+      },
+      {
+        "nome": "iPhone 13 5G de vitrine • 128 ou 256 GB",
+        "preco": "R$ 2.059,88",
+        "url": "https://s.shopee.com.br/30pxU6VbIi"
+      },
+      {
+        "nome": "Samsung Galaxy A57 5G azul-escuro • 128 GB, NFC e câmera de 50 MP com OIS",
+        "preco": "R$ 2.115,08",
+        "url": "https://s.shopee.com.br/1gKZtxG98O"
+      },
+      {
+        "nome": "iPhone 14, 14 Pro ou 14 Pro Max de vitrine • 128 ou 256 GB",
+        "preco": "R$ 2.244,71",
+        "url": "https://s.shopee.com.br/2LaGglfi5X"
+      },
+      {
+        "nome": "iPhone 14, 14 Pro ou 14 Pro Max de vitrine • 128 ou 256 GB, com NF e garantia anunciadas",
+        "preco": "R$ 2.253,91",
+        "url": "https://s.shopee.com.br/8pnkQdjNn7"
+      },
+      {
+        "nome": "iPhone 14, 14 Pro ou 14 Pro Max de vitrine • 128 ou 256 GB, com garantia anunciada",
+        "preco": "R$ 2.299,08",
+        "url": "https://s.shopee.com.br/3VmE52u2GV"
+      },
+      {
+        "nome": "iPhone 14, 14 Pro ou 14 Pro Max de vitrine • 128 ou 256 GB",
+        "preco": "R$ 2.299,91",
+        "url": "https://s.shopee.com.br/3qP4TSxke6"
+      },
+      {
+        "nome": "iPhone 15 • 128 GB, chip A16, tela OLED de 6,1″ e 5G",
+        "preco": "R$ 3.145,48",
+        "url": "https://s.shopee.com.br/gS2hvOwDY"
+      },
+      {
+        "nome": "POCO X8 Pro 5G global • 256 ou 512 GB, NFC",
+        "preco": "R$ 3.199,00",
+        "url": "https://s.shopee.com.br/60TZ33LSlP"
+      },
+      {
+        "nome": "Samsung Galaxy S25 5G • 12 GB de RAM, câmera tripla e bateria de 4.000 mAh",
+        "preco": "R$ 3.484,76",
+        "url": "https://s.shopee.com.br/6AmzGVaDML"
+      },
+      {
+        "nome": "iPhone 15, 15 Pro ou 15 Pro Max de vitrine • 128 ou 256 GB, com nota fiscal anunciada",
+        "preco": "R$ 3.549,90 a R$ 5.479,90",
+        "url": "https://s.shopee.com.br/AAJ81FNCpJ"
+      },
+      {
+        "nome": "POCO X8 Pro Max 5G global • 256 ou 512 GB, 12 GB de RAM e bateria anunciada de 8.500 mAh",
+        "preco": "R$ 3.551,40 a R$ 3.992,40",
+        "url": "https://s.shopee.com.br/6q2g2TLFtZ"
+      },
+      {
+        "nome": "Xiaomi 17T 5G global • 256 ou 512 GB, 12 GB de RAM e NFC",
+        "preco": "R$ 3.587,08",
+        "url": "https://s.shopee.com.br/9pgHcEu5gX"
+      },
+      {
+        "nome": "iPhone 14, 14 Pro ou 14 Pro Max de vitrine • 128 ou 256 GB",
+        "preco": "R$ 3.844,68",
+        "url": "https://s.shopee.com.br/3qP4TLE76S"
+      },
+      {
+        "nome": "iPhone 14, 14 Pro ou 14 Pro Max de vitrine • 128 ou 256 GB",
+        "preco": "R$ 3.844,68",
+        "url": "https://s.shopee.com.br/1gKZto2Juu"
+      },
+      {
+        "nome": "Samsung Galaxy S25 Ultra usado • 256 GB, cinza, anunciado em excelente estado pela Trocafy",
+        "preco": "R$ 3.989,50",
+        "url": "https://s.shopee.com.br/7pvDFUrxLF"
+      },
+      {
+        "nome": "iPhone 17e 5G • 256 GB, tela de 6,1″ e câmera de 48 MP",
+        "preco": "R$ 4.302,54",
+        "url": "https://s.shopee.com.br/AUvyPvT3Ir"
+      },
+      {
+        "nome": "iPhone 17e 5G • 256 GB, tela de 6,1″ e câmera de 48 MP",
+        "preco": "R$ 4.302,54",
+        "url": "https://s.shopee.com.br/7VIMqk5akP"
+      },
+      {
+        "nome": "POCO F9 Ultra 5G • versões anunciadas de 256 GB, 512 GB e 1 TB",
+        "preco": "R$ 5.599,00 a R$ 8.549,00",
+        "url": "https://s.shopee.com.br/3LSnsDLKwA"
+      },
+      {
+        "nome": "iPhone 17 5G • 256 GB, tela de 6,3″ e 120 Hz, anunciado como novo e lacrado com NF",
+        "preco": "R$ 6.100,00",
+        "url": "https://s.shopee.com.br/5AuS4QWoQd"
+      },
+      {
+        "nome": "iPhone 17 Pro Max usado • 256 GB, prateado, anunciado em excelente estado pela Trocafy",
+        "preco": "R$ 7.537,94",
+        "url": "https://s.shopee.com.br/5VXITLbCld"
+      },
+      {
+        "nome": "iPhone 17 Pro ou 17 Pro Max • 256 GB, anunciado como novo e lacrado com NF",
+        "preco": "R$ 7.980,00",
+        "url": "https://s.shopee.com.br/50b1rr4mSi"
+      },
+      {
+        "nome": "iPhone 17 Pro ou 17 Pro Max • 256 GB, anunciado como lacrado com dual eSIM",
+        "preco": "R$ 8.499,00",
+        "url": "https://s.shopee.com.br/6L6PS64xN5"
+      },
+      {
+        "nome": "iPhone 18 Pro ou 18 Pro Max • opções anunciadas de 256 GB, 512 GB, 1 TB e 2 TB",
+        "preco": "R$ 9.099,99",
+        "url": "https://s.shopee.com.br/3g5eHVFouu"
+      },
+      {
+        "nome": "iPhone 18 Pro ou 18 Pro Max • 256 ou 512 GB, com nota fiscal anunciada",
+        "preco": "R$ 9.629,00",
+        "url": "https://s.shopee.com.br/4LLL4P46cq"
+      },
+      {
+        "nome": "iPhone 18 Pro ou 18 Pro Max • 256 ou 512 GB, anunciado como lacrado com garantia de um ano",
+        "preco": "R$ 10.249,90",
+        "url": "https://s.shopee.com.br/6AmzFqhuK7"
+      }
+    ]
+  },
+  {
     "id": "pin-enxoval-de-bebe-shopee",
     "slug": "enxoval-de-bebe-shopee",
     "locale": "pt",
