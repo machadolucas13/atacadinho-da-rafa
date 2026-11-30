@@ -16,6 +16,1003 @@ export interface Pin {
 
 export const pins: Pin[] = [
   {
+    "id": "pin-enxoval-de-bebe-shopee",
+    "slug": "enxoval-de-bebe-shopee",
+    "locale": "pt",
+    "titulo": "Enxoval de bebê: 162 achadinhos da Shopee",
+    "descricao": "Da primeira troca de roupa ao passeio de carrinho, compare 162 ofertas por categoria. Tem saída de maternidade, enxoval em kits, itens de banho, mamadeiras, móveis e acessórios. Os preços informados vão de R$ 12,90 a R$ 1.661,48 e podem mudar conforme a variação e o vendedor.",
+    "imagem": "/assets/images/capa-enxoval-bebe.webp",
+    "destaque": true,
+    "categoriaId": "ofertas",
+    "publicadoEm": "2026-11-29",
+    "tags": [
+      "Maternidade",
+      "Roupinhas",
+      "Banho",
+      "Higiene",
+      "Alimentação",
+      "Chupetas e mordedores",
+      "Quarto",
+      "Passeio",
+      "Brincadeiras e descanso"
+    ],
+    "dicaUso": "Nos kits de roupa, divida o preço pela quantidade de peças e confira a tabela de medidas. Nas toalhas, compare as dimensões. Para os carrinhos, veja o tamanho fechado e se o preço inclui bebê conforto e base. Os links são de afiliado. Confira a variação, o frete e o valor final na Shopee.",
+    "links": [
+      {
+        "nome": "Saída de maternidade Urso Príncipe RN em algodão, 6 peças",
+        "preco": "R$ 136,84",
+        "url": "https://s.shopee.com.br/7VIMEdiuQN",
+        "dica": "Maternidade"
+      },
+      {
+        "nome": "Touca RN personalizada com nome",
+        "preco": "R$ 35,01",
+        "url": "https://s.shopee.com.br/qlSIPYHbF",
+        "dica": "Maternidade"
+      },
+      {
+        "nome": "Saída de maternidade canelada com calça vira-pé, touca, luvas e sapatinhos, 7 peças",
+        "preco": "R$ 39,90",
+        "url": "https://s.shopee.com.br/5qA8Fm6TRI",
+        "dica": "Maternidade"
+      },
+      {
+        "nome": "Saída de maternidade Urso Príncipe RN em algodão, 6 peças",
+        "preco": "R$ 149,90",
+        "url": "https://s.shopee.com.br/7fbmRG0eg8",
+        "dica": "Maternidade"
+      },
+      {
+        "nome": "Saída de maternidade social com suspensório em azul-marinho e bege",
+        "preco": "R$ 86,24",
+        "url": "https://s.shopee.com.br/8VAtQyxW1F",
+        "dica": "Maternidade"
+      },
+      {
+        "nome": "Saída de maternidade personalizada em tricô Nossa Senhora Aparecida, 6 peças",
+        "preco": "R$ 220,84",
+        "url": "https://s.shopee.com.br/9zzhDtMt1Q",
+        "dica": "Maternidade"
+      },
+      {
+        "nome": "2 saídas de maternidade em suedine de algodão, 10 peças",
+        "preco": "R$ 232,09",
+        "url": "https://s.shopee.com.br/7VIMFJnwTI",
+        "dica": "Maternidade"
+      },
+      {
+        "nome": "Saída de maternidade personalizada com tema de time, 7 peças",
+        "preco": "R$ 270,67",
+        "url": "https://s.shopee.com.br/7Kyw35vQPQ",
+        "dica": "Maternidade"
+      },
+      {
+        "nome": "Cueiros ajustáveis de algodão tipo swaddle, opções de 2 a 4 unidades",
+        "preco": "R$ 99,61",
+        "url": "https://s.shopee.com.br/9Kk0R4bK8C",
+        "dica": "Maternidade"
+      },
+      {
+        "nome": "Saída de maternidade Sintonia Alice em plush rosê com manta",
+        "preco": "R$ 107,15",
+        "url": "https://s.shopee.com.br/1BOIl4FM5h",
+        "dica": "Maternidade"
+      },
+      {
+        "nome": "Saída de maternidade em tricô com vestido, body, mijão, manta, tiara e luva",
+        "preco": "R$ 219,90",
+        "url": "https://s.shopee.com.br/9AQaIEH6ch",
+        "dica": "Maternidade"
+      },
+      {
+        "nome": "Kit de 5 meias RN com pelúcia 3D, antiderrapante e chocalho",
+        "preco": "R$ 39,90",
+        "url": "https://s.shopee.com.br/5AuRSIfsF3",
+        "dica": "Roupinhas"
+      },
+      {
+        "nome": "Kit minimalista de bodies de manga curta e longa e calças, 12 peças (P ao GG)",
+        "preco": "R$ 145,28",
+        "url": "https://s.shopee.com.br/1W195eR0gE",
+        "dica": "Roupinhas"
+      },
+      {
+        "nome": "Enxoval RN de bodies e calças, 30 peças",
+        "preco": "R$ 130,15",
+        "url": "https://s.shopee.com.br/3VmDTMVie6",
+        "dica": "Roupinhas"
+      },
+      {
+        "nome": "Kit minimalista de bodies de manga curta e longa e calças, 12 peças (P ao GG)",
+        "preco": "R$ 126,09",
+        "url": "https://s.shopee.com.br/40iU4UkdG1",
+        "dica": "Roupinhas"
+      },
+      {
+        "nome": "Kit enxoval em algodão, 34 peças",
+        "preco": "R$ 163,08",
+        "url": "https://s.shopee.com.br/7pvCdaUPiW",
+        "dica": "Roupinhas"
+      },
+      {
+        "nome": "2 conjuntos de verão em algodão com body e short (P ao G)",
+        "preco": "R$ 41,24",
+        "url": "https://s.shopee.com.br/7pvCdc3Cz8",
+        "dica": "Roupinhas"
+      },
+      {
+        "nome": "2 conjuntos de verão para menina com body e short, 4 peças (P ao GG)",
+        "preco": "R$ 61,14",
+        "url": "https://s.shopee.com.br/4qHb47f6Vs",
+        "dica": "Roupinhas"
+      },
+      {
+        "nome": "Body de manga longa com bolso e calça jeans saruel",
+        "preco": "R$ 55,61",
+        "url": "https://s.shopee.com.br/9V3Qcj4voI",
+        "dica": "Roupinhas"
+      },
+      {
+        "nome": "Conjunto de manga curta personalizado com tema Ursinho Pooh",
+        "preco": "R$ 24,57",
+        "url": "https://s.shopee.com.br/8fUJdD7dD9",
+        "dica": "Roupinhas"
+      },
+      {
+        "nome": "Kit de bodies de manga curta e shorts de algodão para menina, 6 peças",
+        "preco": "R$ 75,16",
+        "url": "https://s.shopee.com.br/AAJ7Pznz0D",
+        "dica": "Roupinhas"
+      },
+      {
+        "nome": "Enxoval RN de bodies e calças, 30 peças",
+        "preco": "R$ 130,15",
+        "url": "https://s.shopee.com.br/907A1vCjpX",
+        "dica": "Roupinhas"
+      },
+      {
+        "nome": "Conjunto com body polo de manga longa e calça",
+        "preco": "R$ 90,19",
+        "url": "https://s.shopee.com.br/20xPh9JQsu",
+        "dica": "Roupinhas"
+      },
+      {
+        "nome": "Kit enxoval essencial neutro, 5 peças",
+        "preco": "R$ 76,01",
+        "url": "https://s.shopee.com.br/2qWWgmDpxg",
+        "dica": "Roupinhas"
+      },
+      {
+        "nome": "Conjunto rosa de verão com body e tapa-fralda de cereja, 3 peças",
+        "preco": "R$ 62,82",
+        "url": "https://s.shopee.com.br/907A2CN3c4",
+        "dica": "Roupinhas"
+      },
+      {
+        "nome": "12 pares de meias antiderrapantes para menina",
+        "preco": "R$ 26,50",
+        "url": "https://s.shopee.com.br/7VIMFWE1xh",
+        "dica": "Roupinhas"
+      },
+      {
+        "nome": "Kit enxoval em algodão, 32 peças",
+        "preco": "R$ 149,06",
+        "url": "https://s.shopee.com.br/30pwtGZ5Xy",
+        "dica": "Roupinhas"
+      },
+      {
+        "nome": "Kit para menina com bodies de manga curta e longa e mijões, 6 peças",
+        "preco": "R$ 67,90",
+        "url": "https://s.shopee.com.br/9zzhEE1Y2L",
+        "dica": "Roupinhas"
+      },
+      {
+        "nome": "Kit enxoval em algodão, 23 peças",
+        "preco": "R$ 113,05",
+        "url": "https://s.shopee.com.br/4qHb4ku4yC",
+        "dica": "Roupinhas"
+      },
+      {
+        "nome": "Body de futebol em suedine de algodão",
+        "preco": "R$ 39,90",
+        "url": "https://s.shopee.com.br/6VPp3qVG7s",
+        "dica": "Roupinhas"
+      },
+      {
+        "nome": "Saco de dormir de microfibra, 64 cm",
+        "preco": "R$ 41,40",
+        "url": "https://s.shopee.com.br/5qA8Gg5me2",
+        "dica": "Roupinhas"
+      },
+      {
+        "nome": "Kit de roupas estampadas de algodão para menina, 6 peças",
+        "preco": "R$ 47,90",
+        "url": "https://s.shopee.com.br/50b1HJe75h",
+        "dica": "Roupinhas"
+      },
+      {
+        "nome": "Enxoval básico unissex com body, calça e luvas, 15 peças",
+        "preco": "R$ 72,90",
+        "url": "https://s.shopee.com.br/5fqi4aA6S6",
+        "dica": "Roupinhas"
+      },
+      {
+        "nome": "3 bodies de manga curta e 3 shorts de algodão para menino (P ao GG)",
+        "preco": "R$ 74,90",
+        "url": "https://s.shopee.com.br/8pnjqQk2b1",
+        "dica": "Roupinhas"
+      },
+      {
+        "nome": "Kit de bodies e mijões para menina, 10 peças",
+        "preco": "R$ 67,98",
+        "url": "https://s.shopee.com.br/AKcXdDUecA",
+        "dica": "Roupinhas"
+      },
+      {
+        "nome": "Conjunto country com body de manga curta, calça e sapatinho",
+        "preco": "R$ 38,70",
+        "url": "https://s.shopee.com.br/4fyAspP5bH",
+        "dica": "Roupinhas"
+      },
+      {
+        "nome": "5 macacões estampados de verão com zíper",
+        "preco": "R$ 79,90",
+        "url": "https://s.shopee.com.br/6q2fSrOI5p",
+        "dica": "Roupinhas"
+      },
+      {
+        "nome": "Body de mêsversário Poderoso Chefinho em algodão",
+        "preco": "R$ 24,90",
+        "url": "https://s.shopee.com.br/40iU5glbeh",
+        "dica": "Roupinhas"
+      },
+      {
+        "nome": "Kit de bodies e calças em malha, 15 peças",
+        "preco": "R$ 71,89",
+        "url": "https://s.shopee.com.br/gS27a6YPS",
+        "dica": "Roupinhas"
+      },
+      {
+        "nome": "6 bodies de manga longa e 6 mijões em suedine canelado",
+        "preco": "R$ 140,14",
+        "url": "https://s.shopee.com.br/114sWDI51O",
+        "dica": "Roupinhas"
+      },
+      {
+        "nome": "Kit de enxoval com bodies e mijões, 36 peças",
+        "preco": "R$ 144,75",
+        "url": "https://s.shopee.com.br/3LSnIWM3qz",
+        "dica": "Roupinhas"
+      },
+      {
+        "nome": "Kit de bodies, calças, meias, toucas e luvas, 30 peças",
+        "preco": "R$ 142,41",
+        "url": "https://s.shopee.com.br/2BGpuOzEAI",
+        "dica": "Roupinhas"
+      },
+      {
+        "nome": "Body branco de revelação de gravidez com frase e caixa",
+        "preco": "R$ 39,90",
+        "url": "https://s.shopee.com.br/7pvCexw1CL",
+        "dica": "Roupinhas"
+      },
+      {
+        "nome": "5 bodies e 5 shorts para menina, 10 peças",
+        "preco": "R$ 109,99 a R$ 119,99",
+        "url": "https://s.shopee.com.br/7AfVtCoKit",
+        "dica": "Roupinhas"
+      },
+      {
+        "nome": "Kit de 12 meias RN para enxoval, 0 a 6 meses",
+        "preco": "R$ 19,19 a R$ 20,25",
+        "url": "https://s.shopee.com.br/114sXyzhX3",
+        "dica": "Roupinhas"
+      },
+      {
+        "nome": "Kit para menina com 6 pares de sapatinhos e 6 laços",
+        "preco": "R$ 99,69",
+        "url": "https://s.shopee.com.br/5VXHuSMCT9",
+        "dica": "Roupinhas"
+      },
+      {
+        "nome": "Enxoval cápsula minimalista boho, 18 peças",
+        "preco": "R$ 142,41",
+        "url": "https://s.shopee.com.br/6VPp6KDBZv",
+        "dica": "Roupinhas"
+      },
+      {
+        "nome": "Conjunto de 5 macacões de algodão com gola virada",
+        "preco": "R$ 77,90",
+        "url": "https://s.shopee.com.br/3g5dj8jUxx",
+        "dica": "Roupinhas"
+      },
+      {
+        "nome": "Conjunto de 3 peças em algodão com estampa de dinossauro e manga curta",
+        "preco": "R$ 69,90",
+        "url": "https://s.shopee.com.br/9V3Qfsw9Yp",
+        "dica": "Roupinhas"
+      },
+      {
+        "nome": "Toalha felpuda com capuz e orelhinhas",
+        "preco": "R$ 29,00",
+        "url": "https://s.shopee.com.br/3g5dfeIQWe",
+        "dica": "Banho"
+      },
+      {
+        "nome": "Toalha felpuda com capuz e orelhinhas, 95 × 65 cm",
+        "preco": "R$ 37,90",
+        "url": "https://s.shopee.com.br/BVlVIyWuD",
+        "dica": "Banho"
+      },
+      {
+        "nome": "10 fraldas de pano estampadas Minasrey em algodão, 60 × 60 cm",
+        "preco": "R$ 25,65",
+        "url": "https://s.shopee.com.br/8KrTEjNGer",
+        "dica": "Banho"
+      },
+      {
+        "nome": "5 fraldas de pano bordadas",
+        "preco": "R$ 78,90",
+        "url": "https://s.shopee.com.br/1qdzV5IL4K",
+        "dica": "Banho"
+      },
+      {
+        "nome": "Toalha felpuda com capuz e orelhinhas, 138 × 68 cm",
+        "preco": "R$ 39,00",
+        "url": "https://s.shopee.com.br/4LLKTkgTMO",
+        "dica": "Banho"
+      },
+      {
+        "nome": "Banheira infantil Adoleta Bebê, 20 litros",
+        "preco": "R$ 25,99",
+        "url": "https://s.shopee.com.br/5AuRV0DCA0",
+        "dica": "Banho"
+      },
+      {
+        "nome": "Banheira dobrável com almofada e termômetro",
+        "preco": "R$ 188,10",
+        "url": "https://s.shopee.com.br/9fMqrIdepK",
+        "dica": "Banho"
+      },
+      {
+        "nome": "Kit Plasútil para quarto e banho com banheira, bacia, cesto e porta-fralda",
+        "preco": "R$ 263,15",
+        "url": "https://s.shopee.com.br/7AfVtdzQPP",
+        "dica": "Banho"
+      },
+      {
+        "nome": "Kit de banho Plasútil Lúdica com banheira decorada e acessórios de urso",
+        "preco": "R$ 146,01 a R$ 308,65",
+        "url": "https://s.shopee.com.br/7VIMII1GZC",
+        "dica": "Banho"
+      },
+      {
+        "nome": "Toalha de banho infantil vestível",
+        "preco": "R$ 29,00 a R$ 36,41",
+        "url": "https://s.shopee.com.br/8AY36Js4d4",
+        "dica": "Banho"
+      },
+      {
+        "nome": "Toalha felpuda com capuz e orelhinhas, 95 × 65 cm",
+        "preco": "R$ 29,00 a R$ 37,90",
+        "url": "https://s.shopee.com.br/20xPmrPXpP",
+        "dica": "Banho"
+      },
+      {
+        "nome": "Kit Pom Pom para chá de bebê com fralda, toalhas umedecidas e sabonete de 70 g",
+        "preco": "R$ 49,80",
+        "url": "https://s.shopee.com.br/8pnjp3ihHO",
+        "dica": "Higiene"
+      },
+      {
+        "nome": "Kit de higiene com escova, pente, tesoura e cortador, 5 peças",
+        "preco": "R$ 16,99",
+        "url": "https://s.shopee.com.br/3VmDTT6Y5B",
+        "dica": "Higiene"
+      },
+      {
+        "nome": "Lenços umedecidos Fiesta, 4 baldes e 4 refis (3.200 lenços)",
+        "preco": "R$ 73,99",
+        "url": "https://s.shopee.com.br/8VAtRRPjYt",
+        "dica": "Higiene"
+      },
+      {
+        "nome": "Água de colônia Mamãe e Bebê, 100 ml",
+        "preco": "R$ 81,25",
+        "url": "https://s.shopee.com.br/5VXHsYCbKq",
+        "dica": "Higiene"
+      },
+      {
+        "nome": "Kit Bebê Orgânico de higiene com toalhinhas de boca",
+        "preco": "R$ 85,41",
+        "url": "https://s.shopee.com.br/9pgH2WrMyB",
+        "dica": "Higiene"
+      },
+      {
+        "nome": "Kit Pampers com shampoo, condicionador e sabonete (200 ml)",
+        "preco": "R$ 65,54",
+        "url": "https://s.shopee.com.br/9pgH2Xzcwz",
+        "dica": "Higiene"
+      },
+      {
+        "nome": "Kit completo Mamãe e Bebê",
+        "preco": "R$ 274,55",
+        "url": "https://s.shopee.com.br/907A35ReQ0",
+        "dica": "Higiene"
+      },
+      {
+        "nome": "Kit de higiene e cuidados do recém-nascido, 20 itens",
+        "preco": "R$ 161,46",
+        "url": "https://s.shopee.com.br/40iU5wALST",
+        "dica": "Higiene"
+      },
+      {
+        "nome": "Kit Dorah Baby com 300 toalhas umedecidas, sabonete, talco e pomada",
+        "preco": "R$ 78,90",
+        "url": "https://s.shopee.com.br/5VXHsj3pLc",
+        "dica": "Higiene"
+      },
+      {
+        "nome": "Cesta presente Granado para maternidade e chá de bebê",
+        "preco": "R$ 170,91",
+        "url": "https://s.shopee.com.br/8pnjqvFRF0",
+        "dica": "Higiene"
+      },
+      {
+        "nome": "Kit Mamãe e Bebê Relaxante com hidratante de 200 ml e colônia de 100 ml",
+        "preco": "R$ 133,17",
+        "url": "https://s.shopee.com.br/9AQaFZ4Yu5",
+        "dica": "Higiene"
+      },
+      {
+        "nome": "Kit de higiene João e Maria 6 em 1 da Cimed",
+        "preco": "R$ 113,91",
+        "url": "https://s.shopee.com.br/gS27z5K6u",
+        "dica": "Higiene"
+      },
+      {
+        "nome": "Kit de chá de bebê com fraldas Pampers, pomada e shampoo Granado Baby",
+        "preco": "R$ 118,99 a R$ 124,99",
+        "url": "https://s.shopee.com.br/4Vekk9DtQv",
+        "dica": "Higiene"
+      },
+      {
+        "nome": "Kit de higiene com bolsa, termômetro, aspirador nasal e cortador de unhas, 13 peças",
+        "preco": "R$ 40,05",
+        "url": "https://s.shopee.com.br/9pgH7KGWDw",
+        "dica": "Higiene"
+      },
+      {
+        "nome": "Kit de alimentação em silicone com talheres, babador e canudo, 8 peças",
+        "preco": "R$ 25,80",
+        "url": "https://s.shopee.com.br/114sVKV9g1",
+        "dica": "Alimentação"
+      },
+      {
+        "nome": "Babador bandana de silicone ajustável com coletor de migalhas",
+        "preco": "R$ 13,99 a R$ 39,99",
+        "url": "https://s.shopee.com.br/3VmDWCQcV3",
+        "dica": "Alimentação"
+      },
+      {
+        "nome": "Kit de prato com talher de silicone, 4 peças",
+        "preco": "R$ 29,99",
+        "url": "https://s.shopee.com.br/9pgH3vZpDS",
+        "dica": "Alimentação"
+      },
+      {
+        "nome": "Funil dispensador de leite em pó com tampa",
+        "preco": "R$ 99,05",
+        "url": "https://s.shopee.com.br/4LLKWonJkQ",
+        "dica": "Alimentação"
+      },
+      {
+        "nome": "Kit de 3 mamadeiras Easy Flow Buba",
+        "preco": "R$ 99,90",
+        "url": "https://s.shopee.com.br/2LaGAF2ezh",
+        "dica": "Alimentação"
+      },
+      {
+        "nome": "Mamadeira Philips Avent Clássica Anti-Colic rosa, 330 ml (3m+)",
+        "preco": "R$ 59,98",
+        "url": "https://s.shopee.com.br/6q2fWZ1mL6",
+        "dica": "Alimentação"
+      },
+      {
+        "nome": "3 mamadeiras Philips Avent Clássica Anticólica, 125, 260 e 330 ml",
+        "preco": "R$ 134,90",
+        "url": "https://s.shopee.com.br/9fMqtncdpB",
+        "dica": "Alimentação"
+      },
+      {
+        "nome": "Mamadeira Philips Avent Pétala 3.0 Coala, 260 ml (3 a 6 meses)",
+        "preco": "R$ 72,90",
+        "url": "https://s.shopee.com.br/2VtgMhB6ki",
+        "dica": "Alimentação"
+      },
+      {
+        "nome": "2 mamadeiras MAM Start Anticólica, 130 e 260 ml",
+        "preco": "R$ 117,98",
+        "url": "https://s.shopee.com.br/3VmDYpQuSs",
+        "dica": "Alimentação"
+      },
+      {
+        "nome": "Mamadeira MAM Easy Active com bico SkinSoft, 270 ml (2m+)",
+        "preco": "R$ 59,99",
+        "url": "https://s.shopee.com.br/9fMquBtgo4",
+        "dica": "Alimentação"
+      },
+      {
+        "nome": "Kit MAM Easy Start Gift Set com 4 mamadeiras",
+        "preco": "R$ 249,00",
+        "url": "https://s.shopee.com.br/5AuRXx1LmA",
+        "dica": "Alimentação"
+      },
+      {
+        "nome": "Pote dosador de leite em pó com colher",
+        "preco": "R$ 26,90 a R$ 46,90",
+        "url": "https://s.shopee.com.br/8pnjv3e23o",
+        "dica": "Alimentação"
+      },
+      {
+        "nome": "Esterilizador de mamadeiras para micro-ondas Buba",
+        "preco": "R$ 137,50",
+        "url": "https://s.shopee.com.br/2BGpzGiUAl",
+        "dica": "Alimentação"
+      },
+      {
+        "nome": "Aquecedor de leite e esterilizador 2 em 1 para 4 mamadeiras",
+        "preco": "R$ 149,98",
+        "url": "https://s.shopee.com.br/2VtgNvtcFZ",
+        "dica": "Alimentação"
+      },
+      {
+        "nome": "Kit com mamadeira MAM de 130 ml, chupeta MAM de 0 a 6 meses e prendedor Buba",
+        "preco": "R$ 118,91 a R$ 138,91",
+        "url": "https://s.shopee.com.br/2VtgNyasH9",
+        "dica": "Alimentação"
+      },
+      {
+        "nome": "2 chupetas Philips Avent Ultra Air Estrela e Dreams, azul e roxa (6 a 18 meses)",
+        "preco": "R$ 79,99",
+        "url": "https://s.shopee.com.br/6AmyjTwHVE",
+        "dica": "Chupetas e mordedores"
+      },
+      {
+        "nome": "2 chupetas Philips Avent Ultra Air Noturna, azul e verde (6 a 18 meses)",
+        "preco": "R$ 79,99",
+        "url": "https://s.shopee.com.br/9fMqtzpsFq",
+        "dica": "Chupetas e mordedores"
+      },
+      {
+        "nome": "Chupeta Philips Avent Ultra Air Cavalo Marinho rosa (6 a 18 meses)",
+        "preco": "R$ 54,99",
+        "url": "https://s.shopee.com.br/907A6oDSue",
+        "dica": "Chupetas e mordedores"
+      },
+      {
+        "nome": "Chupeta Philips Avent Ultra Air Dupla Decorada (6 a 18 meses)",
+        "preco": "R$ 76,90",
+        "url": "https://s.shopee.com.br/6L6OvxI0Q4",
+        "dica": "Chupetas e mordedores"
+      },
+      {
+        "nome": "2 chupetas Philips Avent Ultra Air lisas, azul e rosa (6 a 18 meses)",
+        "preco": "R$ 79,90",
+        "url": "https://s.shopee.com.br/5AuRXq8ZtH",
+        "dica": "Chupetas e mordedores"
+      },
+      {
+        "nome": "3 chupetas MAM Original Day & Night com botão que brilha no escuro (6m+)",
+        "preco": "R$ 79,90",
+        "url": "https://s.shopee.com.br/BVlanb6in",
+        "dica": "Chupetas e mordedores"
+      },
+      {
+        "nome": "2 chupetas MAM Night de silicone rosa que brilham no escuro (6m+)",
+        "preco": "R$ 63,71",
+        "url": "https://s.shopee.com.br/2qWWljHHMz",
+        "dica": "Chupetas e mordedores"
+      },
+      {
+        "nome": "2 chupetas MAM Supreme de silicone rosa (6m+)",
+        "preco": "R$ 49,90",
+        "url": "https://s.shopee.com.br/2gD6ZSPuAr",
+        "dica": "Chupetas e mordedores"
+      },
+      {
+        "nome": "Chupeta MAM Perfect Night rosa que brilha no escuro (6m+)",
+        "preco": "R$ 79,81",
+        "url": "https://s.shopee.com.br/2LaGAsi29J",
+        "dica": "Chupetas e mordedores"
+      },
+      {
+        "nome": "Chupeta MAM Original com prendedor Clip CH24322 (6m+)",
+        "preco": "R$ 119,90",
+        "url": "https://s.shopee.com.br/BVlavyH1M",
+        "dica": "Chupetas e mordedores"
+      },
+      {
+        "nome": "Chupeta MAM Original Night rosa tamanho 2 (6m+)",
+        "preco": "R$ 39,90",
+        "url": "https://s.shopee.com.br/4fyAxFBCYY",
+        "dica": "Chupetas e mordedores"
+      },
+      {
+        "nome": "Mordedor de água Tigor T. Tigre Happy Pilot",
+        "preco": "R$ 34,90",
+        "url": "https://s.shopee.com.br/4fyAxGaiN3",
+        "dica": "Chupetas e mordedores"
+      },
+      {
+        "nome": "2 chupetas MAM Night de silicone rosa que brilham no escuro (6m+)",
+        "preco": "R$ 63,71",
+        "url": "https://s.shopee.com.br/2VtgNJVIcn",
+        "dica": "Chupetas e mordedores"
+      },
+      {
+        "nome": "2 chupetas MAM Night de silicone azul que brilham no escuro (6m+)",
+        "preco": "R$ 63,71",
+        "url": "https://s.shopee.com.br/9V3QiDh65M",
+        "dica": "Chupetas e mordedores"
+      },
+      {
+        "nome": "Prendedor de chupeta e mordedor Bolofofos Pow, Angu Bebê",
+        "preco": "R$ 69,90",
+        "url": "https://s.shopee.com.br/1qdzaA5UL2",
+        "dica": "Chupetas e mordedores"
+      },
+      {
+        "nome": "Chupeta MAM Original Night com estojo para esterilização (6m+)",
+        "preco": "R$ 45,89",
+        "url": "https://s.shopee.com.br/8fUJimDOLU",
+        "dica": "Chupetas e mordedores"
+      },
+      {
+        "nome": "Alimentador de silicone porta-fruta, azul ou rosa",
+        "preco": "R$ 12,90 a R$ 34,90",
+        "url": "https://s.shopee.com.br/7VIMKf3pFb",
+        "dica": "Chupetas e mordedores"
+      },
+      {
+        "nome": "Kit de 12 peças com toalha de banho, ninho, almofada, trocador e mosquiteiro",
+        "preco": "R$ 170,05",
+        "url": "https://s.shopee.com.br/2VtgHXdB5j",
+        "dica": "Quarto"
+      },
+      {
+        "nome": "Travesseiro branco lavável Baby Dream, 30 × 40 cm",
+        "preco": "R$ 34,90",
+        "url": "https://s.shopee.com.br/4B1uGfvcH2",
+        "dica": "Quarto"
+      },
+      {
+        "nome": "Ninho redutor com zíper e travesseiro anatômico",
+        "preco": "R$ 48,99",
+        "url": "https://s.shopee.com.br/1gKZI93zwN",
+        "dica": "Quarto"
+      },
+      {
+        "nome": "Kit com manta pipoquinha de 1 m, naninha com porta-chupeta e travesseiro",
+        "preco": "R$ 55,59",
+        "url": "https://s.shopee.com.br/5AuRSauX3H",
+        "dica": "Quarto"
+      },
+      {
+        "nome": "Kit de berço Safari com almofada de amamentação, 10 peças",
+        "preco": "R$ 189,50",
+        "url": "https://s.shopee.com.br/gS26gBZlB",
+        "dica": "Quarto"
+      },
+      {
+        "nome": "Kit de berço americano rosê personalizado com nome, 9 peças",
+        "preco": "R$ 298,79",
+        "url": "https://s.shopee.com.br/2qWWgqgx0v",
+        "dica": "Quarto"
+      },
+      {
+        "nome": "Berço portátil Solara Baby com mosquiteiro e altura ajustável",
+        "preco": "R$ 475,00",
+        "url": "https://s.shopee.com.br/6q2fTKqF8z",
+        "dica": "Quarto"
+      },
+      {
+        "nome": "Berço portátil Co-Bed com 7 alturas, balanço e mosquiteiro",
+        "preco": "R$ 463,13",
+        "url": "https://s.shopee.com.br/qlSKZt1Bw",
+        "dica": "Quarto"
+      },
+      {
+        "nome": "Berço moisés com 6 níveis, balanço, mosquiteiro e cesto",
+        "preco": "R$ 471,01",
+        "url": "https://s.shopee.com.br/5VXHtD9J6b",
+        "dica": "Quarto"
+      },
+      {
+        "nome": "Cercadinho desmontável com tela, 2 × 1,5 m",
+        "preco": "R$ 650,97",
+        "url": "https://s.shopee.com.br/40iU6TaTTs",
+        "dica": "Quarto"
+      },
+      {
+        "nome": "Babá eletrônica VB603 com monitor, visão noturna, áudio e sensor de temperatura",
+        "preco": "R$ 275,31",
+        "url": "https://s.shopee.com.br/1CLL8pIYN",
+        "dica": "Quarto"
+      },
+      {
+        "nome": "Rede mosquiteira infantil portátil e dobrável",
+        "preco": "R$ 39,90",
+        "url": "https://s.shopee.com.br/5qA8HufDTt",
+        "dica": "Quarto"
+      },
+      {
+        "nome": "Jogo de quarto infantil Trevalla Multimóveis, 3 peças",
+        "preco": "R$ 699,20",
+        "url": "https://s.shopee.com.br/114sX3aKS7",
+        "dica": "Quarto"
+      },
+      {
+        "nome": "Jogo de quarto Trevalla Pom Pom com colchão",
+        "preco": "R$ 828,00",
+        "url": "https://s.shopee.com.br/1W1981ooOr",
+        "dica": "Quarto"
+      },
+      {
+        "nome": "Cercadinho de 180 × 150 cm com tapete, bolsa e argola",
+        "preco": "R$ 460,00",
+        "url": "https://s.shopee.com.br/2BGpvIlTV7",
+        "dica": "Quarto"
+      },
+      {
+        "nome": "Berço portátil com trocador, mosquiteiro, som, luz, vibração e bolsa",
+        "preco": "R$ 707,39",
+        "url": "https://s.shopee.com.br/114sXP9qKB",
+        "dica": "Quarto"
+      },
+      {
+        "nome": "Baú organizador infantil com gaveta e rodízios",
+        "preco": "R$ 280,49",
+        "url": "https://s.shopee.com.br/8VAtUE8ZvL",
+        "dica": "Quarto"
+      },
+      {
+        "nome": "Cama infantil de espuma e suede com proteção lateral, estilo montessoriano",
+        "preco": "R$ 379,62",
+        "url": "https://s.shopee.com.br/LpBlFGrVl",
+        "dica": "Quarto"
+      },
+      {
+        "nome": "Miniberço moisés em MDF com rodízios, colchão e suporte para mosquiteiro",
+        "preco": "R$ 261,25",
+        "url": "https://s.shopee.com.br/5fqi73wDui",
+        "dica": "Quarto"
+      },
+      {
+        "nome": "Guarda-roupa infantil portátil de 80 cm com fecho magnético e rodas com freio",
+        "preco": "R$ 694,05",
+        "url": "https://s.shopee.com.br/AUvxs5eejN",
+        "dica": "Quarto"
+      },
+      {
+        "nome": "Jogo de bolsas de maternidade impermeáveis, 3 peças",
+        "preco": "R$ 148,96",
+        "url": "https://s.shopee.com.br/5qA8GJAk8d",
+        "dica": "Passeio"
+      },
+      {
+        "nome": "Carrinho reversível 2 em 1 com moisés, capota ajustável e amortecedor",
+        "preco": "R$ 762,68",
+        "url": "https://s.shopee.com.br/8pnjr5TLD8",
+        "dica": "Passeio"
+      },
+      {
+        "nome": "Carrinho de passeio reversível e dobrável com moisés, até 15 kg",
+        "preco": "R$ 417,05",
+        "url": "https://s.shopee.com.br/7VIMGeu9JR",
+        "dica": "Passeio"
+      },
+      {
+        "nome": "Carrinho dobrável 2 em 1 com moisés reversível, P28/P29",
+        "preco": "R$ 517,33",
+        "url": "https://s.shopee.com.br/9Kk0S3v1Yd",
+        "dica": "Passeio"
+      },
+      {
+        "nome": "Carrinho Galzerano Ivy Black com moisés, bebê conforto e base",
+        "preco": "R$ 1.661,48",
+        "url": "https://s.shopee.com.br/5LDrgjnVxl",
+        "dica": "Passeio"
+      },
+      {
+        "nome": "Carrinho reclinável lilás com alça reversível, mosquiteiro e bolsa",
+        "preco": "R$ 464,36",
+        "url": "https://s.shopee.com.br/40iU6JrMyW",
+        "dica": "Passeio"
+      },
+      {
+        "nome": "Carrinho compacto tipo guarda-chuva para passeio e viagem",
+        "preco": "R$ 243,68",
+        "url": "https://s.shopee.com.br/30pwuVYiLb",
+        "dica": "Passeio"
+      },
+      {
+        "nome": "Canguru frontal 3 em 1 para carregar o bebê",
+        "preco": "R$ 91,12",
+        "url": "https://s.shopee.com.br/9zzhFfValP",
+        "dica": "Passeio"
+      },
+      {
+        "nome": "Carrinho 3 em 1 com amortecedor, moisés, bebê conforto e base veicular",
+        "preco": "R$ 597,08",
+        "url": "https://s.shopee.com.br/1gKZLcZwSz",
+        "dica": "Passeio"
+      },
+      {
+        "nome": "Kit de bolsas de maternidade personalizado com mala e mochila, 4 peças",
+        "preco": "R$ 267,90",
+        "url": "https://s.shopee.com.br/5qA8JP3ASh",
+        "dica": "Passeio"
+      },
+      {
+        "nome": "Kit de bolsas de maternidade personalizadas, 4 peças",
+        "preco": "R$ 267,90",
+        "url": "https://s.shopee.com.br/6L6OuSkqHj",
+        "dica": "Passeio"
+      },
+      {
+        "nome": "Bebê conforto Cosco Kids Wizz preto com base, 0 a 13 kg",
+        "preco": "R$ 505,08",
+        "url": "https://s.shopee.com.br/7pvChNSIDb",
+        "dica": "Passeio"
+      },
+      {
+        "nome": "Bebê conforto Tutti Baby Uno com redutor dupla face, 0 a 13 kg",
+        "preco": "R$ 308,66",
+        "url": "https://s.shopee.com.br/9Kk0U9di0y",
+        "dica": "Passeio"
+      },
+      {
+        "nome": "Carrinho 3 em 1 com moisés, bebê conforto, encosto de 3 posições e bandeja",
+        "preco": "R$ 873,08",
+        "url": "https://s.shopee.com.br/9Kk0UB3MLx",
+        "dica": "Passeio"
+      },
+      {
+        "nome": "Carrinho Cosco Kids Travel System Toffy Trio cinza com bebê conforto e base",
+        "preco": "R$ 1.399,00",
+        "url": "https://s.shopee.com.br/9AQaI0IMQn",
+        "dica": "Passeio"
+      },
+      {
+        "nome": "Bebê conforto Mundo Bita Styll Baby, 0 a 13 kg",
+        "preco": "R$ 269,00",
+        "url": "https://s.shopee.com.br/5fqi7brMDT",
+        "dica": "Passeio"
+      },
+      {
+        "nome": "Bebê conforto Grid Toffee Galzerano",
+        "preco": "R$ 379,99",
+        "url": "https://s.shopee.com.br/907A5l4f4y",
+        "dica": "Passeio"
+      },
+      {
+        "nome": "Espelho retrovisor interno para acompanhar a cadeirinha",
+        "preco": "R$ 54,90",
+        "url": "https://s.shopee.com.br/2LaG9XBZ92",
+        "dica": "Passeio"
+      },
+      {
+        "nome": "Jogo para bebê conforto com capa, redutor, capota e apoio de cinto",
+        "preco": "R$ 63,91 a R$ 75,90",
+        "url": "https://s.shopee.com.br/20xPl1InWT",
+        "dica": "Passeio"
+      },
+      {
+        "nome": "Carrinho 3 em 1 com moisés, bebê conforto e base veicular",
+        "preco": "R$ 1.008,00",
+        "url": "https://s.shopee.com.br/8AY36QKRsE",
+        "dica": "Passeio"
+      },
+      {
+        "nome": "Kit para bebê conforto com capa, capota, protetores de cinto, almofada e móbile",
+        "preco": "R$ 61,90",
+        "url": "https://s.shopee.com.br/3LSnLZOqE6",
+        "dica": "Passeio"
+      },
+      {
+        "nome": "Baby sling de malha em algodão",
+        "preco": "R$ 54,95",
+        "url": "https://s.shopee.com.br/LpBm8lVhJ",
+        "dica": "Passeio"
+      },
+      {
+        "nome": "Mochila de maternidade impermeável com porta-garrafas",
+        "preco": "R$ 139,00 a R$ 148,00",
+        "url": "https://s.shopee.com.br/4LLKZ1bUZC",
+        "dica": "Passeio"
+      },
+      {
+        "nome": "Mochila de maternidade com trocador, porta-mamadeira e função de berço portátil",
+        "preco": "R$ 118,00",
+        "url": "https://s.shopee.com.br/40iUATokzk",
+        "dica": "Passeio"
+      },
+      {
+        "nome": "Naninha de pano Buba",
+        "preco": "R$ 64,96",
+        "url": "https://s.shopee.com.br/70M5eYCkHu",
+        "dica": "Brincadeiras e descanso"
+      },
+      {
+        "nome": "Cadeira de descanso com balanço, música, mosquiteiro e controle remoto",
+        "preco": "R$ 379,05",
+        "url": "https://s.shopee.com.br/4VekhIEzoY",
+        "dica": "Brincadeiras e descanso"
+      },
+      {
+        "nome": "Almofada com movimento de palminhas e canções infantis",
+        "preco": "R$ 127,30",
+        "url": "https://s.shopee.com.br/qlSKbabxq",
+        "dica": "Brincadeiras e descanso"
+      },
+      {
+        "nome": "Cadeira de descanso KaBaby com balanço musical, vibração e móbile",
+        "preco": "R$ 226,01",
+        "url": "https://s.shopee.com.br/1W198Dt6kn",
+        "dica": "Brincadeiras e descanso"
+      },
+      {
+        "nome": "Tapete de atividades com piano de pedais e arco destacável",
+        "preco": "R$ 79,98",
+        "url": "https://s.shopee.com.br/9V3QfQPKTb",
+        "dica": "Brincadeiras e descanso"
+      },
+      {
+        "nome": "Móbile musical Pimpi com projeção de estrelas, giro e controle remoto",
+        "preco": "R$ 174,90",
+        "url": "https://s.shopee.com.br/1LhiwS6oJd",
+        "dica": "Brincadeiras e descanso"
+      },
+      {
+        "nome": "Tapete sensorial de água inflável",
+        "preco": "R$ 22,90 a R$ 28,90",
+        "url": "https://s.shopee.com.br/60TYV8d4ed",
+        "dica": "Brincadeiras e descanso"
+      },
+      {
+        "nome": "Sofazinho infantil multiuso tipo almofada",
+        "preco": "R$ 132,05",
+        "url": "https://s.shopee.com.br/8VAtU48M6y",
+        "dica": "Brincadeiras e descanso"
+      },
+      {
+        "nome": "Móbile musical giratório de ovelhinha bege",
+        "preco": "R$ 109,16",
+        "url": "https://s.shopee.com.br/8fUJgVZ9Nb",
+        "dica": "Brincadeiras e descanso"
+      },
+      {
+        "nome": "Cadeira de balanço 3 em 1 com brinquedos musicais e opção de cadeirinha de refeição",
+        "preco": "R$ 359,10",
+        "url": "https://s.shopee.com.br/4qHb7d1N65",
+        "dica": "Brincadeiras e descanso"
+      },
+      {
+        "nome": "Elefante de pelúcia musical interativo Peek-a-boo",
+        "preco": "R$ 79,71",
+        "url": "https://s.shopee.com.br/2VtgLUSgb9",
+        "dica": "Brincadeiras e descanso"
+      },
+      {
+        "nome": "Tapete tatame emborrachado de atividades dupla face",
+        "preco": "R$ 89,90 a R$ 129,90",
+        "url": "https://s.shopee.com.br/9fMqt29EL5",
+        "dica": "Brincadeiras e descanso"
+      }
+    ]
+  },
+  {
     "id": "pin-achadinhos-pets-cuidados-caes-gatos-2026",
     "slug": "achadinhos-pets-caes-gatos-higiene-brinquedos-shopee-2026",
     "locale": "pt",
