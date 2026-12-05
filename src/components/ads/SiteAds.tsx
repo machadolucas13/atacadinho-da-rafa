@@ -4,6 +4,29 @@ import { useEffect } from 'react';
 import { usePathname, useSearchParams } from 'next/navigation';
 import { banners, findPlacements, type Position } from './placements';
 
+const socialBar = 'https://bicea.org/14/2284ec8da1e9885b7496430b3a821b16';
+const popunder = 'https://afders.org/1/dc441b669e7dea58a238dc853f0f6952';
+
+function loadOverlay() {
+  if (document.getElementById('site-ad-overlay')) return;
+  let source = socialBar;
+  try {
+    const lastPopunder = Number(localStorage.getItem('adsterra-popunder-at') || 0);
+    if (Date.now() - lastPopunder >= 86400000 && Math.random() < 0.25) {
+      localStorage.setItem('adsterra-popunder-at', String(Date.now()));
+      source = popunder;
+    }
+  } catch {
+    // The social bar also works when browser storage is unavailable.
+  }
+  const script = document.createElement('script');
+  script.id = 'site-ad-overlay';
+  script.dataset.cfasync = 'false';
+  script.src = source;
+  script.async = true;
+  document.body.appendChild(script);
+}
+
 export default function SiteAds() {
   const path = usePathname();
   const search = useSearchParams().toString();
@@ -12,6 +35,7 @@ export default function SiteAds() {
     if (!Object.keys(banners).length || !path || !/^\/(pt|en|cupom)(\/|$)/.test(path)) return;
     const main = document.querySelector<HTMLElement>('main');
     if (!main) return;
+    loadOverlay();
     const label = path.startsWith('/en') ? 'Advertisement' : 'Publicidade';
     const mounted = new Map<Position, HTMLElement>();
     let timer = 0;
@@ -47,7 +71,7 @@ export default function SiteAds() {
         frame.height = String(unit.height);
         frame.style.cssText = 'border:0;display:block;margin:auto;max-width:100%';
         frame.sandbox.add('allow-scripts', 'allow-popups', 'allow-popups-to-escape-sandbox');
-        frame.src = unit.src;
+        frame.srcdoc = unit.html;
         slot.append(caption, frame);
         anchor.after(slot);
         mounted.set(position, slot);

@@ -1,14 +1,23 @@
 export type Position = 'start' | 'middle' | 'end';
 
 export interface Banner {
-  /** Public path to a standalone HTML document containing the approved publisher tag. */
-  src: string;
+  html: string;
   width: number;
   height: number;
 }
 
-// Add an approved in-page unit for each available position.
-export const banners: Partial<Record<Position, Banner>> = {};
+const mobileBanner: Banner = {
+  width: 320,
+  height: 50,
+  html: `<!doctype html><html><head><meta charset="utf-8"><style>body{margin:0}</style></head><body>
+<script>var atOptions = {key:'0e8e15be292f45cae99c049259a6a540',format:'iframe',height:50,width:320,params:{}};</script>
+<script data-cfasync="false" src="https://bicea.org/22/0e8e15be292f45cae99c049259a6a540"></script>
+</body></html>`,
+};
+
+export const banners: Partial<Record<Position, Banner>> = {
+  start: mobileBanner, middle: mobileBanner, end: mobileBanner,
+};
 
 export function findPlacements(main: HTMLElement, units = banners) {
   const placements = new Map<Position, Element>();
