@@ -33,356 +33,356 @@ export const pins: Pin[] = [
       "Balaclavas",
       "Áudio de capacete"
     ],
-    "dicaUso": "Vai usar o macacão por cima da roupa de trabalho? Compare suas medidas com a tabela do vendedor e confira como abrem as pernas e os punhos. Para a balaclava, observe onde ficam as costuras. No áudio, confira se você quer ouvir instruções do GPS ou conversar com a garupa e se o aparelho oferece essa função no seu modelo de capacete. Abra cada anúncio pelo link ou cole o código na busca do Mercado Livre. Os links são de afiliado.",
+    "dicaUso": "Vai usar o macacão por cima da roupa de trabalho? Compare suas medidas com a tabela do vendedor e confira como abrem as pernas e os punhos. Para a balaclava, observe onde ficam as costuras. No áudio, confira se você quer ouvir instruções do GPS ou conversar com a garupa e se o aparelho oferece essa função no seu modelo de capacete. Os preços são os exibidos nas prévias do Mercado Livre em 05/12/2026 e podem mudar conforme tamanho, cor ou promoção. Os links são de afiliado.",
     "links": [
       {
-        "nome": "Código 10AD15-YKJV",
-        "preco": "Consultar no anúncio",
+        "nome": "Capacete Moto Asx Draken Pilot Estrela Preto Lilás Rosa Preto Liso Brilhante 55/56",
+        "preco": "R$ 629,00",
         "url": "https://meli.la/2pumTqy"
       },
       {
-        "nome": "Código 10AD15-B2NZ",
-        "preco": "Consultar no anúncio",
+        "nome": "Capacete Fechado Automático New Sport Moto 788 Pro Tork Rosa New Sport Moto 788 Brilhante 57/58",
+        "preco": "R$ 134,99",
         "url": "https://meli.la/25PzFZv"
       },
       {
-        "nome": "Código 10AD15-B70R",
-        "preco": "Consultar no anúncio",
+        "nome": "Capacete Moto Pro Tork Fechado Viseira Fumê Street Promoção",
+        "preco": "R$ 174,05",
         "url": "https://meli.la/2Qa323E"
       },
       {
-        "nome": "Código 10AD15-NRS4",
-        "preco": "Consultar no anúncio",
+        "nome": "Capacete Moto Escamoteável Viseira Dupla Texx Kratos Cyber Cinza E Verde Fosco Liso Fosco 59/60",
+        "preco": "R$ 779,00",
         "url": "https://meli.la/1JAmhAj"
       },
       {
-        "nome": "Código 10AD15-5J6F",
-        "preco": "Consultar no anúncio",
+        "nome": "Capacete Fw3 Gtx Fox Grafite 57/58 Grafite Gtx Fox Grafite Brilhante 57/58",
+        "preco": "R$ 368,81",
         "url": "https://meli.la/2Mg3aPz"
       },
       {
-        "nome": "Código 10AD15-LBVZ",
-        "preco": "Consultar no anúncio",
+        "nome": "Capacete Moto Asx City Masculino Preto Fosco Óculos Interno Preto Liso Fosco 57/58",
+        "preco": "R$ 499,00",
         "url": "https://meli.la/1w7Bvf4"
       },
       {
-        "nome": "Código 10AD15-9KD3",
-        "preco": "Consultar no anúncio",
+        "nome": "Capacete Asx City Solid Preto Fosco Integral Adulto Preto Monocolor Fosco 57/58",
+        "preco": "R$ 403,34",
         "url": "https://meli.la/1RXsuUx"
       },
       {
-        "nome": "Código 10AD15-YZWJ",
-        "preco": "Consultar no anúncio",
+        "nome": "Capacete Moto Fechado Ebf New Fit Shift Preto/colores",
+        "preco": "R$ 199,60",
         "url": "https://meli.la/1pBb4Hp"
       },
       {
-        "nome": "Código 10AD15-CC2U",
-        "preco": "Consultar no anúncio",
+        "nome": "Capacete Integral ASX Solid Preto Brilhante com Viseira Fumê 60",
+        "preco": "R$ 451,53",
         "url": "https://meli.la/286bDmk"
       },
       {
-        "nome": "Código 10AD15-KG3W",
-        "preco": "Consultar no anúncio",
+        "nome": "Capacete Moto Race Tech Volt Monocolor Preto Fosco",
+        "preco": "R$ 491,18",
         "url": "https://meli.la/2kZFcFM"
       },
       {
-        "nome": "Código 10AD15-46YF",
-        "preco": "Consultar no anúncio",
+        "nome": "Capacete Com Viseira Fumê Moto Bike Bicicleta Scooter Elétrica Forro Respirável Zurbe - Preto",
+        "preco": "R$ 113,05",
         "url": "https://meli.la/2ynzqK3"
       },
       {
-        "nome": "Código 10AD15-RU9B",
-        "preco": "Consultar no anúncio",
+        "nome": "Capacete Couro Coquinho Pro Tork Custom Bike Moto Cor Preto",
+        "preco": "R$ 76,99",
         "url": "https://meli.la/2eZWBp8"
       },
       {
-        "nome": "Código 10AD15-JXCQ",
-        "preco": "Consultar no anúncio",
+        "nome": "Capacete Fechado Ebf New Fit Control Esportivo Moto Preto Azul Brilhante 59/60",
+        "preco": "R$ 193,70",
         "url": "https://meli.la/2sVbaSB"
       },
       {
-        "nome": "Código 10AD15-NHYU",
-        "preco": "Consultar no anúncio",
+        "nome": "Capacete Race Tech Hit Monocolor Preto Fosco",
+        "preco": "R$ 269,91",
         "url": "https://meli.la/1zQ8tfX"
       },
       {
-        "nome": "Código 10AD15-75S0",
-        "preco": "Consultar no anúncio",
+        "nome": "Capacete Coquinho Abs Resistente C/ Viseira Transparente Bike Ciclismo Scooter Elétrica Zurbe Preto",
+        "preco": "R$ 113,90",
         "url": "https://meli.la/2RymAmW"
       },
       {
-        "nome": "Código 10AD15-7B6Y",
-        "preco": "Consultar no anúncio",
+        "nome": "Capacete Moto Fechado Masculino E Feminino Pro Tork R8 Fosco",
+        "preco": "R$ 179,91",
         "url": "https://meli.la/2X4kaXb"
       },
       {
-        "nome": "Código 10AD15-73L3",
-        "preco": "Consultar no anúncio",
+        "nome": "Lista de recomendações do vendedor",
+        "preco": "Vários preços",
         "url": "https://meli.la/2y8onoH"
       },
       {
-        "nome": "Código 10AD15-X0UU",
-        "preco": "Consultar no anúncio",
+        "nome": "Capacete New Liberty 4 (four) Preto Fosco (58) Cap35ptf Preto Fosco Liso 57/58",
+        "preco": "R$ 99,90",
         "url": "https://meli.la/1yZWLCk"
       },
       {
-        "nome": "Código 10AD15-C2JA",
-        "preco": "Consultar no anúncio",
+        "nome": "Capacete Integral Mixs Fokker SS para Moto Preto Carbono Fosco 60",
+        "preco": "R$ 259,90",
         "url": "https://meli.la/1j64Wdo"
       },
       {
-        "nome": "Código 10AD15-F5AE",
-        "preco": "Consultar no anúncio",
+        "nome": "Capacete Fw3 Moto Aberto X Open Países",
+        "preco": "R$ 224,99",
         "url": "https://meli.la/1ptKCT5"
       },
       {
-        "nome": "Código 10AD15-BLMH",
-        "preco": "Consultar no anúncio",
+        "nome": "Capacete Escamoteável Fibra Atto Duo Monocolor Preto Fosco Preto Fosco Solid Fosco 57/58 58",
+        "preco": "R$ 529,90",
         "url": "https://meli.la/26dtm8L"
       },
       {
-        "nome": "Código 10AD15-3WR8",
-        "preco": "Consultar no anúncio",
+        "nome": "Capacete Texx Fechado Azul E Amarelo Com Viseira Fumê E Aero Azul Arcade Brilhante 57/58",
+        "preco": "R$ 299,95",
         "url": "https://meli.la/2qVqqq1"
       },
       {
-        "nome": "Código 10AD15-97M6",
-        "preco": "Consultar no anúncio",
+        "nome": "Capacete Moto Fechado Fw3 Modelo Gtx Fox Óculos Interno",
+        "preco": "R$ 489,00",
         "url": "https://meli.la/11Hxyy4"
       },
       {
-        "nome": "Código 10AD15-7E04",
-        "preco": "Consultar no anúncio",
+        "nome": "Capacete Motociclista Ls2 Classic Tribal Pink À Vista",
+        "preco": "R$ 827,91",
         "url": "https://meli.la/18sHzQD"
       },
       {
-        "nome": "Código 10AD15-P2E5",
-        "preco": "Consultar no anúncio",
+        "nome": "Capacete Moto Fechado Peels Spike 2 1st",
+        "preco": "R$ 280,41",
         "url": "https://meli.la/21fS1JG"
       },
       {
-        "nome": "Código 10AD15-2MR7",
-        "preco": "Consultar no anúncio",
+        "nome": "Capacete Moto Asx City Solid Branco Brilhante Grafite Branco Monocolor Brilhante 59/60",
+        "preco": "R$ 469,00",
         "url": "https://meli.la/154uk8p"
       },
       {
-        "nome": "Código 10AD15-XB1Q",
-        "preco": "Consultar no anúncio",
+        "nome": "Capacete Aberto Masculino Mt Viale Sv Rudi D3 Moto Oculos",
+        "preco": "R$ 535,06",
         "url": "https://meli.la/1Djhtnn"
       },
       {
-        "nome": "Código 10AD15-JPNH",
-        "preco": "Consultar no anúncio",
+        "nome": "Capacete Integral EBF New Fit Rover Preto e Tiffany, Para Moto com Viseira Antirrisco e Engate Rápido",
+        "preco": "R$ 175,04",
         "url": "https://meli.la/2ncx2UK"
       },
       {
-        "nome": "Código 10AD15-P40S",
-        "preco": "Consultar no anúncio",
+        "nome": "Capacete Articulado Confortavel Oculos Interno Forro Removivel Cinza, Amarelo Neon 59/60 59/60",
+        "preco": "R$ 539,99",
         "url": "https://meli.la/1KAhKER"
       },
       {
-        "nome": "Código 10AD15-3Y1L",
-        "preco": "Consultar no anúncio",
+        "nome": "Capacete Moto Aberto Ebf Spark Jet Sting Feminino Masculino Preto-lilas Liso Brilhante 57/58",
+        "preco": "R$ 140,73",
         "url": "https://meli.la/2zrRDa6"
       },
       {
-        "nome": "Código 10AD15-Y32L",
-        "preco": "Consultar no anúncio",
+        "nome": "Capacete Fechado Feminino Fw3 Linha Gt",
+        "preco": "R$ 387,02",
         "url": "https://meli.la/2fFExbg"
       },
       {
-        "nome": "Código 10AD15-W5SA",
-        "preco": "Consultar no anúncio",
+        "nome": "Capacete Gtx Fechado Leve Dia-a-dia Óculos De Sol Interno Preto Full Fosco 57/58 Aceita Intercomunicador",
+        "preco": "R$ 416,80",
         "url": "https://meli.la/2Y3qfFw"
       },
       {
-        "nome": "Código 10AD15-D4V8",
-        "preco": "Consultar no anúncio",
+        "nome": "Capa De Chuva Moto Roupa De Motoqueiro Em Nylon Impermeável Preto Cinza Xg",
+        "preco": "R$ 198,55",
         "url": "https://meli.la/1c8iu4F"
       },
       {
-        "nome": "Código 10AD15-QV06",
-        "preco": "Consultar no anúncio",
+        "nome": "Kit Roupa Motoqueiro Viagem Completa Impermeável Profissiona Preto E Cinza Gg",
+        "preco": "R$ 148,50",
         "url": "https://meli.la/19J3xSD"
       },
       {
-        "nome": "Código 10AD15-4NAD",
-        "preco": "Consultar no anúncio",
+        "nome": "Jaqueta De Couro Para Motoqueiro Casual",
+        "preco": "R$ 268,34",
         "url": "https://meli.la/2VVKXjg"
       },
       {
-        "nome": "Código 10AD15-3LPL",
-        "preco": "Consultar no anúncio",
+        "nome": "Roupa De Motoqueiro Vent Proteção Gp Tech Ventilada",
+        "preco": "R$ 452,51",
         "url": "https://meli.la/1FHLqmN"
       },
       {
-        "nome": "Código 10AD15-ULXX",
-        "preco": "Consultar no anúncio",
+        "nome": "Jaqueta Moto Motoqueiro Motociclista Ventilada Cmc Air Verão Preto / Vermelho - Masculino Liso M",
+        "preco": "R$ 363,35",
         "url": "https://meli.la/235dpC6"
       },
       {
-        "nome": "Código 10AD15-5FV0",
-        "preco": "Consultar no anúncio",
+        "nome": "Kit Capa De Chuva Roupa Conjunto Para Motoqueiro Reforcada Vermelho E Preto M",
+        "preco": "R$ 189,28",
         "url": "https://meli.la/2g8xG6V"
       },
       {
-        "nome": "Código 10AD15-L8ZW",
-        "preco": "Consultar no anúncio",
+        "nome": "Jaqueta Moto Motoqueiro Motociclista Ventilada Cmc Air Verão Preto / Rosa - Feminina Liso P",
+        "preco": "R$ 370,90",
         "url": "https://meli.la/2aGdjF3"
       },
       {
-        "nome": "Código 10AD15-6N1E",
-        "preco": "Consultar no anúncio",
+        "nome": "Calça De Pvc Preto Impermeável Para Chuva Motoqueiro Motoboy",
+        "preco": "R$ 54,18",
         "url": "https://meli.la/2aCjgGc"
       },
       {
-        "nome": "Código 10AD15-09DQ",
-        "preco": "Consultar no anúncio",
+        "nome": "Roupa Chuva Conjunto Pvc Capa Motoqueiro Impermeável Epi Plt",
+        "preco": "R$ 96,89",
         "url": "https://meli.la/1yv8snw"
       },
       {
-        "nome": "Código 10AD15-9741",
-        "preco": "Consultar no anúncio",
+        "nome": "Roupa De Moto Jaqueta Calça Texx Ronin Air Masculina Dias Quentes Motociclista Motoqueiro Jaqueta-preto 5xl-6g",
+        "preco": "R$ 374,11",
         "url": "https://meli.la/11H8eYi"
       },
       {
-        "nome": "Código 10AD15-EP0L",
-        "preco": "Consultar no anúncio",
+        "nome": "Conjunto Jaqueta Calça Texx Ronin Air Ventilada Masculina Motoqueiro Calor Jaqueta-preto M-m",
+        "preco": "R$ 372,47",
         "url": "https://meli.la/1wNrc55"
       },
       {
-        "nome": "Código 10AD15-4G2D",
-        "preco": "Consultar no anúncio",
+        "nome": "Calça Moto Motociclista X11 Super Air Ventilada Com Proteção Preto Masculino G",
+        "preco": "R$ 423,75",
         "url": "https://meli.la/2ebdj6t"
       },
       {
-        "nome": "Código 10AD15-F9FD",
-        "preco": "Consultar no anúncio",
+        "nome": "Jaqueta De Couro Ecológica Masculina Courino Resistente Durável Impermeável Motoqueiro Inverno Masculino",
+        "preco": "R$ 75,85",
         "url": "https://meli.la/2t27Ntn"
       },
       {
-        "nome": "Código 10AD15-EJ1W",
-        "preco": "Consultar no anúncio",
+        "nome": "Jaqueta Motoqueiro Masculina Texx Ronin X11 Impermeável Full V2 - Preto / Vermelho / Azul Liso Small",
+        "preco": "R$ 329,90",
         "url": "https://meli.la/1oeyHjB"
       },
       {
-        "nome": "Código 10AD15-A6ER",
-        "preco": "Consultar no anúncio",
+        "nome": "Conjunto De Pvc Preto Motoqueiro Para Chuva Blusão E Calça",
+        "preco": "R$ 76,52",
         "url": "https://meli.la/2ZZ2nFx"
       },
       {
-        "nome": "Código 10AD15-Q72T",
-        "preco": "Consultar no anúncio",
+        "nome": "Calça X11 Super Air Ventilada Com Proteção Para Motociclista Preto Masculino G",
+        "preco": "R$ 440,12",
         "url": "https://meli.la/32MzZ8G"
       },
       {
-        "nome": "Código 10AD15-597D",
-        "preco": "Consultar no anúncio",
+        "nome": "Calça Climate X11 Preta Segunda Pele Térmica Motoqueiro",
+        "preco": "R$ 107,60",
         "url": "https://meli.la/24kVXax"
       },
       {
-        "nome": "Código 10AD15-8873",
-        "preco": "Consultar no anúncio",
+        "nome": "Jaqueta Motoqueiro Masculina Texx Ronin X11 Impermeável Full V1 - Preto Liso G",
+        "preco": "R$ 374,01",
         "url": "https://meli.la/2vRuuN7"
       },
       {
-        "nome": "Código 10AD15-ERHY",
-        "preco": "Consultar no anúncio",
+        "nome": "Conjunto De Pvc Amarelo Capa De Chuva E Calça Motoqueiro",
+        "preco": "R$ 45,27",
         "url": "https://meli.la/23rYe15"
       },
       {
-        "nome": "Código 10AD15-AQL4",
-        "preco": "Consultar no anúncio",
+        "nome": "Kit Motocross Adulto Conjunto Com Personalização",
+        "preco": "R$ 344,90",
         "url": "https://meli.la/1CgFtTM"
       },
       {
-        "nome": "Código 10AD15-WUBS",
-        "preco": "Consultar no anúncio",
+        "nome": "Capa De Chuva Nylon Pantaneiro Capuz Moto Motoqueiro Motoboy",
+        "preco": "R$ 167,61",
         "url": "https://meli.la/1fL4Lx9"
       },
       {
-        "nome": "Código 10AD15-N6JY",
-        "preco": "Consultar no anúncio",
+        "nome": "Roupa De Moto Texx Jaqueta E Calça Ronin V2 C/ Protetores",
+        "preco": "R$ 1.029,00",
         "url": "https://meli.la/1QQnNKG"
       },
       {
-        "nome": "Código 10AD15-CRXM",
-        "preco": "Consultar no anúncio",
+        "nome": "Kit Capa De Chuva Roupa Conjunto Para Motoqueiro Reforçada Preto G",
+        "preco": "R$ 156,00",
         "url": "https://meli.la/1BSzfcn"
       },
       {
-        "nome": "Código 10AD15-D4U0",
-        "preco": "Consultar no anúncio",
+        "nome": "Jaqueta Para Motoqueiro Masculina Hlx Verano Verão Preta",
+        "preco": "R$ 592,94",
         "url": "https://meli.la/2vww8cL"
       },
       {
-        "nome": "Código 10AD15-Q4YF",
-        "preco": "Consultar no anúncio",
+        "nome": "Conjunto Blusa + Calça X11 Segunda Pele Motociclista Moto",
+        "preco": "R$ 227,90",
         "url": "https://meli.la/135T3bR"
       },
       {
-        "nome": "Código 10AD15-SENQ",
-        "preco": "Consultar no anúncio",
+        "nome": "Jaqueta Moto Motoqueiro Motociclista X11 Street Hoody Masc",
+        "preco": "R$ 472,38",
         "url": "https://meli.la/18spkXd"
       },
       {
-        "nome": "Código 10AD15-5B76",
-        "preco": "Consultar no anúncio",
+        "nome": "INICO Balaclava Touca Ninja Passa Montanha Mascara Facial Preta Malha Colmeia Ice Silk Toque Gelado Respiravel Secagem Rapida Unissex Moto Ciclismo Trilha Trekking Pesca Camping 37x28 Cm",
+        "preco": "R$ 23,52",
         "url": "https://meli.la/2f4wHXK"
       },
       {
-        "nome": "Código 10AD15-R4J2",
-        "preco": "Consultar no anúncio",
+        "nome": "Touca Balaclava Premium Luxo Unissex Preto Proteção Uv50+ Preto Liso Único",
+        "preco": "R$ 19,07",
         "url": "https://meli.la/2tdjAfL"
       },
       {
-        "nome": "Código 10AD15-CUXF",
-        "preco": "Consultar no anúncio",
+        "nome": "Balaclava Toca Ninja Para Motoqueiro Preta 3 Furos Kit 3 Uni Preto Liso Único",
+        "preco": "R$ 59,97",
         "url": "https://meli.la/128iobm"
       },
       {
-        "nome": "Código 10AD15-7XF7",
-        "preco": "Consultar no anúncio",
+        "nome": "Fone De Ouvido Para Capacete Moto Bluetooth Motoboy Headset Rgb Sem Fio Comunicador Woosh",
+        "preco": "R$ 40,99",
         "url": "https://meli.la/33h7M56"
       },
       {
-        "nome": "Código 10AD15-GH7N",
-        "preco": "Consultar no anúncio",
+        "nome": "Intercomunicador Bluetooth Capacete Comunicação Jzaq A15",
+        "preco": "R$ 67,20",
         "url": "https://meli.la/316wSHv"
       },
       {
-        "nome": "Código 10AD15-CQ7X",
-        "preco": "Consultar no anúncio",
+        "nome": "Fone Ouvido Woosh Capacete Bluetooth Microfone Redução Ruído",
+        "preco": "R$ 49,98",
         "url": "https://meli.la/1BFPyYZ"
       },
       {
-        "nome": "Código 10AD15-X4SQ",
-        "preco": "Consultar no anúncio",
+        "nome": "Intercomunicador Gearelec G1 Bluetooth 5.3 para Capacete de Moto com Bateria 3000mAh e IP67",
+        "preco": "R$ 44,64",
         "url": "https://meli.la/2v5JRYc"
       },
       {
-        "nome": "Código 10AD15-BGMT",
-        "preco": "Consultar no anúncio",
+        "nome": "Par Intercomunicador Capacete Moto Kuerl Bluetooth Sem Fio",
+        "preco": "R$ 209,00",
         "url": "https://meli.la/1ocaLmS"
       },
       {
-        "nome": "Código 10AD15-FLJC",
-        "preco": "Consultar no anúncio",
+        "nome": "Capa Chuva Sapato Tênis Silicone Calçado Moto Impermeável Preto 38-39",
+        "preco": "R$ 34,97",
         "url": "https://meli.la/17Ev1k3"
       },
       {
-        "nome": "Código 10AD15-R9LE",
-        "preco": "Consultar no anúncio",
+        "nome": "Intercomunicador V6 Plus Bluetooth 5.2 Para Capacete, Pack Com 2 Unidades",
+        "preco": "R$ 242,98",
         "url": "https://meli.la/2nAB6MR"
       },
       {
-        "nome": "Código 10AD15-8H4V",
-        "preco": "Consultar no anúncio",
+        "nome": "Capa De Chuva Motoqueiro Motoboy Moto Conjunto Impermeável Preto Gg",
+        "preco": "R$ 59,90",
         "url": "https://meli.la/17unZBu"
       },
       {
-        "nome": "Código 10AD15-WTNZ",
-        "preco": "Consultar no anúncio",
+        "nome": "Capa De Chuva Moto Motoqueiro Impermeável Reforçada Pioneira Preto-laranja Gg",
+        "preco": "R$ 94,99",
         "url": "https://meli.la/12HkPGx"
       }
     ]
