@@ -1,4 +1,6 @@
 import { Plus_Jakarta_Sans, Manrope } from 'next/font/google';
+import { Suspense } from 'react';
+import SiteAds from '@/components/ads/SiteAds';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
 import { JsonLd } from '@/components/seo/JsonLd';
@@ -136,6 +138,7 @@ export default function RootLayout({
         >
           {children}
         </main>
+        <Suspense fallback={null}><SiteAds /></Suspense>
         <Footer className="relative z-20" />
         <ScrollReveal />
         <PWAProvider />
