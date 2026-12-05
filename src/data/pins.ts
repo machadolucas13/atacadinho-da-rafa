@@ -16,6 +16,378 @@ export interface Pin {
 
 export const pins: Pin[] = [
   {
+    "id": "pin-kit-de-motoqueiro",
+    "slug": "kit-de-motoqueiro",
+    "locale": "pt",
+    "titulo": "Kit de motoqueiro: da primeira entrega à viagem de fim de semana",
+    "descricao": "Quem sai cedo para fazer entrega e volta depois do anoitecer conhece a diferença que um bolso fácil de abrir ou uma gola confortável faz. Reunimos achados de moto para quem roda na cidade ou pega estrada: capacetes, macacões, jaquetas, balaclavas e comunicadores de capacete.",
+    "imagem": "/assets/images/capa-kit-de-motoqueiro.webp",
+    "destaque": true,
+    "categoriaId": "ofertas",
+    "publicadoEm": "2026-12-05",
+    "tags": [
+      "Moto",
+      "Capacetes",
+      "Macacões",
+      "Roupas de pilotagem",
+      "Balaclavas",
+      "Áudio de capacete"
+    ],
+    "dicaUso": "Vai usar o macacão por cima da roupa de trabalho? Compare suas medidas com a tabela do vendedor e confira como abrem as pernas e os punhos. Para a balaclava, observe onde ficam as costuras. No áudio, confira se você quer ouvir instruções do GPS ou conversar com a garupa e se o aparelho oferece essa função no seu modelo de capacete. Abra cada anúncio pelo link ou cole o código na busca do Mercado Livre. Os links são de afiliado.",
+    "links": [
+      {
+        "nome": "Código 10AD15-YKJV",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/2pumTqy"
+      },
+      {
+        "nome": "Código 10AD15-B2NZ",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/25PzFZv"
+      },
+      {
+        "nome": "Código 10AD15-B70R",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/2Qa323E"
+      },
+      {
+        "nome": "Código 10AD15-NRS4",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/1JAmhAj"
+      },
+      {
+        "nome": "Código 10AD15-5J6F",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/2Mg3aPz"
+      },
+      {
+        "nome": "Código 10AD15-LBVZ",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/1w7Bvf4"
+      },
+      {
+        "nome": "Código 10AD15-9KD3",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/1RXsuUx"
+      },
+      {
+        "nome": "Código 10AD15-YZWJ",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/1pBb4Hp"
+      },
+      {
+        "nome": "Código 10AD15-CC2U",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/286bDmk"
+      },
+      {
+        "nome": "Código 10AD15-KG3W",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/2kZFcFM"
+      },
+      {
+        "nome": "Código 10AD15-46YF",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/2ynzqK3"
+      },
+      {
+        "nome": "Código 10AD15-RU9B",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/2eZWBp8"
+      },
+      {
+        "nome": "Código 10AD15-JXCQ",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/2sVbaSB"
+      },
+      {
+        "nome": "Código 10AD15-NHYU",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/1zQ8tfX"
+      },
+      {
+        "nome": "Código 10AD15-75S0",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/2RymAmW"
+      },
+      {
+        "nome": "Código 10AD15-7B6Y",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/2X4kaXb"
+      },
+      {
+        "nome": "Código 10AD15-73L3",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/2y8onoH"
+      },
+      {
+        "nome": "Código 10AD15-X0UU",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/1yZWLCk"
+      },
+      {
+        "nome": "Código 10AD15-C2JA",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/1j64Wdo"
+      },
+      {
+        "nome": "Código 10AD15-F5AE",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/1ptKCT5"
+      },
+      {
+        "nome": "Código 10AD15-BLMH",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/26dtm8L"
+      },
+      {
+        "nome": "Código 10AD15-3WR8",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/2qVqqq1"
+      },
+      {
+        "nome": "Código 10AD15-97M6",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/11Hxyy4"
+      },
+      {
+        "nome": "Código 10AD15-7E04",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/18sHzQD"
+      },
+      {
+        "nome": "Código 10AD15-P2E5",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/21fS1JG"
+      },
+      {
+        "nome": "Código 10AD15-2MR7",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/154uk8p"
+      },
+      {
+        "nome": "Código 10AD15-XB1Q",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/1Djhtnn"
+      },
+      {
+        "nome": "Código 10AD15-JPNH",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/2ncx2UK"
+      },
+      {
+        "nome": "Código 10AD15-P40S",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/1KAhKER"
+      },
+      {
+        "nome": "Código 10AD15-3Y1L",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/2zrRDa6"
+      },
+      {
+        "nome": "Código 10AD15-Y32L",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/2fFExbg"
+      },
+      {
+        "nome": "Código 10AD15-W5SA",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/2Y3qfFw"
+      },
+      {
+        "nome": "Código 10AD15-D4V8",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/1c8iu4F"
+      },
+      {
+        "nome": "Código 10AD15-QV06",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/19J3xSD"
+      },
+      {
+        "nome": "Código 10AD15-4NAD",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/2VVKXjg"
+      },
+      {
+        "nome": "Código 10AD15-3LPL",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/1FHLqmN"
+      },
+      {
+        "nome": "Código 10AD15-ULXX",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/235dpC6"
+      },
+      {
+        "nome": "Código 10AD15-5FV0",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/2g8xG6V"
+      },
+      {
+        "nome": "Código 10AD15-L8ZW",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/2aGdjF3"
+      },
+      {
+        "nome": "Código 10AD15-6N1E",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/2aCjgGc"
+      },
+      {
+        "nome": "Código 10AD15-09DQ",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/1yv8snw"
+      },
+      {
+        "nome": "Código 10AD15-9741",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/11H8eYi"
+      },
+      {
+        "nome": "Código 10AD15-EP0L",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/1wNrc55"
+      },
+      {
+        "nome": "Código 10AD15-4G2D",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/2ebdj6t"
+      },
+      {
+        "nome": "Código 10AD15-F9FD",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/2t27Ntn"
+      },
+      {
+        "nome": "Código 10AD15-EJ1W",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/1oeyHjB"
+      },
+      {
+        "nome": "Código 10AD15-A6ER",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/2ZZ2nFx"
+      },
+      {
+        "nome": "Código 10AD15-Q72T",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/32MzZ8G"
+      },
+      {
+        "nome": "Código 10AD15-597D",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/24kVXax"
+      },
+      {
+        "nome": "Código 10AD15-8873",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/2vRuuN7"
+      },
+      {
+        "nome": "Código 10AD15-ERHY",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/23rYe15"
+      },
+      {
+        "nome": "Código 10AD15-AQL4",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/1CgFtTM"
+      },
+      {
+        "nome": "Código 10AD15-WUBS",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/1fL4Lx9"
+      },
+      {
+        "nome": "Código 10AD15-N6JY",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/1QQnNKG"
+      },
+      {
+        "nome": "Código 10AD15-CRXM",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/1BSzfcn"
+      },
+      {
+        "nome": "Código 10AD15-D4U0",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/2vww8cL"
+      },
+      {
+        "nome": "Código 10AD15-Q4YF",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/135T3bR"
+      },
+      {
+        "nome": "Código 10AD15-SENQ",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/18spkXd"
+      },
+      {
+        "nome": "Código 10AD15-5B76",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/2f4wHXK"
+      },
+      {
+        "nome": "Código 10AD15-R4J2",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/2tdjAfL"
+      },
+      {
+        "nome": "Código 10AD15-CUXF",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/128iobm"
+      },
+      {
+        "nome": "Código 10AD15-7XF7",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/33h7M56"
+      },
+      {
+        "nome": "Código 10AD15-GH7N",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/316wSHv"
+      },
+      {
+        "nome": "Código 10AD15-CQ7X",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/1BFPyYZ"
+      },
+      {
+        "nome": "Código 10AD15-X4SQ",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/2v5JRYc"
+      },
+      {
+        "nome": "Código 10AD15-BGMT",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/1ocaLmS"
+      },
+      {
+        "nome": "Código 10AD15-FLJC",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/17Ev1k3"
+      },
+      {
+        "nome": "Código 10AD15-R9LE",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/2nAB6MR"
+      },
+      {
+        "nome": "Código 10AD15-8H4V",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/17unZBu"
+      },
+      {
+        "nome": "Código 10AD15-WTNZ",
+        "preco": "Consultar no anúncio",
+        "url": "https://meli.la/12HkPGx"
+      }
+    ]
+  },
+  {
     "id": "pin-achados-de-celulares-shopee",
     "slug": "achados-de-celulares-shopee",
     "locale": "pt",
