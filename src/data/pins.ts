@@ -19,1120 +19,1120 @@ export const pins: Pin[] = [
     "id": "pin-moveis-mercado-livre",
     "slug": "moveis-mercado-livre",
     "locale": "pt",
-    "titulo": "Móveis do Mercado Livre: 158 ofertas por categoria para sua casa",
-    "descricao": "Reunimos 158 links distintos de móveis encontrados nos 172 registros enviados, organizados por categoria. Mostramos os nomes, preços e especificações que foram observados; quando algum preço ou detalhe não apareceu, isso está indicado. Os valores foram registrados em 06/12/2026 e podem mudar. Alguns anúncios exigiram login ou verificação, então seus dados vêm apenas do destaque da oferta e devem ser conferidos no anúncio antes da compra. Alguns links podem gerar comissão para o site, sem custo adicional para você.",
+    "titulo": "Móveis no Mercado Livre: ofertas por categoria",
+    "descricao": "Achadinhos de móveis do Mercado Livre organizados por categoria: mesas, racks e painéis, camas, sofás, guarda-roupas e mais. Confira as medidas, os materiais e as condições de cada anúncio antes de comprar. Preços observados em 06/12/2026 e sujeitos a alteração. Alguns links podem gerar comissão para o site, sem custo adicional para você.",
     "imagem": "/assets/images/capa-moveis-mercado-livre.jpg",
     "destaque": true,
     "categoriaId": "casa-decoracao",
     "publicadoEm": "2026-12-06",
     "tags": ["Móveis", "Mercado Livre", "Sala", "Quarto", "Cozinha", "Achadinhos", "Ofertas"],
-    "dicaUso": "Dos 172 registros do TXT, 168 foram identificados como móveis. Removidas 10 repetições de 8 links, restam 158 links de compra distintos; 4 registros ficaram de fora por estarem fora do tema ou sem dados confiáveis para identificar um móvel. Alguns links tiveram capturas divergentes ou a página direta pediu login/verificação; isso está explicado nos cards. Preços e especificações ausentes não foram estimados. Confira preço final, medidas, frete, disponibilidade e condições no anúncio. Consulta registrada em 06/12/2026; os valores podem mudar. Alguns links podem gerar comissão para o site, sem custo adicional para você.",
+    "dicaUso": "Compare as medidas e os materiais com o espaço disponível. Confira preço final, frete, montagem, disponibilidade e condições de pagamento no anúncio; os valores podem mudar.",
     "links": [
       {
             "nome": "Banco Que Vira Mesa 1,20m Oficial Para 4 Pessoas Marrom-claro Retro Vintage",
             "preco": "R$ 459; 9x de R$ 51 sem juros",
             "url": "https://meli.la/2j4jjSS",
             "categoria": "Mesas",
-            "dica": "Especificações observadas: 1,20 m; Para 4 pessoas; Cor marrom-claro; Estilo retro vintage Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Características: 1,20 m; Para 4 pessoas; Cor marrom-claro; Estilo retro vintage Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Mesa 1.35x60 Para Escritório, Escrivaninha Várias Cores",
             "preco": "R$ 328,78; 6x R$ 54,80 sem juros (conforme exibido na página de destino)",
             "url": "https://meli.la/1tJGUUm",
             "categoria": "Mesas",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Mesa Escritório Escrivaninha 90x60 Tampo De 30 Mm Ameixa Negra Com Preto",
             "preco": "R$ 381,61; 7x de R$ 54,52 sem juros",
             "url": "https://meli.la/2yd98Te",
             "categoria": "Mesas",
-            "dica": "Especificações observadas: Medidas indicadas no título: 90x60; Tampo de 30 mm; Cor: ameixa negra com preto; Frete grátis Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Características: Medidas indicadas no título: 90x60; Tampo de 30 mm; Cor: ameixa negra com preto; Frete grátis Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Mesa Dobrável De Parede 2,15 Retrátil Churrasco Área De Fest Noronha",
             "preco": "R$ 2.195; 10x de R$ 219,57 sem juros",
             "url": "https://meli.la/2h72oWb",
             "categoria": "Mesas",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Jogos Conjuntos Mesa Bar Dobrável Madeira 1,20x70 Com 6 Cad.",
             "preco": "R$ 655,49 (5% OFF; 10x de R$ 65,55 sem juros)",
             "url": "https://meli.la/1LxDG1r",
             "categoria": "Mesas",
-            "dica": "Especificações observadas: O título informa mesa dobrável de madeira, medida 1,20x70, com 6 cadeiras.; Mesa bar dobrável de madeira, conforme o título exibido.; Dimensão indicada no título: 1,20 x 70.; Conjunto com 6 cadeiras, conforme o título exibido. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: O título informa mesa dobrável de madeira, medida 1,20x70, com 6 cadeiras.; Mesa bar dobrável de madeira, conforme o título exibido.; Dimensão indicada no título: 1,20 x 70.; Conjunto com 6 cadeiras, conforme o título exibido. Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Mesa Dobrável De Parede 2,1 Retrátil Churrasco Área De Festa Noronha",
             "preco": "R$ 1.013; 10x de R$ 101,34 sem juros",
             "url": "https://meli.la/2uXsdUD",
             "categoria": "Mesas",
-            "dica": "Especificações observadas: Mesa dobrável de parede; Retrátil; 2,1 (conforme título exibido); Indicada no título para churrasco e área de festa A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Mesa dobrável de parede; Retrátil; 2,1 (conforme título exibido); Indicada no título para churrasco e área de festa Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Mesa Para Escritório Tampo 40mm 2.00x80 S/ Gav. Várias Cores",
             "preco": "R$ 651,26; 10x de R$ 65,13 sem juros",
             "url": "https://meli.la/12isJ4P",
             "categoria": "Mesas",
-            "dica": "Especificações observadas: Tampo 40 mm; Dimensões indicadas no título: 2,00 x 80; Sem gavetas; Várias cores A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Tampo 40 mm; Dimensões indicadas no título: 2,00 x 80; Sem gavetas; Várias cores Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Jogo Mesa Com 4 Cadeiras, Área Externa Jardim Fibra Junco Marrom",
             "preco": "R$ 1.591 (10x de R$ 159,14 sem juros; 5% OFF, conforme exibido no perfil)",
             "url": "https://meli.la/2YJLyXE",
             "categoria": "Mesas",
-            "dica": "Especificações observadas: Conjunto com 1 mesa e 4 cadeiras, conforme título do produto.; Área externa/jardim; fibra junco; cor marrom, conforme título do produto.; Conjunto de mesa com 4 cadeiras; Área externa/jardim; Fibra junco; Marrom A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Conjunto com 1 mesa e 4 cadeiras, conforme título do produto.; Área externa/jardim; fibra junco; cor marrom, conforme título do produto.; Conjunto de mesa com 4 cadeiras; Área externa/jardim; Fibra junco; Marrom Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Mesa 1.20x1.60 Em L Escrivaninha Estação De Trabalho Cmp15",
             "preco": "R$ 778,65; 10x de R$ 77,86 sem juros",
             "url": "https://meli.la/13fagL6",
             "categoria": "Mesas",
-            "dica": "Especificações observadas: Formato em L (conforme o título); Dimensões indicadas no título: 1,20 x 1,60 A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Formato em L (conforme o título); Dimensões indicadas no título: 1,20 x 1,60 Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Mesa De Escritório Em L 1.60x1.50 Netmobil Tampo 30mm",
             "preco": "R$ 439,32 (16% OFF no Pix); ou R$ 462,44 em 9x de R$ 51,38 sem juros",
             "url": "https://meli.la/1MeRkhS",
             "categoria": "Mesas",
-            "dica": "Especificações observadas: Formato em L; Dimensões indicadas no título: 1,60 x 1,50; Tampo 30 mm; Marca indicada: Netmobil A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Formato em L; Dimensões indicadas no título: 1,60 x 1,50; Tampo 30 mm; Marca indicada: Netmobil Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Jogo conjunto mesa bar dobrável madeira 70x70 com 4 cadeiras",
             "preco": "R$ 420,88",
             "url": "https://meli.la/288uD8W",
             "categoria": "Mesas",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Escrivaninha 1 Porta Vitória Demóbile Branco Bawt Branco",
             "preco": "R$ 224,98; 12x de R$ 22,27 (parcelado), conforme exibido na página de destino",
             "url": "https://meli.la/1vp75A5",
             "categoria": "Mesas",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Mesa De Jantar 120x80,7cm Tampo Com Vidro 4 Cadeiras Fg",
             "preco": "R$ 1.079,00 (22% OFF no Pix); ou R$ 1.199,00 em 10x de R$ 120,00 sem juros; R$ 999,00 com cupom",
             "url": "https://meli.la/1BxT1RA",
             "categoria": "Mesas",
-            "dica": "Especificações observadas: Mesa de jantar; Dimensões indicadas no título: 120x80,7 cm; Tampo com vidro; Acompanha 4 cadeiras; Marca indicada na página: Madeira Madeira A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Mesa de jantar; Dimensões indicadas no título: 120x80,7 cm; Tampo com vidro; Acompanha 4 cadeiras; Marca indicada na página: Madeira Madeira Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Mesa De Jantar Redonda Em Madeira 90cm Para Cozinha",
             "preco": "R$471,41 (9x de R$52,38 sem juros; frete grátis)",
             "url": "https://meli.la/1yvpx3r",
             "categoria": "Mesas",
-            "dica": "Especificações observadas: 90cm (conforme título do produto); 9x R$52,38 sem juros; Frete grátis A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: 90cm (conforme título do produto); 9x R$52,38 sem juros; Frete grátis Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Conjunto De Mesa Sala Cozinha De Jantar Miami Com 4 Cadeiras Aço Preto Liso",
             "preco": "R$ 631,59; 10x de R$ 63,16 sem juros",
             "url": "https://meli.la/29j41Zt",
             "categoria": "Mesas",
-            "dica": "Especificações observadas: Modelo/nome: Miami; Conjunto com 4 cadeiras; Aço preto liso (conforme título destacado na página social) A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Modelo/nome: Miami; Conjunto com 4 cadeiras; Aço preto liso (conforme título destacado na página social) Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Mesa Escrivaninha Aparador 120cm Varias Cores Promoção",
             "preco": "R$ 498,58; 12x de R$ 48,21 (conforme mostrado na página de destino)",
             "url": "https://meli.la/1xiwJz7",
             "categoria": "Mesas",
-            "dica": "Especificações observadas: 120 cm; Várias cores A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: 120 cm; Várias cores Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Mesa De Centro Decorativa Design Orgânico Sala Escritório",
             "preco": "R$ 342,78; 6x de R$ 57,13 sem juros",
             "url": "https://meli.la/1UWMHD4",
             "categoria": "Mesas",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Mesa Bistrô Petisqueira Alta Tampo Mdf Envio Rapido",
             "preco": "R$ 296,92; 6x de R$ 49,49 sem juros",
             "url": "https://meli.la/2p7DbD9",
             "categoria": "Mesas",
-            "dica": "Especificações observadas: Tampo MDF A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Tampo MDF Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Mesa Escrivaninha Mesa Office Estudo Estilo Industrial Mdf Cedro / Areia",
             "preco": "R$ 354,89; 12x de R$ 34,72 (conforme exibido na página de destino)",
             "url": "https://meli.la/26nuCKN",
             "categoria": "Mesas",
-            "dica": "Especificações observadas: Estilo industrial (conforme o título); MDF (conforme o título); Cor/acabamento indicado: Cedro / Areia Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Características: Estilo industrial (conforme o título); MDF (conforme o título); Cor/acabamento indicado: Cedro / Areia Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Mesa De Centro Lateral Sala Organica Decoração Pés Metal",
             "preco": "R$ 425,26; 12x de R$ 41,12 (conforme página social; anúncio direto não abriu)",
             "url": "https://meli.la/19K2VeL",
             "categoria": "Mesas",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Conjunto Sala De Jantar Nápoles Tampo Vidro/mdf Com 6",
             "preco": "R$ 1.419; 10x R$ 142 sem juros; R$ 1.330 com cupom",
             "url": "https://meli.la/21rDFvo",
             "categoria": "Mesas",
-            "dica": "Especificações observadas: Conjunto de sala de jantar Nápoles; Tampo de vidro/MDF; Com 6 (conforme título; número de cadeiras não especificado no trecho visível); Vendido por Madeira Madeira A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Conjunto de sala de jantar Nápoles; Tampo de vidro/MDF; Com 6 (conforme título; número de cadeiras não especificado no trecho visível); Vendido por Madeira Madeira Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Mesa De Jantar 120x80cm Tampo Com Vidro 4 Cadeiras Fh Mel/cinza",
             "preco": "R$ 1.011,28% OFF no Pix; ou R$ 1.099 em 10x de R$ 110 sem juros; R$ 90 OFF com cupom",
             "url": "https://meli.la/2AHALLx",
             "categoria": "Mesas",
-            "dica": "Especificações observadas: Dimensão indicada no título: 120x80 cm; Tampo com vidro; 4 cadeiras; Mel/cinza A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Dimensão indicada no título: 120x80 cm; Tampo com vidro; 4 cadeiras; Mel/cinza Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Mesa Escrivaninha Estilo Industrial Com 1 Gaveta P/ Escritório Cor Nature/preto M Casa Moveis",
             "preco": "R$ 254,91 (63% OFF no Pix); R$ 299,90 em outros meios",
             "url": "https://meli.la/16sKy5t",
             "categoria": "Mesas",
-            "dica": "Especificações observadas: Mesa escrivaninha estilo industrial; 1 gaveta; Cor Nature/preto; Tamanho M (conforme título exibido) Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Características: Mesa escrivaninha estilo industrial; 1 gaveta; Cor Nature/preto; Tamanho M (conforme título exibido) Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Jogo de Jantar 6 Cadeiras Vidro Temperado MDF 160x80cm Yescasa",
             "preco": "R$ 1.099; 29% OFF no Pix. Alternativamente, R$ 1.249 em 10x R$ 125 sem juros; R$ 1.021 com cupom, conforme página social.",
             "url": "https://meli.la/27cnwYa",
             "categoria": "Mesas",
-            "dica": "Especificações observadas: Jogo de jantar com 6 cadeiras; Vidro temperado; MDF; Dimensão indicada no título: 160x80 cm Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Características: Jogo de jantar com 6 cadeiras; Vidro temperado; MDF; Dimensão indicada no título: 160x80 cm Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Conjunto Mesa Tampo Smart Plus Vidro Kyra 120cmx90cm 4",
             "preco": "R$ 1.059 com cupom (a página também exibia R$ 1.148, 25% OFF; 10x de R$ 114,90 sem juros)",
             "url": "https://meli.la/1DNeCvt",
             "categoria": "Mesas",
-            "dica": "Especificações observadas: Conjunto de mesa com tampo de vidro Kyra; Medida indicada no título: 120 cm x 90 cm; Inclui 4 cadeiras; Vendido por Mercado Livre Brasil; Avaliação exibida: 4,8/5; mais de 500 vendidos Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Características: Conjunto de mesa com tampo de vidro Kyra; Medida indicada no título: 120 cm x 90 cm; Inclui 4 cadeiras; Vendido por Mercado Livre Brasil; Avaliação exibida: 4,8/5; mais de 500 vendidos Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Conjunto Mesa Jantar Vidro 4 Cadeiras Madeira Cinza Kyra Cel Móveis",
             "preco": "R$ 1.087 no Pix (28% OFF); R$ 1.168 em 10x de R$ 116,90 sem juros; R$ 1.003 com cupom",
             "url": "https://meli.la/1wG8npw",
             "categoria": "Mesas",
-            "dica": "Especificações observadas: Conjunto de mesa de jantar com tampo de vidro e 4 cadeiras; Madeira, cinza (conforme o título do produto) A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Conjunto de mesa de jantar com tampo de vidro e 4 cadeiras; Madeira, cinza (conforme o título do produto) Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Conjunto Sala De Jantar Mesa Tampo De Vidro 6 Cadeiras Imbuia/veludo Creme",
             "preco": "R$ 1.605 (à vista; página também exibe 10x de R$ 160,56 sem juros)",
             "url": "https://meli.la/1qSZme6",
             "categoria": "Mesas",
-            "dica": "Especificações observadas: Conjunto de sala de jantar; Mesa com tampo de vidro; 6 cadeiras; Acabamento/cor indicados no título: Imbuia/veludo creme A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Conjunto de sala de jantar; Mesa com tampo de vidro; 6 cadeiras; Acabamento/cor indicados no título: Imbuia/veludo creme Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Conjunto Sala De Jantar Genova Tampo Vidro/mdf Com 8 Wt",
             "preco": "R$ 2.115 no Pix (26% OFF); ou R$ 2.299 em 10x de R$ 230 sem juros",
             "url": "https://meli.la/2hSCvs4",
             "categoria": "Mesas",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Conjunto Sala De Jantar Nápoles Tampo Vidro/mdf Com 6",
             "preco": "R$ 1.419; 10x R$ 142 sem juros; R$ 1.330 com cupom",
             "url": "https://meli.la/1C9vNrg",
             "categoria": "Mesas",
-            "dica": "Especificações observadas: Título exibido: Conjunto Sala De Jantar Nápoles Tampo Vidro/mdf Com 6; A página de destino o atribui à loja/perfil Madeira Madeira A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Título exibido: Conjunto Sala De Jantar Nápoles Tampo Vidro/mdf Com 6; A página de destino o atribui à loja/perfil Madeira Madeira Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Conjunto Sala De Jantar Mesa Tampo De Vidro 6 Cadeiras Animalle Chocolate Off White/imbuia/off White",
             "preco": "R$ 1.658 (11% OFF); R$ 1.568 com cupom; 12x de R$ 159,41",
             "url": "https://meli.la/1drq9bK",
             "categoria": "Mesas",
-            "dica": "Especificações observadas: Mesa com tampo de vidro; 6 cadeiras; Animalle Chocolate Off White/imbuia/off White A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Mesa com tampo de vidro; 6 cadeiras; Animalle Chocolate Off White/imbuia/off White Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Rack Retrô Para Tv Até 42 Polegadas Envio Rapido",
-            "preco": "Preço não capturado; confira no anúncio.",
+            "preco": "Preço não informado — confira no anúncio.",
             "url": "https://meli.la/2zSAu9a",
             "categoria": "Rack e painel",
-            "dica": "Especificações observadas: Até 42 polegadas; Frete grátis; 8 parcelas de R$ 53,30 sem juros (informado na página de destino) O preço não apareceu na consulta; confira no anúncio. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Até 42 polegadas; Frete grátis; 8 parcelas de R$ 53,30 sem juros (informado na página de destino) O preço não apareceu na consulta; confirme o valor no anúncio. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Colibri Rack Bancada Fortaleza 4 Portas TV até 75 Polegadas",
             "preco": "R$ 948,90; 10x de R$ 94,89 sem juros (exibido na página de destino)",
             "url": "https://meli.la/1JNQmN8",
             "categoria": "Rack e painel",
-            "dica": "Especificações observadas: 4 portas; Para TV de até 75 polegadas A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: 4 portas; Para TV de até 75 polegadas Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Rack Estante Para TV Até 50 Polegadas Home Teacher Com Portas E Prateleiras Painel Para Sala Mali Cor Nature Off",
             "preco": "R$ 369,94 no Pix; R$ 389,41 em outros meios (12x de R$ 38,09, conforme texto extraído)",
             "url": "https://meli.la/2us6Yz3",
             "categoria": "Rack e painel",
-            "dica": "Especificações observadas: Título informa que é para TV até 50 polegadas; Título informa portas e prateleiras; Cor indicada no título: Nature Off A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Título informa que é para TV até 50 polegadas; Título informa portas e prateleiras; Cor indicada no título: Nature Off Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Rack Com Painel Para Tv Até 75 Polegadas Com Led Impressão",
             "preco": "R$ 868,99; 10x R$ 86,90 sem juros (conforme exibido na página afiliada)",
             "url": "https://meli.la/2Xd4YNv",
             "categoria": "Rack e painel",
-            "dica": "Especificações observadas: Para TV até 75 polegadas; Com LED; Impressão A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Para TV até 75 polegadas; Com LED; Impressão Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Rack para TV Giga Móveis Malbec Wood para TVs até 55” com 1 Porta e Nichos Organizadores para Sala",
             "preco": "R$ 327,75 (53% OFF no Pix); ou R$ 345 em outros meios",
             "url": "https://meli.la/1KPV38Z",
             "categoria": "Rack e painel",
-            "dica": "Especificações observadas: Para TVs até 55”; 1 porta; Nichos organizadores; Frete grátis; Avaliação 4,8 (10+ vendidos) A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Para TVs até 55”; 1 porta; Nichos organizadores; Frete grátis; Avaliação 4,8 (10+ vendidos) Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Estante Home Theater Para Tvs Até 65 Polegadas Com Led 1",
             "preco": "R$ 812,61 no Pix; ou R$ 892,98 em 10x de R$ 89,30 sem juros",
             "url": "https://meli.la/23dUV2o",
             "categoria": "Rack e painel",
-            "dica": "Especificações observadas: Indicada para TVs de até 65 polegadas; Com LED A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Indicada para TVs de até 65 polegadas; Com LED Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Cabeceira Casal Estofada 1,40cm + Kit Fixação - Cor Corino Bege",
             "preco": "R$ 365,55; 7x de R$ 52,22 sem juros (conforme exibido na página de destino)",
             "url": "https://meli.la/2tnGpcj",
             "categoria": "Camas",
-            "dica": "Especificações observadas: Estofada; 1,40 cm; Kit de fixação; Corino bege A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Estofada; 1,40 cm; Kit de fixação; Corino bege Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Base Cabeceira Estofada Queen 160cm Suede/corino Quarto",
             "preco": "R$ 407,14; 8x de R$ 50,89 sem juros",
             "url": "https://meli.la/1pkSrFA",
             "categoria": "Camas",
-            "dica": "Especificações observadas: Queen; 160 cm; Suede/corino Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Características: Queen; 160 cm; Suede/corino Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Cama De Casal Sofia Em Madeira Reforçada",
             "preco": "R$ 622,82; 10x de R$ 62,28 sem juros",
             "url": "https://meli.la/34eiyyz",
             "categoria": "Camas",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Sofá-cama 3 Lugares Casal Premium II Suede Café Marrom",
             "preco": "R$ 909,99 com cupom (página de destino também exibia R$ 999,99 e 12x R$ 97,07)",
             "url": "https://meli.la/2uoKsyW",
             "categoria": "Sofás",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Sofá 2 Lugares Retrátil Lubeck Suede Preto 140 Cm Preto",
             "preco": "R$ 931,99; R$ 881,99 com cupom; 10x de R$ 93,20 sem juros",
             "url": "https://meli.la/2gggGbm",
             "categoria": "Sofás",
-            "dica": "Especificações observadas: 2 lugares; retrátil; Suede; preto; 140 cm A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: 2 lugares; retrátil; Suede; preto; 140 cm Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Sofá Corda Náutica Para Área Externa Primeira Linha 1,80 Cm Combinar Após A Compra",
             "preco": "R$ 3.299; 10x de R$ 329,90 sem juros",
             "url": "https://meli.la/2giRrPP",
             "categoria": "Sofás",
-            "dica": "Especificações observadas: Comprimento indicado no título: 1,80 cm; Material indicado no título: corda náutica; Uso indicado no título: área externa A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Comprimento indicado no título: 1,80 cm; Material indicado no título: corda náutica; Uso indicado no título: área externa Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Sofá Mobly Beny 180 de 3 cuerpos tela linho color cinza",
             "preco": "R$ 889,90 (11% OFF; preço em destaque na página do link)",
             "url": "https://meli.la/1GweGMQ",
             "categoria": "Sofás",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Sofá Living 2 Lugares Suede Resistente Madeira + Almofadas",
             "preco": "R$ 653,51 (49% OFF no Pix); ou R$ 759,90 em 10x de R$ 75,99 sem juros; página também exibe R$ 610,51 com cupom",
             "url": "https://meli.la/1xG9StX",
             "categoria": "Sofás",
-            "dica": "Especificações observadas: 2 lugares; Revestimento em suede (conforme título); Madeira (conforme título); Inclui almofadas (conforme título) Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Características: 2 lugares; Revestimento em suede (conforme título); Madeira (conforme título); Inclui almofadas (conforme título) Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Kit Namoradeira Reforçada + 2 Poltronas Decorativas Sala",
             "preco": "R$ 800,00; 10x R$ 80,01 sem juros (conforme exibido na página de destino)",
             "url": "https://meli.la/2p3DgB6",
             "categoria": "Sofás",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Sofá Retrátil Reclinável 4 Lugares Usb Suede 2,30m Santiago Cor Grafite Desenho do tecido Liso",
             "preco": "R$ 1.439; 10x de R$ 143,99 sem juros; com cupom R$ 1.310",
             "url": "https://meli.la/2h4xyF4",
             "categoria": "Sofás",
-            "dica": "Especificações observadas: 4 lugares; USB; Suede; 2,30 m; cor grafite; desenho do tecido liso Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Características: 4 lugares; USB; Suede; 2,30 m; cor grafite; desenho do tecido liso Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Sofá 2 Lugares Retrátil Lubeck Suede Azul Marinho 140 Cm Azul-marinho",
             "preco": "R$ 855,59 no Pix; ou R$ 929,99 em 10x de R$ 93 sem juros; R$ 809,59 com cupom",
             "url": "https://meli.la/2bQhuCm",
             "categoria": "Sofás",
-            "dica": "Especificações observadas: Sofá de 2 lugares; Retrátil; Revestimento Suede; Cor azul-marinho; 140 cm A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Sofá de 2 lugares; Retrátil; Revestimento Suede; Cor azul-marinho; 140 cm Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Sofá 4 Lugares Retrátil Reclinável Velosuede Neon Next Sofás Chumbo",
             "preco": "R$ 1.690 no Pix; R$ 1.779 em outros meios (na página de destino). O texto extraído da página também exibiu R$ 1.519 e R$ 1.390 com cupom, divergindo da captura visível.",
             "url": "https://meli.la/18wDhn3",
             "categoria": "Sofás",
-            "dica": "Especificações observadas: 4 lugares; Retrátil; Reclinável; Velosuede; Chumbo A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: 4 lugares; Retrátil; Reclinável; Velosuede; Chumbo Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Sofá-cama Retrátil Reclinável 3 Lugares Linho 2,00m Ipanema Cor Cru",
             "preco": "R$ 1.165 com cupom; página social também mostra R$ 1.295 e 10x R$ 129,54 sem juros",
             "url": "https://meli.la/2rzCtNQ",
             "categoria": "Sofás",
-            "dica": "Especificações observadas: 3 lugares; linho; 2,00 m; cor cru; retrátil e reclinável A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: 3 lugares; linho; 2,00 m; cor cru; retrátil e reclinável Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Sofá 3 Lugares Larissa Suede Cinza",
             "preco": "R$ 1.029 (14% OFF); 10x de R$ 103 sem juros; R$ 940 com cupom",
             "url": "https://meli.la/1LwEzBb",
             "categoria": "Sofás",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Sofá De Canto 5 Lugares Sued Qatar Flash Estofados Cinza",
             "preco": "R$ 894,61; 12x de R$ 86,51; R$ 804,61 com cupom",
             "url": "https://meli.la/1SLvS9n",
             "categoria": "Sofás",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Sofá Cama Nami, 1,88m Xpand Tech, Tecido Velourê, Cama Inbox, Cinza Liso",
             "preco": "R$ 1.499; 10x de R$ 149,90 sem juros; R$ 1.369 com cupom",
             "url": "https://meli.la/1C7TsAt",
             "categoria": "Sofás",
-            "dica": "Especificações observadas: Sofá-cama Nami; 1,88 m; Xpand Tech; Tecido Velourê; Cama Inbox; Cinza liso Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Características: Sofá-cama Nami; 1,88 m; Xpand Tech; Tecido Velourê; Cama Inbox; Cinza liso Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Sofá Cama Sérvia 2,00m Bege Linho Rústico - King House",
             "preco": "R$ 1.484 no Pix (10% OFF); R$ 1.649 em 10x de R$ 164,99 sem juros; R$ 1.368 com cupom",
             "url": "https://meli.la/14wLZ2r",
             "categoria": "Sofás",
-            "dica": "Especificações observadas: Sofá-cama; 2,00 m; Bege; Linho rústico; Marca indicada: King House A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Sofá-cama; 2,00 m; Bege; Linho rústico; Marca indicada: King House Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Sofá Decorativo Luxo 3 Lugares 1,80m Bouclê Nobre Terracota Confortável Versátil Pés Em Madeira Eucalipto Acompanha Almofadas Decorativas Ideal Para Recepção Sala Studio",
             "preco": "R$ 993,29; 10x de R$ 99,33 sem juros (conforme página de destino)",
             "url": "https://meli.la/1o67KST",
             "categoria": "Sofás",
-            "dica": "Especificações observadas: 3 lugares; 1,80 m; Bouclê nobre terracota; Pés em madeira eucalipto; Acompanha almofadas decorativas A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: 3 lugares; 1,80 m; Bouclê nobre terracota; Pés em madeira eucalipto; Acompanha almofadas decorativas Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Sofá Orgânico Curvo Feijão Amore Confortável Sala Estúdio",
             "preco": "R$ 580 (12x de R$ 56,09, conforme exibido na página social)",
             "url": "https://meli.la/2gtFhy2",
             "categoria": "Sofás",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Sofá Naty Curvo 2 Lugares Corino Confortável Orgânico Feijão",
             "preco": "R$ 640 (10x de R$ 64 sem juros; desconto exibido de 28%)",
             "url": "https://meli.la/1v5yWob",
             "categoria": "Sofás",
-            "dica": "Especificações observadas: 2 lugares; Revestimento Corino; Formato curvo/orgânico Feijão Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Características: 2 lugares; Revestimento Corino; Formato curvo/orgânico Feijão Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Sofá 4 Lugares Beny Com Chaise Esquerdo Linho Bege Bege",
             "preco": "R$ 1.399 (10x de R$ 139,90 sem juros)",
             "url": "https://meli.la/2aUe6pW",
             "categoria": "Sofás",
-            "dica": "Especificações observadas: 4 lugares; Chaise esquerdo; Linho bege Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Características: 4 lugares; Chaise esquerdo; Linho bege Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Sofá Retrátil Reclinável Aconchego 2,70m Bouclê Cinza Cinza",
             "preco": "R$ 2.293 (30% OFF); 10x de R$ 229,31 sem juros; R$ 2.053 com cupom",
             "url": "https://meli.la/348gb8p",
             "categoria": "Sofás",
-            "dica": "Especificações observadas: Retrátil e reclinável (conforme título); 2,70 m (conforme título); Bouclê; Cinza Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Características: Retrátil e reclinável (conforme título); 2,70 m (conforme título); Bouclê; Cinza Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Sofá Retrátil Reclinável Zurique 2,70m Suede Velut Marrom Molas no Assento - King House",
             "preco": "R$ 2.299; 10x de R$ 229,90 sem juros; R$ 2.059 com cupom (conforme exibido na página de destino)",
             "url": "https://meli.la/1xRCGWZ",
             "categoria": "Sofás",
-            "dica": "Especificações observadas: 2,70 m; Suede Velut; Marrom; Molas no assento; Retrátil e reclinável A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: 2,70 m; Suede Velut; Marrom; Molas no assento; Retrátil e reclinável Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Sofá Canto Retrátil Reclinável Molas 3,00x2,00 Esq Virginia Cinza Suede",
             "preco": "R$ 3.074 (28% OFF); 10x R$ 307,48 sem juros; R$ 2.835 com cupom",
             "url": "https://meli.la/29sW5jh",
             "categoria": "Sofás",
-            "dica": "Especificações observadas: Sofá de canto; Retrátil e reclinável; Com molas; Dimensões indicadas no título: 3,00 x 2,00; Lado esquerdo (Esq); Cor cinza; Revestimento Suede A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Sofá de canto; Retrátil e reclinável; Com molas; Dimensões indicadas no título: 3,00 x 2,00; Lado esquerdo (Esq); Cor cinza; Revestimento Suede Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Sofá Curvo Orgânico Feijão 2 Lugares Confortável 130 Cm",
             "preco": "R$ 441,28 (12x de R$ 42,67 exibido)",
             "url": "https://meli.la/324UeQn",
             "categoria": "Sofás",
-            "dica": "Especificações observadas: 2 lugares; 130 cm Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Características: 2 lugares; 130 cm Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Sofá Living Malibu 230cm Bege Bouclê King House",
             "preco": "R$ 1.786; 10x de R$ 178,66 sem juros; R$ 1.657 com cupom",
             "url": "https://meli.la/2eBgtBB",
             "categoria": "Sofás",
-            "dica": "Especificações observadas: 230 cm (conforme título); Bege; Bouclê; King House Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Características: 230 cm (conforme título); Bege; Bouclê; King House Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Sofá Cama Reclinavel Retratil + De 3 Metros Linho E Rodinhas",
             "preco": "R$ 1.929 no Pix; ou R$ 2.097 em 10x de R$ 209,70 sem juros",
             "url": "https://meli.la/21nPS2E",
             "categoria": "Sofás",
-            "dica": "Especificações observadas: Sofá-cama; Reclinável; Retrátil; Mais de 3 metros; Linho; Rodinhas Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Características: Sofá-cama; Reclinável; Retrátil; Mais de 3 metros; Linho; Rodinhas Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Sofá 2 Lugares Pequeno Confortável 1,40 Mts Alice Arapongas Marrom Liso",
             "preco": "R$ 542; R$ 492 com cupom; 10x R$ 54,20 sem juros",
             "url": "https://meli.la/1CTwjkt",
             "categoria": "Sofás",
-            "dica": "Especificações observadas: 2 lugares; 1,40 m; Modelo Alice; Arapongas; Marrom liso A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: 2 lugares; 1,40 m; Modelo Alice; Arapongas; Marrom liso Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Sofá Retrátil E Reclinável Em Couríssimo Areia Bege",
             "preco": "R$ 12.955; 10x de R$ 1.295 sem juros (conforme exibido na página de destino)",
             "url": "https://meli.la/2oLSiCq",
             "categoria": "Sofás",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Sofá Modular Com Chaise Lançamento Linho Cinza Liso",
             "preco": "R$ 4.699; 10x de R$ 469,90 sem juros",
             "url": "https://meli.la/2Brz2Hf",
             "categoria": "Sofás",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Sofá Milão 2 Lugares Compacto em Courino Preto Moderno para Sala",
             "preco": "R$ 810,50 (10x de R$ 81,05 sem juros)",
             "url": "https://meli.la/2LY217K",
             "categoria": "Sofás",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Sofá 3 Lugares Pés Madeira Bouclê Off-white E Corino Marrom Bege Boucle/couro Sintetico",
             "preco": "R$ 2.867 com cupom (na página hero); também indicado: 10x R$ 310,70 sem juros",
             "url": "https://meli.la/2UFUxgR",
             "categoria": "Sofás",
-            "dica": "Especificações observadas: 3 lugares; Pés de madeira; Bouclê off-white e corino marrom/bege (couro sintético) Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Características: 3 lugares; Pés de madeira; Bouclê off-white e corino marrom/bege (couro sintético) Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Namoradeira Poltrona Estela Sala De Estar Luxo Conforto Caramelo E Bege Linho",
             "preco": "R$ 672; 10x de R$ 67,20 sem juros (conforme exibido na página de destino)",
             "url": "https://meli.la/2YwXhqz",
             "categoria": "Sofás",
-            "dica": "Especificações observadas: Modelo/tipo: namoradeira poltrona Estela; Cores indicadas no título: caramelo e bege; Material indicado no título: linho; Frete grátis (conforme página de destino) Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Características: Modelo/tipo: namoradeira poltrona Estela; Cores indicadas no título: caramelo e bege; Material indicado no título: linho; Frete grátis (conforme página de destino) Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Sofá-cama 2 Lugares Reclinável Veludo Captone Estrutura Madeira Cinza 130x190cm",
             "preco": "R$ 962; 12x R$ 93,39 (parcelado, conforme exibido na página de destino)",
             "url": "https://meli.la/2aKEhSb",
             "categoria": "Sofás",
-            "dica": "Especificações observadas: 2 lugares; Reclinável; Veludo Captone; Estrutura de madeira; Cinza; 130x190 cm A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: 2 lugares; Reclinável; Veludo Captone; Estrutura de madeira; Cinza; 130x190 cm Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Sofá Retrátil e Reclinável 4 Lugares Suede com USB e Porta-copos 2,30m Milão - Preto",
             "preco": "R$ 1.899 (5% OFF); R$ 1.719 com cupom; 10x de R$ 189,90 sem juros",
             "url": "https://meli.la/1STt4MK",
             "categoria": "Sofás",
-            "dica": "Especificações observadas: 4 lugares; retrátil e reclinável; revestimento suede; USB; porta-copos; 2,30 m; cor preta; modelo Milão A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: 4 lugares; retrátil e reclinável; revestimento suede; USB; porta-copos; 2,30 m; cor preta; modelo Milão Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Sofá de Canto 5 Lug Toronto Base de Madeira Corino Bege",
-            "preco": "Preço não capturado; confira no anúncio.",
+            "preco": "Preço não informado — confira no anúncio.",
             "url": "https://meli.la/2iwaSVZ",
             "categoria": "Sofás",
-            "dica": "Especificações observadas: 5 lugares; Modelo Toronto; Base de madeira; Revestimento corino; Cor bege O preço não apareceu na consulta; confira no anúncio. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: 5 lugares; Modelo Toronto; Base de madeira; Revestimento corino; Cor bege O preço não apareceu na consulta; confirme o valor no anúncio. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Sofá-cama 3 Lugares Casal Reclinável Linho Matrix Esther Areia",
             "preco": "R$ 1.516 (10% OFF no Pix); ou R$ 1.563 em 10x R$ 156,39 sem juros",
             "url": "https://meli.la/2uBMprx",
             "categoria": "Sofás",
-            "dica": "Especificações observadas: 3 lugares; casal; reclinável; linho; cor areia A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: 3 lugares; casal; reclinável; linho; cor areia Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Sofá 2 Lugares Chesterfield Clássico Duque",
             "preco": "R$ 1.494; 10x de R$ 149,41 sem juros; R$ 1.404 com cupom",
             "url": "https://meli.la/1dAYR5T",
             "categoria": "Sofás",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Guarda Roupa Casal Com Espelho 3 Portas Correr Paris",
             "preco": "R$ 869,89 (15% OFF no Pix com cupom); R$ 977,55 em 10x de R$ 97,76 sem juros; R$ 788,89 com cupom",
             "url": "https://meli.la/1nH4gan",
             "categoria": "Guarda-roupas",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Guarda Roupa Solteiro Roma 2 Portas Correr 2gav C/ Espelho",
             "preco": "R$ 649,61 (no Pix)",
             "url": "https://meli.la/1BG763J",
             "categoria": "Guarda-roupas",
-            "dica": "Especificações observadas: Solteiro; 2 portas de correr; 2 gavetas; Com espelho Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Características: Solteiro; 2 portas de correr; 2 gavetas; Com espelho Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Guarda Roupa Casal com Espelho 3 Portas Correr Sevilha",
             "preco": "R$ 1.799 (7% OFF); R$ 1.620 com cupom (conforme página de destino)",
             "url": "https://meli.la/2vNY6Ld",
             "categoria": "Guarda-roupas",
-            "dica": "Especificações observadas: Com espelho; 3 portas de correr; Classificação 4,3 de 5 estrelas; Mais de 1.000 vendidos A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Com espelho; 3 portas de correr; Classificação 4,3 de 5 estrelas; Mais de 1.000 vendidos Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Guarda Roupa Casal 3 Portas Correr 2 Gavetas Paris",
             "preco": "R$ 819,21 (7% OFF); 10x de R$ 81,92 sem juros; R$ 729,21 com cupom",
             "url": "https://meli.la/1JiFNcb",
             "categoria": "Guarda-roupas",
-            "dica": "Especificações observadas: 3 portas de correr; 2 gavetas A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: 3 portas de correr; 2 gavetas Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Guarda Roupa Casal 8 Portas E 6 Gavetas Master Branco Branco",
             "preco": "R$ 1.437; 10x de R$ 143,75 sem juros (observado na página social)",
             "url": "https://meli.la/147omG1",
             "categoria": "Guarda-roupas",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Armario Multiuso Cordoba 2 Pts. 7 Prateleiras Chave Branco",
             "preco": "R$ 457,69; 12x de R$ 44,26",
             "url": "https://meli.la/1YS2PSc",
             "categoria": "Guarda-roupas",
-            "dica": "Especificações observadas: 2 portas; 7 prateleiras; com chave; branco A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: 2 portas; 7 prateleiras; com chave; branco Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Armário Quarto Multiuso Sapatos Livros Organizador",
             "preco": "R$ 253,51 (12x R$ 24,80, conforme cartão principal)",
             "url": "https://meli.la/2DGtzvM",
             "categoria": "Guarda-roupas",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Guarda Roupa Casal Grande 3 Portas Correr 6 Gavetas Sevilha",
             "preco": "R$ 1.649; 10x de R$ 164,99 sem juros; R$ 1.470 com cupom",
             "url": "https://meli.la/2wkZ8rY",
             "categoria": "Guarda-roupas",
-            "dica": "Especificações observadas: 3 portas de correr; 6 gavetas A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: 3 portas de correr; 6 gavetas Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Guarda-roupa Modulado Com Vidro Reflecta E Led Mdf Off White",
             "preco": "R$ 4.559; 10x de R$ 456 sem juros",
             "url": "https://meli.la/2vRfggG",
             "categoria": "Guarda-roupas",
-            "dica": "Especificações observadas: MDF; Off White; Vidro Reflecta; LED A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: MDF; Off White; Vidro Reflecta; LED Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Guarda-roupa Casal 6 Portas Com Pés Com Led Imperatriz",
             "preco": "R$ 3.249; 10x de R$ 325 sem juros",
             "url": "https://meli.la/1Wap2Vv",
             "categoria": "Guarda-roupas",
-            "dica": "Especificações observadas: 6 portas; com pés; com LED A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: 6 portas; com pés; com LED Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Guarda-roupa Casal Com Led 6 Portas Com Vidro Reflecta Freijó",
-            "preco": "Preço não capturado; confira no anúncio.",
+            "preco": "Preço não informado — confira no anúncio.",
             "url": "https://meli.la/2i9cZV1",
             "categoria": "Guarda-roupas",
-            "dica": "Especificações observadas: Casal; 6 portas; Com LED; Com vidro reflecta; Freijó O preço não apareceu na consulta; confira no anúncio. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Casal; 6 portas; Com LED; Com vidro reflecta; Freijó O preço não apareceu na consulta; confirme o valor no anúncio. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Guarda-roupa Casal 6 Portas Reflecta Com Pés E Led Naturale",
             "preco": "R$ 3.879 (10x de R$ 387,92 sem juros; página também indica 9% OFF)",
             "url": "https://meli.la/222VeSL",
             "categoria": "Guarda-roupas",
-            "dica": "Especificações observadas: 6 portas; Reflecta; com pés; com LED; Naturale A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: 6 portas; Reflecta; com pés; com LED; Naturale Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Guarda-roupa Casal Com 6 Portas Reflecta Com Pés 100% MDF Off White",
             "preco": "R$ 2.717",
             "url": "https://meli.la/2W7WmeH",
             "categoria": "Guarda-roupas",
-            "dica": "Especificações observadas: 6 portas; com pés; 100% MDF; cor Off White A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: 6 portas; com pés; 100% MDF; cor Off White Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Guarda-Roupa Casal Gelius Móveis Lumina de 6 Portas e 6 Gavetas com LED",
             "preco": "R$ 4.549 no Pix; ou R$ 4.749 em 10x de R$ 475 sem juros",
             "url": "https://meli.la/1paDYCa",
             "categoria": "Guarda-roupas",
-            "dica": "Especificações observadas: 6 portas; 6 gavetas; com LED; Marca indicada: Gelius Móveis; Linha/modelo indicado: Lumina A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: 6 portas; 6 gavetas; com LED; Marca indicada: Gelius Móveis; Linha/modelo indicado: Lumina Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Guarda Roupa Casal 8 Portas 6 Gavetas Master Santos Andirá Jatobá",
             "preco": "R$ 1.249; 10x de R$ 125 sem juros; R$ 1.160 com cupom",
             "url": "https://meli.la/1Wd66XC",
             "categoria": "Guarda-roupas",
-            "dica": "Especificações observadas: 8 portas; 6 gavetas; Modelo Master; Santos Andirá; Jatobá A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: 8 portas; 6 gavetas; Modelo Master; Santos Andirá; Jatobá Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Guarda-roupa Casal Ripado Com Espelhos 2 Portas E 4 Wt",
             "preco": "R$ 1.719 (10x R$ 172 sem juros; página de destino)",
             "url": "https://meli.la/2wCKMSV",
             "categoria": "Guarda-roupas",
-            "dica": "Especificações observadas: Casal; Ripado; Com espelhos; 2 portas A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Casal; Ripado; Com espelhos; 2 portas Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Guarda-Roupa Solteiro Yescasa 2 Portas com Espelho 131x202cm MDP",
             "preco": "R$ 1.099; 10x R$ 110 sem juros",
             "url": "https://meli.la/2XWvzn9",
             "categoria": "Guarda-roupas",
-            "dica": "Especificações observadas: 2 portas; com espelho; 131x202cm; MDP A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: 2 portas; com espelho; 131x202cm; MDP Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Guarda-roupa Casal Com 6 Portas Reflecta Com Pés 100% Mdf Naturale",
             "preco": "R$ 2.617 (22% OFF no Pix); ou R$ 3.079 em 10x R$ 308 sem juros",
             "url": "https://meli.la/1mqCxYY",
             "categoria": "Guarda-roupas",
-            "dica": "Especificações observadas: 6 portas; com pés; 100% MDF; acabamento Naturale A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: 6 portas; com pés; 100% MDF; acabamento Naturale Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Guarda-Roupa Casal Zanzini Atraente Com 2 Portas de Correr e 6 Gavetas Branco Absoluto",
             "preco": "R$ 2.999; 10x de R$ 300 sem juros",
             "url": "https://meli.la/1H6o99G",
             "categoria": "Guarda-roupas",
-            "dica": "Especificações observadas: 2 portas de correr; 6 gavetas; Cor: Branco Absoluto; Marca indicada na página: Zanzini Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Características: 2 portas de correr; 6 gavetas; Cor: Branco Absoluto; Marca indicada na página: Zanzini Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Armario Lavanderia Multiuso 2 Portas",
             "preco": "R$ 423,61; 8x de R$ 52,95 sem juros",
             "url": "https://meli.la/1n5ihvV",
             "categoria": "Guarda-roupas",
-            "dica": "Especificações observadas: 2 portas A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: 2 portas Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Guarda-roupa 4 Portas 4 Gavetas Americano Henn Branco",
             "preco": "R$ 1.187 com cupom (6% OFF); ou R$ 1.263 em 10x de R$ 126,30 sem juros",
             "url": "https://meli.la/2RP85dv",
             "categoria": "Guarda-roupas",
-            "dica": "Especificações observadas: 4 portas; 4 gavetas; Marca Henn; Cor branca Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Características: 4 portas; 4 gavetas; Marca Henn; Cor branca Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Guarda-roupa Casal 6 Portas 4 Gavetas Espresso Móveis Nova York Duna MDP/MDF",
             "preco": "R$ 2.324; 12x de R$ 223,47 (modalidade parcelada exibida)",
             "url": "https://meli.la/2LUPtGw",
             "categoria": "Guarda-roupas",
-            "dica": "Especificações observadas: 6 portas; 4 gavetas; MDP/MDF; Marca: Espresso Móveis; Modelo: Nova York Duna Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Características: 6 portas; 4 gavetas; MDP/MDF; Marca: Espresso Móveis; Modelo: Nova York Duna Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Guarda Roupa Casal Ripado 6 Portas 6 Gavetas 275cm Espresso",
             "preco": "R$ 2.259 (10x de R$ 226 sem juros, conforme página social)",
             "url": "https://meli.la/1DSDii2",
             "categoria": "Guarda-roupas",
-            "dica": "Especificações observadas: Casal; 6 portas; 6 gavetas; 275 cm; Espresso Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Características: Casal; 6 portas; 6 gavetas; 275 cm; Espresso Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Guarda-Roupa Casal Reno de MDF com 6 Portas, 6 Gavetas e Espelho",
             "preco": "R$ 2.158; 10x R$ 215,87 sem juros (conforme página de destino)",
             "url": "https://meli.la/1kTfP2o",
             "categoria": "Guarda-roupas",
-            "dica": "Especificações observadas: MDF; 6 portas; 6 gavetas; espelho A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: MDF; 6 portas; 6 gavetas; espelho Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Cadeira de sol para piscina / espreguiçadeira de corda náutica",
-            "preco": "Preço não capturado; confira no anúncio.",
+            "preco": "Preço não informado — confira no anúncio.",
             "url": "https://meli.la/2XzxmFQ",
             "categoria": "Cadeiras e banquetas",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. O preço não apareceu na consulta; confira no anúncio. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Confira as especificações completas no anúncio. O preço não apareceu na consulta; confirme o valor no anúncio. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Cadeira Gamer Racer Fx Falcon Reclinavel Giratoria Mgm Flex",
             "preco": "R$ 508,56; 10x de R$ 50,86 sem juros",
             "url": "https://meli.la/1rGfqsk",
             "categoria": "Cadeiras e banquetas",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Kit 4 Cadeiras De Jantar Charles Eames Wood Leda Design",
             "preco": "R$ 553,90 com cupom (44% OFF)",
             "url": "https://meli.la/1Q2kyLe",
             "categoria": "Cadeiras e banquetas",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Kit 2 Banco Banquetas Baixa Cromada C/ Encosto",
             "preco": "R$ 362,73 (7x de R$ 51,82 sem juros)",
             "url": "https://meli.la/33G9pFV",
             "categoria": "Cadeiras e banquetas",
-            "dica": "Especificações observadas: Kit com 2 banquetas; Baixa; Cromada; Com encosto A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Kit com 2 banquetas; Baixa; Cromada; Com encosto Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "01 Banqueta Alta Com Encosto Madeira Forte Natural Envernizado",
             "preco": "R$ 214,56; 6x de R$ 35,76 sem juros",
             "url": "https://meli.la/1cdmR18",
             "categoria": "Cadeiras e banquetas",
-            "dica": "Especificações observadas: Banqueta alta com encosto; Madeira forte natural envernizado Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Características: Banqueta alta com encosto; Madeira forte natural envernizado Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Kit 2 Banqueta Tolix Stool Iron Design Metal Industrial 76cm",
             "preco": "R$ 418,90; 12x R$ 40,51; R$ 25 OFF com cupom (conforme captura da página social)",
             "url": "https://meli.la/28spmAx",
             "categoria": "Cadeiras e banquetas",
-            "dica": "Especificações observadas: Kit com 2 banquetas; Design Tolix Stool Iron; Altura indicada no título: 76 cm A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Kit com 2 banquetas; Design Tolix Stool Iron; Altura indicada no título: 76 cm Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Kit 3 Banqueta Cadeira Alta Cozinha Balcão Promoção",
             "preco": "R$ 422; 12x de R$ 40,81",
             "url": "https://meli.la/1G4DGnn",
             "categoria": "Cadeiras e banquetas",
-            "dica": "Especificações observadas: Kit com 3 banquetas; Banqueta alta; Indicada no título para cozinha e balcão; Marca: Itagold A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Kit com 3 banquetas; Banqueta alta; Indicada no título para cozinha e balcão; Marca: Itagold Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Chaise Barcelona Em Alumínio Para Área, Piscina, Jardim",
             "preco": "R$ 2.849 (10x R$ 284,93 sem juros); R$ 2.609 com cupom",
             "url": "https://meli.la/14kT55i",
             "categoria": "Cadeiras e banquetas",
-            "dica": "Especificações observadas: Título especifica chaise Barcelona em alumínio para área, piscina e jardim. Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Características: Título especifica chaise Barcelona em alumínio para área, piscina e jardim. Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Kit 4 Cadeiras Sala De Jantar Estofada Linho Encosto Tela Liso Madeira Linho Bege",
             "preco": "R$ 1.265; 10x R$ 126,56 sem juros",
             "url": "https://meli.la/1uLVYrH",
             "categoria": "Cadeiras e banquetas",
-            "dica": "Especificações observadas: Kit com 4 cadeiras (conforme título); Estofada em linho (conforme título); Encosto em tela (conforme título); Madeira; cor/tecido informados no título como linho bege Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Características: Kit com 4 cadeiras (conforme título); Estofada em linho (conforme título); Encosto em tela (conforme título); Madeira; cor/tecido informados no título como linho bege Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Kit 3 Banquetas Bancada Alta Madeira Cozinha Bistro Balcão Bege/nature",
             "preco": "R$ 1.049; 10x R$ 104,96 sem juros",
             "url": "https://meli.la/1dHrj3Z",
             "categoria": "Cadeiras e banquetas",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Cômoda Gaveteiro 8 Gavetas Para Quarto Com Pés Raissa",
             "preco": "R$ 319,90 (12x de R$ 31,29)",
             "url": "https://meli.la/1P9v4f3",
             "categoria": "Cômodas",
-            "dica": "Especificações observadas: 8 gavetas; com pés A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: 8 gavetas; com pés Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Comoda Raissa 8 Gavetas Com Pés",
             "preco": "R$ 365,41 no Pix (23% OFF); R$ 429,90 em 8x de R$ 53,74 sem juros; a página também exibia R$ 322,91 com cupom",
             "url": "https://meli.la/2Mepjhe",
             "categoria": "Cômodas",
-            "dica": "Especificações observadas: 8 gavetas; com pés Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Características: 8 gavetas; com pés Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Comoda Quarto 5 Gavetas Organizador Multiuso Mdf/mdp Moderna Cedro",
             "preco": "R$ 557,51; 10x de R$ 55,75 sem juros",
             "url": "https://meli.la/2L3VcGu",
             "categoria": "Cômodas",
-            "dica": "Especificações observadas: 5 gavetas; Organizador multiuso; MDF/MDP; Moderna Cedro A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: 5 gavetas; Organizador multiuso; MDF/MDP; Moderna Cedro Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Armário Aéreo De Cozinha 150cm 3 Portas Argélia - Lumil",
             "preco": "R$ 389,47; 7x R$ 55,64 sem juros",
             "url": "https://meli.la/2CpeXxf",
             "categoria": "Armários",
-            "dica": "Especificações observadas: 150 cm; 3 portas; Marca/modelo mostrado no título: Lumil Argélia A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: 150 cm; 3 portas; Marca/modelo mostrado no título: Lumil Argélia Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Banco De Madeira Francês 7 Reguas 150 Cm Marrom",
             "preco": "R$ 640; 10x de R$ 64 sem juros",
             "url": "https://meli.la/13ExxWf",
             "categoria": "Outros móveis",
-            "dica": "Especificações observadas: 7 réguas; 150 cm; Marrom Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Características: 7 réguas; 150 cm; Marrom Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Armário Sapateira 4 Portas Basculante Safira",
             "preco": "R$ 239,90 (12x de R$ 23,75; página também exibia R$ 40 OFF com cupom)",
             "url": "https://meli.la/1DknMss",
             "categoria": "Outros móveis",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Gabinete De Pia Gemeos 2,00m",
             "preco": "R$ 419,90; 8x R$ 52,49 sem juros; R$ 369,90 com Cupom (conforme página hero)",
             "url": "https://meli.la/1DTWJtN",
             "categoria": "Outros móveis",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Armário Sapateira Organizadora 3 Portas Safira",
             "preco": "R$ 179,90 (preço exibido na página de destino; 12x de R$ 17,78; também indicada oferta de R$ 10 OFF com cupom)",
             "url": "https://meli.la/22QdVVR",
             "categoria": "Outros móveis",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Estante Plástica Preta Com 5 Prateleiras Agraplast 872 Preto",
             "preco": "R$ 86,40",
             "url": "https://meli.la/2SfTHVy",
             "categoria": "Outros móveis",
-            "dica": "Especificações observadas: Estante plástica preta; 5 prateleiras; Agraplast 872 A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Estante plástica preta; 5 prateleiras; Agraplast 872 Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Rede De Dormir Descanso Casal Reforçada Premium - Life",
             "preco": "R$ 78,90",
             "url": "https://meli.la/2CvHftD",
             "categoria": "Outros móveis",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Puff Retro Suede Pé Palito Descanso De Pé",
             "preco": "R$ 244,81 (15% OFF); 6x de R$ 40,80 sem juros",
             "url": "https://meli.la/2ZAmwWW",
             "categoria": "Outros móveis",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Estante Com Porta - Madeira - Cor Antique - Cr922 Marrom Antique",
             "preco": "R$ 699; 10x de R$ 69,90 sem juros (conforme página social)",
             "url": "https://meli.la/16ggmXd",
             "categoria": "Outros móveis",
-            "dica": "Especificações observadas: Estante com porta; Madeira; Cor Antique; Marrom Antique A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Estante com porta; Madeira; Cor Antique; Marrom Antique Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Poltrona Confortável Jardim Varanda Fibra Sintética Estofada",
             "preco": "R$ 945,11; 10x de R$ 94,51 sem juros (conforme exibido no perfil afiliado)",
             "url": "https://meli.la/2uetSeH",
             "categoria": "Outros móveis",
-            "dica": "Especificações observadas: Fibra sintética; Estofada; Indicada no título para jardim e varanda; Classificação 5,0 de 5 estrelas; Mais de 25 produtos vendidos A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Fibra sintética; Estofada; Indicada no título para jardim e varanda; Classificação 5,0 de 5 estrelas; Mais de 25 produtos vendidos Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Armário Geladeira Top Class Batrol Branco",
-            "preco": "Preço não capturado; confira no anúncio.",
+            "preco": "Preço não informado — confira no anúncio.",
             "url": "https://meli.la/27SkcZb",
             "categoria": "Outros móveis",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. O preço não apareceu na consulta; confira no anúncio. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Confira as especificações completas no anúncio. O preço não apareceu na consulta; confirme o valor no anúncio. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Balcão Madesa Glamy 60 Cm 1 Porta - Rustic Rustic",
             "preco": "R$ 546,21; 10x de R$ 54,62 sem juros",
             "url": "https://meli.la/1q7Apn8",
             "categoria": "Outros móveis",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Cabeceira Em Placa Estofada Cama Box - 1 Placa 30cmx40cm",
             "preco": "R$ 34 (preço mostrado na página social; modalidade não indicada)",
             "url": "https://meli.la/1Q39kXu",
             "categoria": "Outros móveis",
-            "dica": "Especificações observadas: 1 placa; 30 cm x 40 cm A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: 1 placa; 30 cm x 40 cm Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Arara Dupla Para Roupas Com Sapateira Reforçada Profissional Preto",
             "preco": "R$ 178,99; 5x de R$ 35,80 sem juros",
             "url": "https://meli.la/2eHmrKU",
             "categoria": "Outros móveis",
-            "dica": "Especificações observadas: Arara dupla para roupas; Com sapateira reforçada; Profissional; Preto A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Arara dupla para roupas; Com sapateira reforçada; Profissional; Preto Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Gaveteiro Maia Com Chave Preto Politorno Móveis Preto",
             "preco": "R$ 299,99; 6x de R$ 50 sem juros (conforme página de destino)",
             "url": "https://meli.la/1EBvSqJ",
             "categoria": "Outros móveis",
-            "dica": "Especificações observadas: Com chave; Cor preta; Marca Politorno Móveis A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Com chave; Cor preta; Marca Politorno Móveis Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Poltrona Barcelona Base Cromada - Couro Natural Caramelo Diversas",
             "preco": "R$ 2.189,00; 10x de R$ 218,90 sem juros",
             "url": "https://meli.la/2E8eKbL",
             "categoria": "Outros móveis",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Armário Multiuso Aéreo Cabideiro Grécia Branco - Lyam Decor",
             "preco": "R$ 202,46; 6x de R$ 33,74 sem juros",
             "url": "https://meli.la/21wFS4s",
             "categoria": "Outros móveis",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Banco De Jardim Frances 7 Réguas 150 Cm Madeira De Lei Praça",
             "preco": "R$ 855,82; 10x de R$ 85,58 sem juros",
             "url": "https://meli.la/2pjCFgV",
             "categoria": "Outros móveis",
-            "dica": "Especificações observadas: Material: Madeira de lei; Comprimento: 150 cm; Tipo: Banco de jardim; Modelo: Frances com 7 réguas; Cor: Natural madeira A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Material: Madeira de lei; Comprimento: 150 cm; Tipo: Banco de jardim; Modelo: Frances com 7 réguas; Cor: Natural madeira Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Penteadeira 5 Gavetas Giulia Yescasa Off White",
             "preco": "R$ 729,99; 10x de R$ 73 sem juros",
             "url": "https://meli.la/15Lquyu",
             "categoria": "Outros móveis",
-            "dica": "Especificações observadas: 5 gavetas; Modelo Giulia; Marca Yescasa; Cor off white Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Características: 5 gavetas; Modelo Giulia; Marca Yescasa; Cor off white Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Penteadeira com Espelho 2 Portas 3 Gavetas Carisma Demóbile",
             "preco": "R$ 519 (35% OFF); 12x de R$ 50,19",
             "url": "https://meli.la/2pbZ6jD",
             "categoria": "Outros móveis",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Cabeceira Queen Madeira Eucalipto Corino Preto Cama Box 160cm",
             "preco": "R$ 385,18 (7x de R$ 55,03 sem juros, conforme página de destino)",
             "url": "https://meli.la/1V66gT8",
             "categoria": "Outros móveis",
-            "dica": "Especificações observadas: Queen; 160 cm; Madeira de eucalipto; Revestimento em corino; Cor preta; Para cama box A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Queen; 160 cm; Madeira de eucalipto; Revestimento em corino; Cor preta; Para cama box Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Cabeceira Casal Estofada 1,40cm + Kit Fixação - Cores Cor Corino Branco",
             "preco": "R$ 365,55; 7x de R$ 52,22 sem juros (conforme página social)",
             "url": "https://meli.la/32wjoWX",
             "categoria": "Outros móveis",
-            "dica": "Especificações observadas: Casal; 1,40 cm; estofada; inclui kit de fixação; corino branco (conforme título exibido) Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Características: Casal; 1,40 cm; estofada; inclui kit de fixação; corino branco (conforme título exibido) Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Armario Aereo 2 Portas 1 Nicho Cozinha Lavanderia 60cm Mdf Cedro",
-            "preco": "Valores divergentes entre registros; confira no anúncio.",
+            "preco": "Preço a confirmar no anúncio.",
             "url": "https://meli.la/1361qSk",
             "categoria": "Outros móveis",
-            "dica": "Especificações observadas: 2 portas; 1 nicho; 60 cm; MDF; Cedro; Indicado no título para cozinha/lavanderia; cozinha/lavanderia Capturas do mesmo link divergiram: R$ 687; 12x de R$ 66,53 | R$ 687,99. Confira o valor atual no anúncio. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: 2 portas; 1 nicho; 60 cm; MDF; Cedro; Indicado no título para cozinha/lavanderia; cozinha/lavanderia Os registros consultados mostraram valores diferentes: R$ 687; 12x de R$ 66,53 | R$ 687,99. Confira o preço vigente no anúncio. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Puff Banco Banqueta Estofada Boucle Decoração Moderno Luxo",
             "preco": "R$ 432,94; 8x de R$ 54,12 sem juros (valor exibido na página social)",
             "url": "https://meli.la/1mHRxqk",
             "categoria": "Outros móveis",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Armário Para Cozinha 13 Portas 2 Gavetas Ágata EB Cinamomo/grafite",
-            "preco": "Valores divergentes entre registros; confira no anúncio.",
+            "preco": "Preço a confirmar no anúncio.",
             "url": "https://meli.la/1d9JwTp",
             "categoria": "Outros móveis",
-            "dica": "Especificações observadas: 13 portas; 2 gavetas; acabamento/cor Cinamomo/grafite; Cinamomo/grafite Capturas do mesmo link divergiram: R$ 1.124 (29% OFF no Pix); ou R$ 1.248 em 10x de R$ 124,90 sem juros; R$ 1.043 com cupom | R$ 1.149 no Pix; R$ 1.248 em 10x de R$ 124,90 sem juros; R$ 1.066 com cupom. Confira o valor atual no anúncio. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: 13 portas; 2 gavetas; acabamento/cor Cinamomo/grafite; Cinamomo/grafite Os registros consultados mostraram valores diferentes: R$ 1.149 no Pix; R$ 1.248 em 10x de R$ 124,90 sem juros; R$ 1.066 com cupom | R$ 1.124 (29% OFF no Pix); ou R$ 1.248 em 10x de R$ 124,90 sem juros; R$ 1.043 com cupom. Confira o preço vigente no anúncio. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Puff Organico Baú Reforçado 3 Em 1 Mesa De Centro Bege",
             "preco": "R$ 662,80; 10x de R$ 66,28 sem juros",
             "url": "https://meli.la/341uj6o",
             "categoria": "Outros móveis",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Armário Multiuso Aéreo Suspenso Com Nicho Cozinha/lavanderia Preto",
             "preco": "R$ 469,59; 9x de R$ 52,18 sem juros",
             "url": "https://meli.la/2WNbb5Y",
             "categoria": "Outros móveis",
-            "dica": "Especificações observadas: Cor preta (conforme título do item); Armário aéreo multiuso com nicho, para cozinha/lavanderia (conforme título do item) A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Cor preta (conforme título do item); Armário aéreo multiuso com nicho, para cozinha/lavanderia (conforme título do item) Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Puff Baú Banqueta Redondo Mesinha De Centro Sala Quarto Luxo Cinza",
             "preco": "R$ 854,99; 12x de R$ 82,68",
             "url": "https://meli.la/2S3ZpdL",
             "categoria": "Outros móveis",
-            "dica": "Especificações observadas: O título identifica o item como puff baú/banqueta redonda e mesinha de centro.; O título informa uso para sala/quarto e cor cinza. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: O título identifica o item como puff baú/banqueta redonda e mesinha de centro.; O título informa uso para sala/quarto e cor cinza. Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Balcão Para Cooktop 4/5 Bocas Cozinha Multiuso Com Nicho Preto",
             "preco": "R$ 998,59; 10x de R$ 99,86 sem juros",
             "url": "https://meli.la/1UqMgWa",
             "categoria": "Outros móveis",
-            "dica": "Especificações observadas: Indicado no título para cooktop de 4/5 bocas; Cozinha multiuso com nicho; Cor preta A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Indicado no título para cooktop de 4/5 bocas; Cozinha multiuso com nicho; Cor preta Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Armário Para Cozinha Balcão Pia Branco",
             "preco": "R$ 362,08; 7x de R$ 51,73 sem juros",
             "url": "https://meli.la/1egC6Sf",
             "categoria": "Outros móveis",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Tábua De Passar Roupa Com Armario Balcão Multiuso 2 Portas Lisa Branco",
             "preco": "R$ 898,99; 12x de R$ 86,93 (modalidade exibida na página; forma de pagamento não especificada)",
             "url": "https://meli.la/22Pnhjk",
             "categoria": "Outros móveis",
-            "dica": "Especificações observadas: Armário/balcão multiuso; 2 portas; Lisa; Branco A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Armário/balcão multiuso; 2 portas; Lisa; Branco Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Armario Aereo 2 Portas 1 Nicho Cozinha Lavanderia 60cm Mdf",
             "preco": "R$ 687,99; 12x de R$ 66,53 (modalidade de pagamento exibida no cartão)",
             "url": "https://meli.la/2S5pxbo",
             "categoria": "Outros móveis",
-            "dica": "Especificações observadas: 2 portas; 1 nicho; 60 cm; MDF; indicado no título para cozinha/lavanderia A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: 2 portas; 1 nicho; 60 cm; MDF; indicado no título para cozinha/lavanderia Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Balcão Armario Para Cooktop 4/5 Bocas Com Nicho Para Forno Cedro",
             "preco": "R$ 998,59; 12x de R$ 96,94",
             "url": "https://meli.la/1shXRkm",
             "categoria": "Outros móveis",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Armário Para Banheiro Lavabo Suspenso Organizador Com Cuba Preto Um Furo",
             "preco": "R$ 454,59; 12x de R$ 43,96 (modalidade parcelada exibida)",
             "url": "https://meli.la/17QXFuk",
             "categoria": "Outros móveis",
-            "dica": "Especificações observadas: Suspenso; Organizador; Com cuba; Preto; Um furo A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: Suspenso; Organizador; Com cuba; Preto; Um furo Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Báu Recamier Sala/quarto Várias Cores 150cm",
             "preco": "R$ 465,20; 9x de R$ 51,69 sem juros",
             "url": "https://meli.la/32BUAG8",
             "categoria": "Outros móveis",
-            "dica": "Especificações observadas: 150 cm; Várias cores A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: 150 cm; Várias cores Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Puff Banco Moderno Courano Luxo Sala Quarto Escritório Loja Preto",
             "preco": "R$ 898; 10x de R$ 89,86 sem juros",
             "url": "https://meli.la/15zFSWq",
             "categoria": "Outros móveis",
-            "dica": "Especificações observadas: Tipo/nome apresentado: puff banco; Courano; Cor preta; Título menciona sala, quarto, escritório e loja Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Características: Tipo/nome apresentado: puff banco; Courano; Cor preta; Título menciona sala, quarto, escritório e loja Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Poltrona Cadeira Exótica Tantra Divã Sofá Quarto Preto Desenho Do Tecido Liso",
             "preco": "R$ 1.650; 10x de R$ 165 sem juros",
             "url": "https://meli.la/1e3tBzD",
             "categoria": "Outros móveis",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Buffet Para Sala De Jantar 3 Portas Jurerê Off White Casa Lustre Design Moderno",
             "preco": "R$ 579,90; 12x de R$ 56,08 (conforme página social)",
             "url": "https://meli.la/2B22SHz",
             "categoria": "Outros móveis",
-            "dica": "Especificações observadas: 3 portas; cor Off White; design moderno Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Características: 3 portas; cor Off White; design moderno Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Cozinha Modulada 6 Peças Com Armário Aéreo 2 Portas Bj",
             "preco": "R$ 2.588; 10x de R$ 258,81 sem juros (conforme página de destino)",
             "url": "https://meli.la/1z38VdK",
             "categoria": "Outros móveis",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Armário de Cozinha Poliman Móveis Clarice 12 Portas 1 Gaveta",
             "preco": "R$ 597,31 (37% OFF no Pix); R$ 678,76 em 10x de R$ 67,88 sem juros; R$ 566,51 com cupom",
             "url": "https://meli.la/1XDN95q",
             "categoria": "Outros móveis",
-            "dica": "Especificações observadas: 12 portas; 1 gaveta Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Características: 12 portas; 1 gaveta Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Cozinha Completa Modulada Americana Com Vidro Reflecta Branco/azul",
             "preco": "R$ 1.275; 10x de R$ 127,50 sem juros; R$ 1.185 com cupom",
             "url": "https://meli.la/2uyBNMC",
             "categoria": "Outros móveis",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Balcão para Cooktop 5 Bocas Turim de MDP Branco Kaiki Móveis",
             "preco": "R$ 169,09 no Pix; R$ 189,99 em outros meios",
             "url": "https://meli.la/2DgEuUN",
             "categoria": "Outros móveis",
-            "dica": "Especificações observadas: Para cooktop de 5 bocas; Material: MDP; Cor: branco; Marca: Kaiki Móveis; Modelo: Turim Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Características: Para cooktop de 5 bocas; Material: MDP; Cor: branco; Marca: Kaiki Móveis; Modelo: Turim Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Armário Para Cozinha 13 Portas 2 Gavetas Agata Cinamomo/off White",
             "preco": "R$ 1.149 (25% OFF no Pix); R$ 1.248 em 10x de R$ 124,90 sem juros; R$ 1.066 com cupom",
             "url": "https://meli.la/1P3Lp9X",
             "categoria": "Outros móveis",
-            "dica": "Especificações observadas: 13 portas; 2 gavetas; Cinamomo/off White A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: 13 portas; 2 gavetas; Cinamomo/off White Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Conjunto de Canto Alemão Viero 2 Cadeiras Bege Mesa Quadrada MDP",
             "preco": "R$ 1.253 (22% OFF no Pix); ou R$ 1.377 em 10x de R$ 137,77 sem juros; a página também mostrava R$ 1.172 com cupom.",
             "url": "https://meli.la/1GrwQSA",
             "categoria": "Outros móveis",
-            "dica": "Especificações observadas: 2 cadeiras; cor bege; mesa quadrada; MDP A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Características: 2 cadeiras; cor bege; mesa quadrada; MDP Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Conjunto Buffet Mônaco E Cristaleira Moss Ec Cumaru/opala",
             "preco": "R$ 1.662 (5% OFF no Pix); R$ 1.749 em 10x R$ 175 sem juros; R$ 1.577 com Cupom",
             "url": "https://meli.la/2ubiQKM",
             "categoria": "Outros móveis",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Confira as especificações completas no anúncio. Preço observado em 06/12/2026; pode mudar. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       },
       {
             "nome": "Cristaleira Londres 2 Portas de Vidro e Gaveta 75x178cm Creme/freijó",
             "preco": "R$ 498,58 (48% OFF no Pix); R$ 541,94 em 10x de R$ 54,19 sem juros",
             "url": "https://meli.la/1y14PBi",
             "categoria": "Outros móveis",
-            "dica": "Especificações observadas: 2 portas de vidro; gaveta; 75x178 cm; cor Creme/freijó Dados registrados em 06/12/2026; preço e disponibilidade podem mudar."
+            "dica": "Características: 2 portas de vidro; gaveta; 75x178 cm; cor Creme/freijó Preço observado em 06/12/2026; pode mudar."
       },
       {
             "nome": "Cristaleira MDF Moderna Off White Gelius Móveis Luminare com Espelho e LED",
-            "preco": "Preço não capturado; confira no anúncio.",
+            "preco": "Preço não informado — confira no anúncio.",
             "url": "https://meli.la/2QVdmcb",
             "categoria": "Outros móveis",
-            "dica": "Nenhuma especificação adicional foi capturada na consulta. O preço não apareceu na consulta; confira no anúncio. A página direta não pôde ser confirmada em uma ou mais consultas (login/verificação); os dados refletem o que apareceu no destaque e devem ser conferidos no anúncio."
+            "dica": "Confira as especificações completas no anúncio. O preço não apareceu na consulta; confirme o valor no anúncio. Algumas informações foram vistas apenas no destaque da oferta; confirme os detalhes e condições no anúncio."
       }
 ]
   },
