@@ -3321,6 +3321,970 @@ export const pins: Pin[] = [
        { nome: "Luminária Pendente Avião Vermelho Infantil Quarto Criança Bebê Menino Menina infantil criança lustre", preco: "R$ 99,90", url: "https://s.shopee.com.br/2BDYO9FYQK", dica: "Avião pendente: tema que meninos adoram. Vermelho combina com decoração vibrante." },
      ],
    },
+  {
+    "id": "pin-shopee-12-12-eletrodomesticos",
+    "slug": "shopee-12-12-eletrodomesticos",
+    "locale": "pt",
+    "titulo": "12.12 da Shopee: achadinhos de eletrodomésticos para sua casa",
+    "descricao": "A campanha 12.12 da Shopee está chegando: reunimos 157 achadinhos para casa e cozinha, de chaleiras e sanduicheiras a air fryers, lavadoras e eletroportáteis. Confira as especificações informadas nos anúncios e compare as ofertas antes de comprar. Preços e descontos foram compartilhados em 05/12/2026 e podem mudar; confira disponibilidade, voltagem, frete e valor final no anúncio.",
+    "imagem": "/assets/images/capa-shopee-12-12.webp",
+    "destaque": true,
+    "categoriaId": "cozinha",
+    "publicadoEm": "2026-12-05",
+    "tags": [
+      "Shopee 12.12",
+      "Eletrodomésticos",
+      "Cozinha",
+      "Air fryer",
+      "Achadinhos",
+      "Ofertas"
+    ],
+    "dicaUso": "No 12.12, confira se o produto está disponível na voltagem adequada (127 V, 220 V ou bivolt), compare o frete e leia as condições do vendedor antes de fechar o pedido. Os preços e percentuais de desconto foram informados nos anúncios consultados em 05/12/2026 e podem mudar. Alguns links podem gerar comissão para o site, sem custo adicional para você.",
+    "links": [
+      {
+        "nome": "Espremedor Elétrico Laranja Limão Frutas Fazer Sucos Recarregável usb",
+        "preco": "R$60,98",
+        "url": "https://s.shopee.com.br/6q2pCAsCaR",
+        "dica": "Preço informado no anúncio; confira o valor final e as condições na Shopee."
+      },
+      {
+        "nome": "Máquina de Waffle 220V 350W Aquecimento Duplo Chapa Antiaderente Casa Cozinha Fazer Panquecas Automático",
+        "preco": "R$55,00",
+        "url": "https://s.shopee.com.br/8AYCmfPmIv",
+        "dica": "Desconto informado: 39%."
+      },
+      {
+        "nome": "127V Air Fryer Forno Elétrico 15L 2 em 1 Visor e Painel Touch Sem Óleo Fritadeira 10 Modos 1350W Bandeja, Cesto e Luva",
+        "preco": "R$442,28",
+        "url": "https://s.shopee.com.br/8VB3BIflyG",
+        "dica": "Desconto informado: 70%."
+      },
+      {
+        "nome": "Fritadeira Air Fryer Oven OliverHome 10L 1500W com 12 Funções, Painel Touch e Visor de Vidro",
+        "preco": "R$321,21",
+        "url": "https://s.shopee.com.br/W8lecN1XE",
+        "dica": "Desconto informado: 49%."
+      },
+      {
+        "nome": "Chaleira Jarra Elétrica Moderna Inox Preta 220v e 110v 1.9L - Desligamento Automático Indicador Luminoso Base 360°",
+        "preco": "R$47,32",
+        "url": "https://s.shopee.com.br/9V3aNBNUCz",
+        "dica": "Desconto informado: 38%."
+      },
+      {
+        "nome": "Air Fryer Fritadeira Eletrica Sem Óleo 6,5l 1500w Preto",
+        "preco": "R$330,66",
+        "url": "https://s.shopee.com.br/4VeuQ0ousb",
+        "dica": "Desconto informado: 20%."
+      },
+      {
+        "nome": "Chaleira Elétrica Térmica Moderno 1.5 L preta e branca 110V/220v OliverHome",
+        "preco": "R$45,35",
+        "url": "https://s.shopee.com.br/1BOSRuEXS5",
+        "dica": "Desconto informado: 47%."
+      },
+      {
+        "nome": "Panificadora 19 Programas Gallant 600w 127v Branca (GPA1E19A_127BR)",
+        "preco": "R$374,66",
+        "url": "https://s.shopee.com.br/9KkAAwrN7R",
+        "dica": "Desconto informado: 13%."
+      },
+      {
+        "nome": "Purificador de Água Ibbl E-Due Prata Bivolt 79073001",
+        "preco": "R$519,20",
+        "url": "https://s.shopee.com.br/5VXRbx9Dmh",
+        "dica": "Desconto informado: 28%."
+      },
+      {
+        "nome": "Fogão Itatiaia Star New Piso 6 Bocas Preto Mesa de Inox Bivolt 3700000474",
+        "preco": "R$795,77",
+        "url": "https://s.shopee.com.br/9fN0ZdIs9C",
+        "dica": "Desconto informado: 26%."
+      },
+      {
+        "nome": "Ar Condicionado LG AI Smart Inverter Voice 12000 BTUs Frio",
+        "preco": "R$2.396,86",
+        "url": "https://s.shopee.com.br/60TiCufhxH",
+        "dica": "Desconto informado: 29%."
+      },
+      {
+        "nome": "Bebedouro Aguo Cadence Natural/Gelada Branco Bivolt BEB110-BIV",
+        "preco": "R$290,44",
+        "url": "https://s.shopee.com.br/1W1IqewMo8",
+        "dica": "Desconto informado: 21%."
+      },
+      {
+        "nome": "Ar Condicionado Split Inverter Philco PAC9QG Espelhado 9000 BTUs Quente e Frio 220V",
+        "preco": "R$2.027,00",
+        "url": "https://s.shopee.com.br/2LaPqD5ZpW",
+        "dica": "Desconto informado: 21%."
+      },
+      {
+        "nome": "Lavadora De Roupas Midea 14Kg Wave Agitador Branca 127V (MA512W140A/WK04)",
+        "preco": "R$1.431,57",
+        "url": "https://s.shopee.com.br/50bB17zQ83",
+        "dica": "Desconto informado: 38%."
+      },
+      {
+        "nome": "400ML 6 Lâminas Espremedor Elétrico Mini Liquidificador Portátil De Suco De Alimentos Misturador Leite Smoothie",
+        "preco": "R$40,00",
+        "url": "https://s.shopee.com.br/3VmNEOMfZK",
+        "dica": "Desconto informado: 14%."
+      },
+      {
+        "nome": "Sanduicheira de silicone para micro-ondas，superfície antiaderente.Serve para pão，asinhas de frango e outros alimentos",
+        "preco": "R$94,91",
+        "url": "https://s.shopee.com.br/4qHkorGqVa",
+        "dica": "Desconto informado: 33%."
+      },
+      {
+        "nome": "Air Fryer Oven Philco 11L 8 Funções Visor 1800W PAF11B",
+        "preco": "R$332,41",
+        "url": "https://s.shopee.com.br/AUw7ZIusUo",
+        "dica": "Desconto informado: 27%."
+      },
+      {
+        "nome": "Air Fryer Britânia 4,2L Dura Mais 1500W BFR38",
+        "preco": "R$171,86",
+        "url": "https://s.shopee.com.br/6An8PMfpys",
+        "dica": "Desconto informado: 28%."
+      },
+      {
+        "nome": "Cozedor De Ovos Portátil Elétrico Cozinha A Vapor 110v/220v",
+        "preco": "R$29,98",
+        "url": "https://s.shopee.com.br/3qPDd5fNbF",
+        "dica": "Desconto informado: 70%."
+      },
+      {
+        "nome": "Liquidificador Mondial L‑99 Turbo 550 W 3 Velocidades",
+        "preco": "R$107,35",
+        "url": "https://s.shopee.com.br/2qWgRH8py5",
+        "dica": "Desconto informado: 35%."
+      },
+      {
+        "nome": "Chaleira Elétrica Jarra 1.8L Café Chá Inox 220v",
+        "preco": "R$38,69",
+        "url": "https://s.shopee.com.br/qlc3cGWnw",
+        "dica": "Desconto informado: 61%."
+      },
+      {
+        "nome": "3L Picador De Alimentos Moedor De Carne Mixer Elétrica Processador Cozinha Casa Alho - 110v-220v",
+        "preco": "R$69,00",
+        "url": "https://s.shopee.com.br/3VmNEXN5di",
+        "dica": "Desconto informado: 57%."
+      },
+      {
+        "nome": "1.8L Panela De Arroz Elétrica Multi-Camadas/De Dupla Camada Dormitório Doméstico Funções",
+        "preco": "R$64,99",
+        "url": "https://s.shopee.com.br/1W1IqsQJRq",
+        "dica": "Desconto informado: 67%."
+      },
+      {
+        "nome": "Batedeira Mondial 400W Prática",
+        "preco": "R$89,50",
+        "url": "https://s.shopee.com.br/3VmNEa9A2E",
+        "dica": "Desconto informado: 11%."
+      },
+      {
+        "nome": "Cozedor Elétrico Multifuncional De Ovo Milho A Vapor De Leite Rápido De Tripla Camada Coze",
+        "preco": "R$32,98",
+        "url": "https://s.shopee.com.br/4B241po99l",
+        "dica": "Desconto informado: 34%."
+      },
+      {
+        "nome": "2 Litro Triturador De Alimentos Carne e Legumes Elétrico Multiprocessador 2 Modos Bivolt Inox Fácil De Limpar",
+        "preco": "R$72,88",
+        "url": "https://s.shopee.com.br/8KrczVxro5",
+        "dica": "Desconto informado: 50%."
+      },
+      {
+        "nome": "Chaleira Elétrica Térmica Moderno 1.5 L preta e branca 110V/220v OliverHome",
+        "preco": "R$47,90",
+        "url": "https://s.shopee.com.br/6An8PYA6wf",
+        "dica": "Desconto informado: 47%."
+      },
+      {
+        "nome": "Batedeira Planetária Britânia BBP760P Power Plus Preta 700W",
+        "preco": "R$227,91",
+        "url": "https://s.shopee.com.br/3B9Wq4XvG4",
+        "dica": "Desconto informado: 52%."
+      },
+      {
+        "nome": "Processador Compacto Britânia 300W Turbo Preto BMP900P",
+        "preco": "R$85,50",
+        "url": "https://s.shopee.com.br/7AffbRRQyb",
+        "dica": "Desconto informado: 36%."
+      },
+      {
+        "nome": "Micro-ondas Britânia 33L Pintura Limpa Fácil BMO38",
+        "preco": "R$474,91",
+        "url": "https://s.shopee.com.br/8KrczbQzMg",
+        "dica": "Desconto informado: 38%."
+      },
+      {
+        "nome": "Multiprocessador Philco 1700W 9 em 1 Preto PMP1600P",
+        "preco": "R$284,91",
+        "url": "https://s.shopee.com.br/5qAI120V4V",
+        "dica": "Desconto informado: 29%."
+      },
+      {
+        "nome": "Frigideira Eletrica Antiaderente Chapa Assadeira Grill Multifuncional 600W 110v ou 220v",
+        "preco": "R$68,98",
+        "url": "https://s.shopee.com.br/W8lfFKT8b",
+        "dica": "Desconto informado: 54%."
+      },
+      {
+        "nome": "Extrator de Sucos Turbo Premium Mondial Preto e Inox 250W E-10",
+        "preco": "R$128,25",
+        "url": "https://s.shopee.com.br/6An8PgKYjv",
+        "dica": "Desconto informado: 49%."
+      },
+      {
+        "nome": "Liquidificador 3 velocidades 550W Power Turbo Power - L-99-FR - Mondial",
+        "preco": "R$115,35",
+        "url": "https://s.shopee.com.br/30q6dsivdD",
+        "dica": "Desconto informado: 31%."
+      },
+      {
+        "nome": "Sanduicheira Elétrica e Grill Família 2 em 1 - Inox antiaderente - 750W Oliver Home",
+        "preco": "R$67,70",
+        "url": "https://s.shopee.com.br/8Krczhp6J4",
+        "dica": "Desconto informado: 55%."
+      },
+      {
+        "nome": "Mixer 3 em 1 Power Inox Lunar Elgin 600W Processador",
+        "preco": "R$104,75",
+        "url": "https://s.shopee.com.br/6q2pCyC0R0",
+        "dica": "Desconto informado: 35%."
+      },
+      {
+        "nome": "Fritadeira Elétrica 4L com Cesto de Vidro 1500W AFV-101 Air Fryer Travessa de vidro com Tampa Kian",
+        "preco": "R$356,25",
+        "url": "https://s.shopee.com.br/3B9WqFuI2k",
+        "dica": "Desconto informado: 38%."
+      },
+      {
+        "nome": "Chaleira Elétrica Jarra 1.8L Café Chá Inox 110v Vidro",
+        "preco": "R$65,85",
+        "url": "https://s.shopee.com.br/1BOSSbaHjz",
+        "dica": "Desconto informado: 32%."
+      },
+      {
+        "nome": "Sanduicheira/ Grill Britânia Press BGR27I 2 em 1 Prata 850W",
+        "preco": "R$119,00",
+        "url": "https://s.shopee.com.br/2BGzeSsPuF",
+        "dica": "Desconto informado: 2%."
+      },
+      {
+        "nome": "Sanduicheira Elétrica Cadence SAN400 750W Preto",
+        "preco": "R$104,50",
+        "url": "https://s.shopee.com.br/30q6e12B1M",
+        "dica": "Desconto informado: 39%."
+      },
+      {
+        "nome": "Mini Máquina de Assar Bolo Elétrica Antiaderente Quiche/De Forno/Eggette Maker Mini Ferro 110V",
+        "preco": "R$64,99",
+        "url": "https://s.shopee.com.br/7Kz5o0XXGi",
+        "dica": "Desconto informado: 59%."
+      },
+      {
+        "nome": "Air Fryer Rosa Britânia 5,5L Cesto Pinkstone 1500W BAFE53",
+        "preco": "R$275,41",
+        "url": "https://s.shopee.com.br/70MFPPhGj7",
+        "dica": "Desconto informado: 28%."
+      },
+      {
+        "nome": "Torradeira Rosa Britânia 6 níveis de Tostagem 750W BTR04RS",
+        "preco": "R$79,90",
+        "url": "https://s.shopee.com.br/4qHkpSX2fG",
+        "dica": "Desconto informado: 33%."
+      },
+      {
+        "nome": "Panela Elétrica Britânia 2L 5 Temperaturas 650W BPE02A",
+        "preco": "R$120,56",
+        "url": "https://s.shopee.com.br/2gDGFUexFt",
+        "dica": "Desconto informado: 37%."
+      },
+      {
+        "nome": "Kit KT-105-B Mondial com Liquidificador Batedeira",
+        "preco": "R$247,95",
+        "url": "https://s.shopee.com.br/7VIW0OUXOT",
+        "dica": "Desconto informado: 11%."
+      },
+      {
+        "nome": "Batedeira Portátil Philco 550W Crome Case Preto Inox PBT450P",
+        "preco": "R$94,91",
+        "url": "https://s.shopee.com.br/1W1IrO4ekV",
+        "dica": "Desconto informado: 33%."
+      },
+      {
+        "nome": "Air Fryer Oven Electrolux por Rita Lobo 12L Digital Grafite Experience 1700W (EAF85)",
+        "preco": "R$505,91",
+        "url": "https://s.shopee.com.br/W8lfZcmvI",
+        "dica": "Desconto informado: 5%."
+      },
+      {
+        "nome": "Panificadora Automática Master Bread Mondial NPF-54",
+        "preco": "R$498,53",
+        "url": "https://s.shopee.com.br/AKchNfIcJV",
+        "dica": "Desconto informado: 26%."
+      },
+      {
+        "nome": "Cafeteira Rosa Britânia 15 Xícaras 550W Inox BCF15",
+        "preco": "R$94,91",
+        "url": "https://s.shopee.com.br/40idq4fRnj",
+        "dica": "Desconto informado: 23%."
+      },
+      {
+        "nome": "Chaleira Elétrica Rosa Britânia 1,9L Inox BCH12RS",
+        "preco": "R$79,90",
+        "url": "https://s.shopee.com.br/2LaPr2gW0f",
+        "dica": "Desconto informado: 33%."
+      },
+      {
+        "nome": "Sanduicheira Electrolux Efficient Inox Antiaderente (ESG20)",
+        "preco": "R$151,91",
+        "url": "https://s.shopee.com.br/1gKj3tBtLt",
+        "dica": "Desconto informado: 6%."
+      },
+      {
+        "nome": "Batedeira de Mão Elétrica 100W 7 Velocidades 127V Batedor de Ovos e Gancho Massa",
+        "preco": "R$45,91",
+        "url": "https://s.shopee.com.br/60TiDuh3rO",
+        "dica": "Desconto informado: 41%."
+      },
+      {
+        "nome": "Forno + Cafeteira + Grill 3 em 1 Café da Manhã Premium 2800W",
+        "preco": "R$279,30",
+        "url": "https://s.shopee.com.br/6VPyos8fRd",
+        "dica": "Desconto informado: 2%."
+      },
+      {
+        "nome": "Batedeira Planetária Oster 4L 850W Preto/inox 220V OBAT641-220",
+        "preco": "R$495,88",
+        "url": "https://s.shopee.com.br/9AQjzny3Cz",
+        "dica": "Desconto informado: 13%."
+      },
+      {
+        "nome": "Churrasqueira Elétrica 110V 1500W 2 em 1 com Grelha e Chapa 5 Níveis de Temperatura Baixa Fumaça Fácil de Limpar",
+        "preco": "R$174,08",
+        "url": "https://s.shopee.com.br/2LaPrJVFTh",
+        "dica": "Desconto informado: 70%."
+      },
+      {
+        "nome": "Triturador de Gelo Elétrico 500W, Máquina de Gelo Picado Inox com 4 Lâminas, Produção 130kg/h, Uso Doméstico e Comercial",
+        "preco": "R$221,92",
+        "url": "https://s.shopee.com.br/1LhsfVLBcb",
+        "dica": "Desconto informado: 60%."
+      },
+      {
+        "nome": "[Oferta Combinada]Gaabor Air Fryer 1,4L Controle de Temperatura Timer Unico + Eletrodomésticos de cozinha",
+        "preco": "R$245,10",
+        "url": "https://s.shopee.com.br/AKchO4qRkV",
+        "dica": "Desconto informado: 69%."
+      },
+      {
+        "nome": "Fogão Cooktop 5 Bocas Itatiaia Tripla Chama Trempe Ferro Fundido Itacook Premium",
+        "preco": "R$676,72",
+        "url": "https://s.shopee.com.br/9KkACGFuuQ",
+        "dica": "Preço informado no anúncio; confira o valor final e as condições na Shopee."
+      },
+      {
+        "nome": "Mini Juicer Liquidificador Portátil Copo Caneca 500ml e 450ml Com 10 Lâminas, Tampa, Canudo e Copo",
+        "preco": "R$48,44",
+        "url": "https://s.shopee.com.br/AKchO9617j",
+        "dica": "Desconto informado: 49%."
+      },
+      {
+        "nome": "Moedor Elétrico com Corpo em Aço Inox para Café em Grãos 110V ou 220V Tampa Transparente",
+        "preco": "R$47,43",
+        "url": "https://s.shopee.com.br/4LLUF9SOWH",
+        "dica": "Desconto informado: 33%."
+      },
+      {
+        "nome": "Limpador a Vapor Portátil 110V/220V com Acessórios Limpeza Rápida Sem Químicos Casa",
+        "preco": "R$131,79",
+        "url": "https://s.shopee.com.br/6fjP1Tndhh",
+        "dica": "Desconto informado: 27%."
+      },
+      {
+        "nome": "Mini Máquina de Waffles Elétrica Portátil Antiaderentes Fazer Panquecas Automática 110V",
+        "preco": "R$84,44",
+        "url": "https://s.shopee.com.br/5fqrpgC9ir",
+        "dica": "Desconto informado: 25%."
+      },
+      {
+        "nome": "Kit Parafusadeira Doméstica com maleta Leve Portátil USB Recarregável",
+        "preco": "R$41,99",
+        "url": "https://s.shopee.com.br/6An8QcnrIi",
+        "dica": "Desconto informado: 65%."
+      },
+      {
+        "nome": "Conjunto de Panelas 10 Peças Luxo Alumínio Antiaderente Com Utensílios e Tampa de Vidro Fogão a Gás",
+        "preco": "R$225,06",
+        "url": "https://s.shopee.com.br/6L6YcxDHqS",
+        "dica": "Desconto informado: 24%."
+      },
+      {
+        "nome": "Conjunto de Panelas 17 Peças Com Panela de Pressão 3L e Utensílios Alumínio Antiaderente Tampa de Vidro Fogão a Gás",
+        "preco": "R$390,92",
+        "url": "https://s.shopee.com.br/2LaPreMpnr",
+        "dica": "Desconto informado: 29%."
+      },
+      {
+        "nome": "Churrasqueira Elétrica Zion Com Estante + BRINDE",
+        "preco": "R$175,50",
+        "url": "https://s.shopee.com.br/7fbwDTfnDo",
+        "dica": "Desconto informado: 18%."
+      },
+      {
+        "nome": "Secadora de Frutas Desidratador de Alimentos Carne 5 Prateleiras 110V /220V PREMIUM",
+        "preco": "R$304,00",
+        "url": "https://s.shopee.com.br/AAJHC6ICSs",
+        "dica": "Desconto informado: 20%."
+      },
+      {
+        "nome": "Escorredor de Louças Kitchen Rack organizador de cozinha com Porta Acrílica",
+        "preco": "R$160,55",
+        "url": "https://s.shopee.com.br/gSBsg4LRM",
+        "dica": "Desconto informado: 83%."
+      },
+      {
+        "nome": "Geladeira Electrolux Frost Free Inverter 590L AutoSense 3 Portas Cor Inox Look IM8S 127V",
+        "preco": "R$7.175,91",
+        "url": "https://s.shopee.com.br/2qWgShDIdO",
+        "dica": "Preço informado no anúncio; confira o valor final e as condições na Shopee."
+      },
+      {
+        "nome": "Processador Industrial Robot Coupe Cl52 E 220v 750w 250kg/h",
+        "preco": "R$16.499,10",
+        "url": "https://s.shopee.com.br/7pvMPup7sI",
+        "dica": "Preço informado no anúncio; confira o valor final e as condições na Shopee."
+      },
+      {
+        "nome": "Novo！Gaabor Air Fryer Digital 12L 1700W com Janela Visual Touch Holográfico Sem Óleo Multifuncional AF-120T02",
+        "preco": "R$474,05",
+        "url": "https://s.shopee.com.br/W8lgSpMAt",
+        "dica": "Desconto informado: 64%."
+      },
+      {
+        "nome": "Geladeira Electrolux Frost Free Inverter 596L AutoSense 3 Portas Cor Black Inox Look (IM8B)",
+        "preco": "R$6.099,00",
+        "url": "https://s.shopee.com.br/4LLUFWntzE",
+        "dica": "Preço informado no anúncio; confira o valor final e as condições na Shopee."
+      },
+      {
+        "nome": "Aspirador de Pó e Água Wap GTW 10 1400W 10 Litros Amarelo/Preto 220V FW005706",
+        "preco": "R$247,95",
+        "url": "https://s.shopee.com.br/2BGzfZiHSm",
+        "dica": "Desconto informado: 48%."
+      },
+      {
+        "nome": "Caneca Automática 380ml SPOETRY com Tampa, Mixer Elétrico Recarregável USB para Café, Chocolate, Leite e Shake",
+        "preco": "R$35,90",
+        "url": "https://s.shopee.com.br/7Kz5p6Ew3m",
+        "dica": "Desconto informado: 64%."
+      },
+      {
+        "nome": "Copo Caneca Liquidificador Mini Juicer 420ml com 6 laminas  com tampa e canudo Recarregavel Portatil",
+        "preco": "R$26,95",
+        "url": "https://s.shopee.com.br/3g5nSO65WN",
+        "dica": "Desconto informado: 66%."
+      },
+      {
+        "nome": "Fogão Elétrico Portátil 2 Bocas 2000W Elgin – Compacto, Potente, Aquecimento Forte",
+        "preco": "R$113,91",
+        "url": "https://s.shopee.com.br/1BOSToNvpW",
+        "dica": "Desconto informado: 20%."
+      },
+      {
+        "nome": "Sorveteira Elétrica para Sorvete Natural de Frutas Cremoso e Vegano",
+        "preco": "R$186,20",
+        "url": "https://s.shopee.com.br/2LaPrywkiK",
+        "dica": "Desconto informado: 50%."
+      },
+      {
+        "nome": "Cooktop de Indução Portátil Bivolt 1 Boca 2000W com Painel Touch, Timer e Mesa Vitrocerâmica | Sou Energy",
+        "preco": "R$275,50",
+        "url": "https://s.shopee.com.br/20xZTOanoa",
+        "dica": "Desconto informado: 28%."
+      },
+      {
+        "nome": "Máquina de café expresso em aço inoxidável,  prepara 12 xícaras de café aromático100-600 ML",
+        "preco": "R$36,59",
+        "url": "https://s.shopee.com.br/4VeuS10UXz",
+        "dica": "Desconto informado: 47%."
+      },
+      {
+        "nome": "Batedeira de Mão Elétrica em Inox 5 Velocidades com Base Armazenamento Misturador de Bolo Massa Batedor Ovos Portátil",
+        "preco": "R$95,00",
+        "url": "https://s.shopee.com.br/6q2pEJzalG",
+        "dica": "Desconto informado: 38%."
+      },
+      {
+        "nome": "Fritadeira Air Fryer Dual 6L OliverHome 2200 W com 2 Cestos Independentes, Visores e Painel Digital",
+        "preco": "R$543,63",
+        "url": "https://s.shopee.com.br/8fUTPkIHQK",
+        "dica": "Desconto informado: 34%."
+      },
+      {
+        "nome": "Cooktop Indução 4 Bocas 7200W 220V Vitrocerâmica Touch Embutir Sou Energy",
+        "preco": "R$919,91",
+        "url": "https://s.shopee.com.br/gSBt4qG5e",
+        "dica": "Desconto informado: 21%."
+      },
+      {
+        "nome": "Aspirador De Pó Sem Fio Portátil Limpeza Manual Uso Domestico USB",
+        "preco": "R$79,99",
+        "url": "https://s.shopee.com.br/W8lgpOoIK",
+        "dica": "Desconto informado: 62%."
+      },
+      {
+        "nome": "Mini Processador Elétrico 700ml 300W 4 Lâminas Triturador de Alimentos 110V/220V",
+        "preco": "R$57,50",
+        "url": "https://s.shopee.com.br/1LhsgOcUu9",
+        "dica": "Desconto informado: 71%."
+      },
+      {
+        "nome": "Gaabor aspirador de pó 2 em 1 sucção forte de 16000Pa dust off silent Fácil de armazenar GVCW-M15A -1",
+        "preco": "R$151,05",
+        "url": "https://s.shopee.com.br/80EmcfhRXU",
+        "dica": "Desconto informado: 53%."
+      },
+      {
+        "nome": "Máquina de Sorvete Expresso 3 Sabores Inox Conservação Noturna - 220v",
+        "preco": "R$10.518,18",
+        "url": "https://s.shopee.com.br/1W1Iskf7UI",
+        "dica": "Preço informado no anúncio; confira o valor final e as condições na Shopee."
+      },
+      {
+        "nome": "Cafeteira Elétrica Cadence Single Up",
+        "preco": "R$94,91",
+        "url": "https://s.shopee.com.br/30q6fX7inz",
+        "dica": "Desconto informado: 23%."
+      },
+      {
+        "nome": "Conjunto Liquidificador Chaleira e Batedeira Vintage Verde - Ariete",
+        "preco": "R$3.021,19",
+        "url": "https://s.shopee.com.br/5AubFY7Stg",
+        "dica": "Preço informado no anúncio; confira o valor final e as condições na Shopee."
+      },
+      {
+        "nome": "Lixeira Sensor Automática Inteligente de Banheiro Cozinha Escritório Capacidade 16 Litros",
+        "preco": "R$69,99",
+        "url": "https://s.shopee.com.br/4qHkqxv4Qy",
+        "dica": "Desconto informado: 42%."
+      },
+      {
+        "nome": "(110V) Pipoqueira Elétrica Ar Quente Máquina Fazer Pipoca Sem Óleo Minijoy - (110v) TOP",
+        "preco": "R$65,80",
+        "url": "https://s.shopee.com.br/4B243lRew0",
+        "dica": "Desconto informado: 56%."
+      },
+      {
+        "nome": "Descascador Elétrico Para Descascar Uvas Frutas Alho Tomate",
+        "preco": "R$59,99",
+        "url": "https://s.shopee.com.br/60TiFA75KR",
+        "dica": "Desconto informado: 67%."
+      },
+      {
+        "nome": "Panela Elétrica de Arroz 5 xícaras 1L - Com legumeira - Multifuncional - In Brasil",
+        "preco": "R$149,75",
+        "url": "https://s.shopee.com.br/2gDGH3wYWX",
+        "dica": "Desconto informado: 34%."
+      },
+      {
+        "nome": "Limpador a Vapor Doméstico Multifuncional Portátil – Cozinha Banheiro Piso Sofá-110V/220V",
+        "preco": "R$138,70",
+        "url": "https://s.shopee.com.br/7Kz5pfMnOu",
+        "dica": "Desconto informado: 27%."
+      },
+      {
+        "nome": "Aspirador de Pó e Água Wap GTW 10 1400W 10 Litros Amarelo/Preto 220V FW005706",
+        "preco": "R$247,95",
+        "url": "https://s.shopee.com.br/40idrYv526",
+        "dica": "Desconto informado: 48%."
+      },
+      {
+        "nome": "Chaleira Elétrica 1,8L Kit Cozinha Com ou Sem Air Fryer 4,2L + Sanduicheira Elétrica Grill 127V/220V",
+        "preco": "R$165,20",
+        "url": "https://s.shopee.com.br/2Vtq4qHVsI",
+        "dica": "Desconto informado: 47%."
+      },
+      {
+        "nome": "Forno Elétrico Air Fryer 3 em 1 25L 1800W Fritadeira Elétrica Forno Pizza Grill Assadeira Grelha 6 Resistências COMFCASA",
+        "preco": "R$762,68",
+        "url": "https://s.shopee.com.br/1152I7MPoX",
+        "dica": "Desconto informado: 37%."
+      },
+      {
+        "nome": "Torradeira 800W LONYAN 220V 7 Níveis Antiaderente Aço Inox Desligamento Automático Bandeja Coletora Café Manhã",
+        "preco": "R$279,30",
+        "url": "https://s.shopee.com.br/3B9Ws9HUaV",
+        "dica": "Desconto informado: 50%."
+      },
+      {
+        "nome": "Pipoqueira Britânia Rosa Poplite Sem Óleo BPI01RS",
+        "preco": "R$123,41",
+        "url": "https://s.shopee.com.br/40idriDNIN",
+        "dica": "Desconto informado: 13%."
+      },
+      {
+        "nome": "Omeleteira Elétrica Dupla 850W Antiaderente 110V /220V Grill Sanduicheira Multiuso",
+        "preco": "R$275,50",
+        "url": "https://s.shopee.com.br/5VXReUgSUc",
+        "dica": "Desconto informado: 42%."
+      },
+      {
+        "nome": "Kit Torradeira e Jarra Elétrica Cozinha Retrô 1,5L 2 Fatias 800W 220V LONYAN Fervura Rápida com Desligamento Automático",
+        "preco": "R$231,80",
+        "url": "https://s.shopee.com.br/4B2444XBPO",
+        "dica": "Desconto informado: 40%."
+      },
+      {
+        "nome": "Lava-Louça Electrolux 8 Serviços Inox com Programa Lava & Seca 50 min (LS08E)",
+        "preco": "R$2.079,00",
+        "url": "https://s.shopee.com.br/2BGzgQrfaL",
+        "dica": "Preço informado no anúncio; confira o valor final e as condições na Shopee."
+      },
+      {
+        "nome": "Gaabor Ferro a Vapor Portátil em Aço Inoxidável Resistente Alta Temperatura 1200W HM-M01A",
+        "preco": "R$138,44",
+        "url": "https://s.shopee.com.br/2Vtq562FZs",
+        "dica": "Desconto informado: 57%."
+      },
+      {
+        "nome": "de Ferramentas Completo para Reparos em casa na Cor Rosa",
+        "preco": "R$44,90",
+        "url": "https://s.shopee.com.br/6fjP2n7Ed3",
+        "dica": "Desconto informado: 71%."
+      },
+      {
+        "nome": "Panela de Arroz Elétrica 12V/24V Portátil para Carro e Caminhão 1.2L Antiaderente Mini Panela",
+        "preco": "R$227,05",
+        "url": "https://s.shopee.com.br/6L6YeDcUiz",
+        "dica": "Desconto informado: 46%."
+      },
+      {
+        "nome": "Máquina Moer Moedor De Carne Elétrico 1500W Faz Linguiça Carne Frango 110V 220V",
+        "preco": "R$255,55",
+        "url": "https://s.shopee.com.br/4LLUGZo71H",
+        "dica": "Desconto informado: 44%."
+      },
+      {
+        "nome": "Churrasqueira Elétrica  36CM Antiaderente Disco Grill Prática Chap, 5 Níveis de Temperatura,127V/220V Para Carnes",
+        "preco": "R$132,05",
+        "url": "https://s.shopee.com.br/2BGzgcUk3i",
+        "dica": "Desconto informado: 53%."
+      },
+      {
+        "nome": "Chaleira Misturadora De Café Automática Agitadora Elétrica Giratória Para Chá Leite e Café",
+        "preco": "R$29,88",
+        "url": "https://s.shopee.com.br/1gKj5j1WMD",
+        "dica": "Desconto informado: 75%."
+      },
+      {
+        "nome": "Vaporizador de Roupas Portátil 800W Rosa 110V – Passadeira a Vapor de Viagem – Rápido e Eficiente",
+        "preco": "R$64,99",
+        "url": "https://s.shopee.com.br/7pvMR5URBq",
+        "dica": "Preço informado no anúncio; confira o valor final e as condições na Shopee."
+      },
+      {
+        "nome": "Liquidificador Profissional 1800W 4L/3L Copo Resistente Base em Aco Inox Bivolt 110V/220V",
+        "preco": "R$287,65",
+        "url": "https://s.shopee.com.br/3LSx4rbQ5K",
+        "dica": "Desconto informado: 49%."
+      },
+      {
+        "nome": "Panela Elétrica Multifuncional Antiaderente 2L Cozimento a Vapor 220V ou 127V",
+        "preco": "R$115,42",
+        "url": "https://s.shopee.com.br/1152Ib5tgJ",
+        "dica": "Desconto informado: 6%."
+      },
+      {
+        "nome": "Electro Nest Multifuncional Cortador Elétrico De Legumes Sem Fio 4 Em 1 Bateria Grande Aço Inoxidável FE07",
+        "preco": "R$53,99",
+        "url": "https://s.shopee.com.br/4LLUGkaniH",
+        "dica": "Desconto informado: 55%."
+      },
+      {
+        "nome": "Máquina de Café Espresso Ariete 1455 Vintage Automática Verde 220V",
+        "preco": "R$4.869,02",
+        "url": "https://s.shopee.com.br/LpLVQKQGX",
+        "dica": "Desconto informado: 10%."
+      },
+      {
+        "nome": "Geladeira Freezer Portátil 30l Braforce GC30 Compressor -20°C 12v 24v 110v 220v App Bluetooth",
+        "preco": "R$1.877,63",
+        "url": "https://s.shopee.com.br/6L6YeUnhvv",
+        "dica": "Desconto informado: 20%."
+      },
+      {
+        "nome": "3 em 1 - Master Kitchen ichef – Airfryer, forno e pizza",
+        "preco": "R$2.196,88",
+        "url": "https://s.shopee.com.br/2qWgU7HQ0H",
+        "dica": "Desconto informado: 12%."
+      },
+      {
+        "nome": "Liquidificador Inox 4 Litros 1200w Cozinha Doméstica Industrial Alta Rotação Evitra Portátil",
+        "preco": "R$374,92",
+        "url": "https://s.shopee.com.br/7pvMRLFAth",
+        "dica": "Desconto informado: 17%."
+      },
+      {
+        "nome": "Máquina Panqueca Elétrica Omelete Crepes",
+        "preco": "R$93,67",
+        "url": "https://s.shopee.com.br/1152InrqXA",
+        "dica": "Desconto informado: 11%."
+      },
+      {
+        "nome": "Cafeteira Automática 1400W Cápsulas Espresso e Lungo 110V Compacta Alto Desempenho Novete",
+        "preco": "R$370,50",
+        "url": "https://s.shopee.com.br/9fN0clFmbJ",
+        "dica": "Desconto informado: 52%."
+      },
+      {
+        "nome": "Lava-Louça Electrolux 10 Serviços Inox com Programa Lava & Seca 50 min (LS10E)",
+        "preco": "R$3.379,00",
+        "url": "https://s.shopee.com.br/7fbwF6Mr5y",
+        "dica": "Preço informado no anúncio; confira o valor final e as condições na Shopee."
+      },
+      {
+        "nome": "Cafeteira Espresso Portátil Recarregável Aquecimento 200s Extração 30s Prepara 3-5 Xícaras Viagem",
+        "preco": "R$188,10",
+        "url": "https://s.shopee.com.br/6L6YegRGEK",
+        "dica": "Desconto informado: 73%."
+      },
+      {
+        "nome": "Aspirador Robô Redroad R10B 8000Pa Aspira e Passa Pano com Mop, Controle por App, Mapeamento Laser LDS Bivolt 110V-240V",
+        "preco": "R$1.728,68",
+        "url": "https://s.shopee.com.br/1LhshX0bbN",
+        "dica": "Preço informado no anúncio; confira o valor final e as condições na Shopee."
+      },
+      {
+        "nome": "Gaabor Aspirador Portatil 2 em 1 16000Pa Sucao Forte Com Fio Haste de Pressao Dust Off GVCW-M15A",
+        "preco": "R$151,05",
+        "url": "https://s.shopee.com.br/3qPDgHIFbW",
+        "dica": "Desconto informado: 53%."
+      },
+      {
+        "nome": "Máquina de Lavar Roupa Mini 11L com Design Compacto e Dobrável",
+        "preco": "R$114,00",
+        "url": "https://s.shopee.com.br/60TiGK8nae",
+        "dica": "Desconto informado: 52%."
+      },
+      {
+        "nome": "Lavadora e Secadora LG Wash Tower 14Kg Preta Inox 110V WK14BS6",
+        "preco": "R$13.835,88",
+        "url": "https://s.shopee.com.br/5AubGpBABV",
+        "dica": "Preço informado no anúncio; confira o valor final e as condições na Shopee."
+      },
+      {
+        "nome": "Mini Máquina De Lavar Roupas De Parede Stonni 3kg 220V Com Centrifugação Para Motorhome",
+        "preco": "R$3.229,14",
+        "url": "https://s.shopee.com.br/30q6gs9jfd",
+        "dica": "Desconto informado: 17%."
+      },
+      {
+        "nome": "GOKOCO Escova Alisadora de Cabelo a Vapor, 4 Temperaturas, Reservatório 15ml, Bivolt 100-240V, PTC Duplo",
+        "preco": "R$378,10",
+        "url": "https://s.shopee.com.br/8Krd2k5U5A",
+        "dica": "Desconto informado: 34%."
+      },
+      {
+        "nome": "Lavadora de Parede Dupla para Roupas Íntimas e Bebê com Secagem, UV, Alta Temperatura e Tela Touch",
+        "preco": "R$1.360,68",
+        "url": "https://s.shopee.com.br/30q6gxyeMw",
+        "dica": "Desconto informado: 40%."
+      },
+      {
+        "nome": "GOKOCO Escova Secadora 7 Em 1 GD032 Conjunto De Secador De Cabelo Multifuncional De Alta Velocidade  Para Alisar Enrolar",
+        "preco": "R$540,96",
+        "url": "https://s.shopee.com.br/6q2pG25Vx0",
+        "dica": "Desconto informado: 55%."
+      },
+      {
+        "nome": "Escova De Limpeza  5 em 1 ou 9 em 1 Elétrica Giratória Com Cabo Alongador",
+        "preco": "R$39,98",
+        "url": "https://s.shopee.com.br/8AYCqVUyBW",
+        "dica": "Desconto informado: 55%."
+      },
+      {
+        "nome": "Barbeador Elétrico Feminino 4 em 1 Recarregável, Kit de Aparição para Rosto, Nariz, Pernas e Axilas, Máquina de Barbear",
+        "preco": "R$56,99",
+        "url": "https://s.shopee.com.br/AAJHECisib",
+        "dica": "Desconto informado: 43%."
+      },
+      {
+        "nome": "Máquina de limpeza de sofa carpetes de tecido multifuncional portátil 110V ou 220V",
+        "preco": "R$385,70",
+        "url": "https://s.shopee.com.br/3g5nUIoP56",
+        "dica": "Desconto informado: 49%."
+      },
+      {
+        "nome": "Varal De Chão Varal de Apartamento Retratil Com Abas Reforçado Dobrável Aço Secalux 12kg",
+        "preco": "R$59,90",
+        "url": "https://s.shopee.com.br/8VB3FDILAb",
+        "dica": "Desconto informado: 55%."
+      },
+      {
+        "nome": "Dispenser Aplicador Creme Dental Pasta Dente Suporte Escovas",
+        "preco": "R$15,26",
+        "url": "https://s.shopee.com.br/5fqrs2Jekq",
+        "dica": "Desconto informado: 20%."
+      },
+      {
+        "nome": "Lixeira Inteligente Automática 16L Recarregável USB com Sensor, Abertura Automática para Cozinha, Banheiro e Escritório",
+        "preco": "R$68,40",
+        "url": "https://s.shopee.com.br/7Kz5r83dSt",
+        "dica": "Desconto informado: 59%."
+      },
+      {
+        "nome": "Barbeador Elétrico Feminino Recarregável, Kit de Aparição para Rosto, Nariz, Pernas e Axilas, Máquina de Barbear",
+        "preco": "R$42,99",
+        "url": "https://s.shopee.com.br/7VIW3Sg7r6",
+        "dica": "Desconto informado: 64%."
+      },
+      {
+        "nome": "Escova Massageadora com Laser 4 em 1 – Tratamento Capilar e Antiqueda omni",
+        "preco": "R$26,90",
+        "url": "https://s.shopee.com.br/BVvK1XlsY",
+        "dica": "Desconto informado: 60%."
+      },
+      {
+        "nome": "Esterilizador UV de Talheres com Secagem e Organizador de Facas",
+        "preco": "R$190,00",
+        "url": "https://s.shopee.com.br/5VXRfqqBD7",
+        "dica": "Desconto informado: 47%."
+      },
+      {
+        "nome": "Seladora de Sacos Portátil 2 em 1, Térmica com Função de Corte para Embalagens",
+        "preco": "R$39,88",
+        "url": "https://s.shopee.com.br/9pgQppvl8t",
+        "dica": "Desconto informado: 67%."
+      },
+      {
+        "nome": "Robô Inteligente Aspirador de Pó Automático Limpeza Doméstico Sensores Anti- queda com Controle",
+        "preco": "R$533,54",
+        "url": "https://s.shopee.com.br/2BGzhmJjni",
+        "dica": "Desconto informado: 47%."
+      },
+      {
+        "nome": "Máquina de limpeza 3 em 1 aspirar, lavar e secar Bivolt motor de tração bateria extra grande inclui balde de autolimpeza",
+        "preco": "R$1.149,08",
+        "url": "https://s.shopee.com.br/5VXRfxEUwh",
+        "dica": "Desconto informado: 32%."
+      },
+      {
+        "nome": "Mini Máquina de Lavar 1000ml Compacta Recarregável para Peças Íntimas Roupas Leves Meias e Bebê Portátil",
+        "preco": "R$59,96",
+        "url": "https://s.shopee.com.br/2Vtq6Spyxx",
+        "dica": "Desconto informado: 59%."
+      },
+      {
+        "nome": "Máquina de Lavar Twin Tub Praxis 10kg 2 em 1 Lava e Centrifuga Branca",
+        "preco": "R$785,59",
+        "url": "https://s.shopee.com.br/907JqRLxct",
+        "dica": "Desconto informado: 30%."
+      },
+      {
+        "nome": "Robô De Limpeza Mop Simula Pano E Seca Baixo Ruído Robozinho",
+        "preco": "R$75,99",
+        "url": "https://s.shopee.com.br/3qPDgyW9yj",
+        "dica": "Desconto informado: 62%."
+      },
+      {
+        "nome": "Mini Máquina de Lavar Roupa 2 Tambores 7L 220V Parede com Secagem UV para Bebê Íntimas Meias",
+        "preco": "R$1.316,55",
+        "url": "https://s.shopee.com.br/3g5nUgjWMD",
+        "dica": "Desconto informado: 61%."
+      },
+      {
+        "nome": "Escova Rotating Nutrah be emotion Special Edition",
+        "preco": "R$538,31",
+        "url": "https://s.shopee.com.br/7pvMSNAq7O",
+        "dica": "Desconto informado: 38%."
+      },
+      {
+        "nome": "Rodo Limpador De Vidro Elétrico Recarregável USB Com Tanque de Água Aspirador Portátil",
+        "preco": "R$237,50",
+        "url": "https://s.shopee.com.br/9AQk2rIV1b",
+        "dica": "Desconto informado: 28%."
+      },
+      {
+        "nome": "Secador Roupas Portátil Elétrico 600W/800W Dobrável Timer Digital Touch  Secagem Rápida",
+        "preco": "R$79,90",
+        "url": "https://s.shopee.com.br/1gKj776JIY",
+        "dica": "Desconto informado: 60%."
+      },
+      {
+        "nome": "Robô Varredora/Aspirador De Pó  Automática 3 Em 1 Limpeza Doméstica Robótico Inteligente E Silencioso",
+        "preco": "R$42,90",
+        "url": "https://s.shopee.com.br/4LLUI2Usoq",
+        "dica": "Desconto informado: 61%."
+      },
+      {
+        "nome": "Aspirador e Soprador Portátil 5 em 1 - Alta Potência e Multifuncional para Limpeza Completa",
+        "preco": "R$37,99",
+        "url": "https://s.shopee.com.br/9AQk2wTkNl",
+        "dica": "Desconto informado: 31%."
+      },
+      {
+        "nome": "Saboneteira Dispenser Automático Sensor Infravermelho Para Sabonete Líquido Detergente Espuma",
+        "preco": "R$54,99",
+        "url": "https://s.shopee.com.br/60TiH99mgZ",
+        "dica": "Preço informado no anúncio; confira o valor final e as condições na Shopee."
+      },
+      {
+        "nome": "Máquina de Lavar Semiautomática Tradicional 5Kg Wanke Marrom Claro",
+        "preco": "R$716,68",
+        "url": "https://s.shopee.com.br/1qe9JWPFa1",
+        "dica": "Desconto informado: 14%."
+      },
+      {
+        "nome": "Ventilador de Teto Retrátil Opus Air Base 60w Led Controle",
+        "preco": "R$699,11",
+        "url": "https://s.shopee.com.br/4LLUI8svVD",
+        "dica": "Desconto informado: 5%."
+      },
+      {
+        "nome": "USB Papa Bolinhas Tira Pelos Portátil Com Cabo Usb Ele não é recarregável Multiuso Universal",
+        "preco": "R$30,00",
+        "url": "https://s.shopee.com.br/60TiHF7hgR",
+        "dica": "Desconto informado: 14%."
+      },
+      {
+        "nome": "Máquina De Lavar Louça Sem Conexão De Água Cor: Branco",
+        "preco": "R$2.097,60",
+        "url": "https://s.shopee.com.br/2Vtq6qBQ8A",
+        "dica": "Desconto informado: 48%."
+      },
+      {
+        "nome": "X9 Soprador de Mão Sem Lâminas de Alta Velocidade Portátil com Visor Digital, Cor Preta Fosca, Carregamento Ti",
+        "preco": "R$45,99",
+        "url": "https://s.shopee.com.br/1152K6YOZh",
+        "dica": "Desconto informado: 64%."
+      },
+      {
+        "nome": "Ventilador De Coluna De Chão Turbo Vento Forte 3 Velocidades 110v/220v",
+        "preco": "R$163,10",
+        "url": "https://s.shopee.com.br/2gDGJBjJUB",
+        "dica": "Desconto informado: 7%."
+      },
+      {
+        "nome": "Lava e Seca 3,5kg Inverter Econômica com 8 Programas de Lavagem",
+        "preco": "R$782,00",
+        "url": "https://s.shopee.com.br/5qAI52eliZ",
+        "dica": "Desconto informado: 52%."
+      },
+      {
+        "nome": "Parafusadeira Furadeira impacto 3 funções 21V ou 48V Sem Fio 2 Baterias Acessórios Completo Maleta",
+        "preco": "R$104,50",
+        "url": "https://s.shopee.com.br/5AubHqyVfQ",
+        "dica": "Desconto informado: 42%."
+      }
+    ]
+  }
 ];
 
 
