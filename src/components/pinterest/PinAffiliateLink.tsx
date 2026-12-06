@@ -7,6 +7,13 @@ function parsePrice(value: string) {
   return Number.isFinite(parsed) ? parsed : undefined;
 }
 
+function marketplaceFromUrl(url: string) {
+  const normalized = url.toLowerCase();
+  if (normalized.includes("meli.la") || normalized.includes("mercadolivre")) return "Mercado Livre";
+  if (normalized.includes("shopee")) return "Shopee";
+  return "Loja";
+}
+
 export default function PinAffiliateLink({
   nome,
   preco,
@@ -25,7 +32,7 @@ export default function PinAffiliateLink({
       href={url}
       target="_blank"
       rel="noopener noreferrer"
-      onClick={() => trackAffiliateClick(nome, "Shopee", parsePrice(preco))}
+      onClick={() => trackAffiliateClick(nome, marketplaceFromUrl(url), parsePrice(preco))}
       className={className}
     >
       {children}

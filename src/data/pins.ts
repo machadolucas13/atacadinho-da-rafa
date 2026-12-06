@@ -8,13 +8,168 @@ export interface Pin {
   destaque: boolean;
   categoriaId: string;
   publicadoEm?: string;
-  links?: { nome: string; preco: string; url: string; imagem?: string; dica?: string }[];
+  links?: { nome: string; preco: string; url: string; imagem?: string; dica?: string; categoria?: string }[];
   tags?: string[];
   dicaUso?: string;
   imagemPrincipal?: string;
 }
 
 export const pins: Pin[] = [
+  {
+    "id": "pin-moveis-mercado-livre",
+    "slug": "moveis-mercado-livre",
+    "locale": "pt",
+    "titulo": "Achadinhos de móveis no Mercado Livre: ofertas para cada cantinho da casa",
+    "descricao": "Reunimos 20 achadinhos de móveis do Mercado Livre, separados por categoria: mesas, rack, camas, sofás, guarda-roupas, cadeiras e mais. As especificações e os preços foram registrados nas páginas de destino ou nos destaques das ofertas consultados em 06/12/2026; podem mudar, e alguns anúncios pediram login ou verificação para abrir a ficha completa. Confira o preço final, as medidas, o frete, a disponibilidade e as condições no anúncio antes de comprar. Alguns links podem gerar comissão para o site, sem custo adicional para você.",
+    "imagem": "/assets/images/capa-moveis-mercado-livre.jpg",
+    "destaque": true,
+    "categoriaId": "casa-decoracao",
+    "publicadoEm": "2026-12-06",
+    "tags": ["Móveis", "Mercado Livre", "Sala", "Quarto", "Cozinha", "Achadinhos", "Ofertas"],
+    "dicaUso": "Compare as medidas com o espaço disponível e confira material, montagem, frete e condições de pagamento no anúncio. Os preços são apenas os valores vistos em 06/12/2026 e podem mudar. No rack, título, detalhes e preço vieram do destaque da oferta; a página direta não pôde ser confirmada. Alguns links podem gerar comissão para o site, sem custo adicional para você.",
+    "links": [
+      {
+        "nome": "Mesa Escritório Escrivaninha 90x60 Tampo de 30 mm",
+        "preco": "R$ 381,61",
+        "url": "https://meli.la/2yd98Te",
+        "categoria": "Mesas",
+        "dica": "90 × 60 cm; tampo de 30 mm; acabamento ameixa negra com preto."
+      },
+      {
+        "nome": "Conjunto Mesa Kyra com Tampo de Vidro e 4 Cadeiras",
+        "preco": "R$ 1.059",
+        "url": "https://meli.la/1DNeCvt",
+        "categoria": "Mesas",
+        "dica": "Mesa de 120 × 90 cm com tampo de vidro; inclui 4 cadeiras. O destaque também mostrava R$ 1.148; o menor valor dependia de cupom."
+      },
+      {
+        "nome": "Jogo de Jantar Yescasa 160x80 cm com 6 Cadeiras",
+        "preco": "R$ 1.099",
+        "url": "https://meli.la/27cnwYa",
+        "categoria": "Mesas",
+        "dica": "Mesa de 160 × 80 cm; conjunto com 6 cadeiras; vidro temperado e MDF. Valor observado no Pix; a página também exibia outras condições e cupom."
+      },
+      {
+        "nome": "Rack Giga Móveis Malbec Wood para TV até 55”",
+        "preco": "R$ 327,75",
+        "url": "https://meli.la/1KPV38Z",
+        "categoria": "Rack e painel",
+        "dica": "1 porta e nichos organizadores. ⚠️ Título, detalhes e R$ 327,75 no Pix (ou R$ 345 em outros meios) foram vistos no destaque em 06/12/2026; a página direta exigiu verificação e não foi confirmada. Confira tudo no anúncio."
+      },
+      {
+        "nome": "Base e Cabeceira Estofada Queen 160 cm",
+        "preco": "R$ 407,14",
+        "url": "https://meli.la/1pkSrFA",
+        "categoria": "Camas",
+        "dica": "Tamanho Queen, 160 cm; revestimento informado no título: suede/corino."
+      },
+      {
+        "nome": "Cama de Casal Sofia em Madeira Reforçada",
+        "preco": "R$ 622,82",
+        "url": "https://meli.la/34eiyyz",
+        "categoria": "Camas",
+        "dica": "O título informa estrutura em madeira reforçada; não havia especificações adicionais explícitas nos dados consultados."
+      },
+      {
+        "nome": "Sofá Retrátil Reclinável Santiago 4 Lugares com USB",
+        "preco": "R$ 1.439",
+        "url": "https://meli.la/2h4xyF4",
+        "categoria": "Sofás",
+        "dica": "2,30 m; 4 lugares; suede grafite; retrátil e reclinável; porta USB. O destaque também indicava cupom com valor de R$ 1.310."
+      },
+      {
+        "nome": "Sofá Retrátil Reclinável Aconchego 2,70 m Bouclê",
+        "preco": "R$ 2.293",
+        "url": "https://meli.la/348gb8p",
+        "categoria": "Sofás",
+        "dica": "2,70 m; tecido bouclê; cor cinza. O destaque também indicava cupom com valor de R$ 2.053."
+      },
+      {
+        "nome": "Sofá-cama Retrátil e Reclinável com Rodinhas",
+        "preco": "R$ 1.929",
+        "url": "https://meli.la/21nPS2E",
+        "categoria": "Sofás",
+        "dica": "Mais de 3 m; revestimento em linho; retrátil, reclinável e com rodinhas. Valor observado no Pix; o destaque também mostrava R$ 2.097 parcelado."
+      },
+      {
+        "nome": "Guarda-roupa Solteiro Roma com Espelho",
+        "preco": "R$ 649,61",
+        "url": "https://meli.la/1BG763J",
+        "categoria": "Guarda-roupas",
+        "dica": "2 portas de correr e 2 gavetas; valor observado no Pix."
+      },
+      {
+        "nome": "Guarda-roupa Casal Ripado 6 Portas e 6 Gavetas",
+        "preco": "R$ 2.259",
+        "url": "https://meli.la/1DSDii2",
+        "categoria": "Guarda-roupas",
+        "dica": "275 cm; 6 portas; 6 gavetas; acabamento Espresso."
+      },
+      {
+        "nome": "Guarda-roupa Americano Henn 4 Portas e 4 Gavetas",
+        "preco": "R$ 1.187",
+        "url": "https://meli.la/2RP85dv",
+        "categoria": "Guarda-roupas",
+        "dica": "Marca Henn; acabamento branco; 4 portas e 4 gavetas. O valor observado dependia de cupom; o destaque também exibia R$ 1.263 sem cupom."
+      },
+      {
+        "nome": "Banqueta Alta com Encosto em Madeira",
+        "preco": "R$ 214,56",
+        "url": "https://meli.la/1cdmR18",
+        "categoria": "Cadeiras e banquetas",
+        "dica": "Banqueta alta com encosto; madeira forte com acabamento natural envernizado, conforme o título."
+      },
+      {
+        "nome": "Chaise Barcelona em Alumínio",
+        "preco": "R$ 2.849",
+        "url": "https://meli.la/14kT55i",
+        "categoria": "Cadeiras e banquetas",
+        "dica": "Chaise de alumínio, anunciada para área, piscina e jardim. O destaque também indicava cupom com valor de R$ 2.609."
+      },
+      {
+        "nome": "Kit com 4 Cadeiras de Jantar Estofadas em Linho",
+        "preco": "R$ 1.265",
+        "url": "https://meli.la/1uLVYrH",
+        "categoria": "Cadeiras e banquetas",
+        "dica": "Kit de 4; estofadas em linho bege; encosto em tela; estrutura de madeira, conforme o título."
+      },
+      {
+        "nome": "Cômoda Raissa com 8 Gavetas e Pés",
+        "preco": "R$ 365,41",
+        "url": "https://meli.la/2Mepjhe",
+        "categoria": "Cômodas",
+        "dica": "8 gavetas e pés; valor observado no Pix. O destaque também mostrava R$ 429,90 parcelado e outro valor promocional com cupom."
+      },
+      {
+        "nome": "Armário para Cozinha Balcão de Pia Branco",
+        "preco": "R$ 362,08",
+        "url": "https://meli.la/1egC6Sf",
+        "categoria": "Armários de cozinha",
+        "dica": "O título informa armário de cozinha tipo balcão para pia, na cor branca; não havia medidas ou material adicionais explícitos nos dados consultados."
+      },
+      {
+        "nome": "Penteadeira Giulia Yescasa com 5 Gavetas",
+        "preco": "R$ 729,99",
+        "url": "https://meli.la/15Lquyu",
+        "categoria": "Outros móveis",
+        "dica": "Modelo Giulia, da Yescasa; 5 gavetas; cor off-white."
+      },
+      {
+        "nome": "Buffet Jurerê 3 Portas Off White",
+        "preco": "R$ 579,90",
+        "url": "https://meli.la/2B22SHz",
+        "categoria": "Outros móveis",
+        "dica": "3 portas; acabamento off-white; título descreve design moderno."
+      },
+      {
+        "nome": "Balcão para Cooktop Turim 5 Bocas em MDP",
+        "preco": "R$ 169,09",
+        "url": "https://meli.la/2DgEuUN",
+        "categoria": "Outros móveis",
+        "dica": "Para cooktop de 5 bocas; MDP branco; modelo Turim, Kaiki Móveis. Valor observado no Pix; o destaque também mostrava R$ 189,99 em outros meios."
+      }
+    ]
+  },
   {
     "id": "pin-ofertas-brinquedos-natal-shopee-2026",
     "slug": "ofertas-brinquedos-natal-shopee-2026",

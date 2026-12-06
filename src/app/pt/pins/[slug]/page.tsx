@@ -9,11 +9,19 @@ import ViewCountBadge from "@/components/common/ViewCountBadge";
 import PinAffiliateLink from "@/components/pinterest/PinAffiliateLink";
 import { getBaseUrl } from "@/lib/base-url";
 
-interface ShopeeLink {
+interface PinLink {
   nome: string;
   preco: string;
   url: string;
   dica?: string;
+  categoria?: string;
+}
+
+function marketplacePhrase(url: string) {
+  const normalized = url.toLowerCase();
+  if (normalized.includes("meli.la") || normalized.includes("mercadolivre")) return "no Mercado Livre";
+  if (normalized.includes("shopee")) return "na Shopee";
+  return "na loja";
 }
 
 export async function generateStaticParams() {
@@ -48,7 +56,12 @@ export async function generateMetadata({ params }: { params: { slug: string } })
 export default async function PinClient({ params }: { params: { slug: string } }) {
   const pin = await getPinBySlug(params.slug, "pt");
   const baseUrl = getBaseUrl();
-  const links: ShopeeLink[] = pin?.links || [];
+  const links: PinLink[] = pin?.links || [];
+  const linksByCategory = links.reduce<Record<string, PinLink[]>>((groups, link) => {
+    const category = link.categoria || "Ofertas";
+    (groups[category] ??= []).push(link);
+    return groups;
+  }, {});
   const allPins = await getPins("pt");
   const currentIndex = allPins.findIndex((p) => p.slug === params.slug);
   const prevPin = currentIndex > 0 ? allPins[currentIndex - 1] : null;
@@ -130,8 +143,12 @@ export default async function PinClient({ params }: { params: { slug: string } }
                      {links.length} {links.length === 1 ? 'oferta' : 'ofertas'}
                    </span>
                  </div>
-                 <div className="grid gap-3">
-                    {links.map((link, index) => (
+                 <div className="space-y-6">
+                    {Object.entries(linksByCategory).map(([category, categoryLinks]) => (
+                      <section key={category}>
+                        {category !== "Ofertas" && <h3 className="mb-3 text-base font-semibold text-[#F4A7B9]">{category}</h3>}
+                        <div className="grid gap-3">
+                          {categoryLinks.map((link, index) => (
                       <div key={link.url} className="group relative overflow-hidden rounded-2xl border border-white/5 bg-white/5 p-4 transition-all duration-300 hover:border-[#F4A7B9]/30 hover:bg-white/10 hover:shadow-lg hover:shadow-[#F4A7B9]/5">
                         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                           <div className="flex-1 min-w-0">
@@ -145,7 +162,7 @@ export default async function PinClient({ params }: { params: { slug: string } }
                                 </p>
                                 <div className="mt-1.5 flex items-center gap-2">
                                   <span className="text-lg font-bold text-[#E11D48]">{link.preco}</span>
-<span className="text-[10px] text-gray-500 uppercase tracking-wide">{link.url.includes("shopee.com.br") ? "na Shopee" : link.url.includes("meli.la") || link.url.includes("mercadolivre") ? "no Mercado Livre" : "na loja"}</span>
+                                  <span className="text-[10px] text-gray-500 uppercase tracking-wide">{marketplacePhrase(link.url)}</span>
                                 </div>
                                 {link.dica && (
                                   <div className="mt-2 flex items-start gap-1.5 rounded-lg bg-[#F4A7B9]/5 p-2.5">
@@ -167,6 +184,9 @@ export default async function PinClient({ params }: { params: { slug: string } }
                         </div>
                       </div>
                     ))}
+                        </div>
+                      </section>
+                    ))}
                   </div>
                </div>
              )}
@@ -186,7 +206,7 @@ export default async function PinClient({ params }: { params: { slug: string } }
                   url={links[0].url}
                   className="inline-flex items-center gap-2 rounded-full bg-[#E11D48] px-5 py-3 text-sm font-bold text-white transition-all hover:bg-[#be123c] hover:shadow-lg hover:shadow-[#E11D48]/25"
                 >
-                  🛒 Ver ofertas {links[0].url.includes("shopee.com.br") ? "na Shopee" : "na loja"}
+                  🛒 Ver ofertas {marketplacePhrase(links[0].url)}
                 </PinAffiliateLink>
               )}
             </div>
