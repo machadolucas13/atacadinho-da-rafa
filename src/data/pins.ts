@@ -15,6 +15,1620 @@ export interface Pin {
 }
 
 export const pins: Pin[] = [
+{
+  "id": "pin-achadinhos-moda-mercado-livre",
+  "slug": "achadinhos-moda-mercado-livre",
+  "locale": "pt",
+  "titulo": "Achadinhos de moda no Mercado Livre: roupas, calçados e acessórios",
+  "descricao": "Uma seleção de achadinhos de moda do Mercado Livre, com vestidos, calças, blusas, bolsas, calçados e acessórios. Os preços podem mudar; confira no anúncio o valor atual, as opções de tamanho e cor, a composição, o frete e as condições de compra. Alguns links podem gerar comissão para o site, sem custo adicional para você.",
+  "imagem": "/assets/images/capa-moda-feminina-mercado-livre.jpg",
+  "destaque": true,
+  "categoriaId": "moda-feminina",
+  "publicadoEm": "2026-12-09",
+  "tags": [
+    "Moda feminina",
+    "Moda",
+    "Roupas",
+    "Vestidos",
+    "Calçados",
+    "Acessórios",
+    "Mercado Livre",
+    "Ofertas"
+  ],
+  "dicaUso": "Confira no anúncio os tamanhos, cores, materiais, medidas e preço final antes de comprar. Preços, disponibilidade, frete e condições podem mudar.",
+  "links": [
+    {
+      "nome": "Maiô Amarração Nas Costas Amir + Tati Única M",
+      "preco": "R$ 1.080",
+      "url": "https://meli.la/2zKunLw",
+      "categoria": "Moda praia"
+    },
+    {
+      "nome": "Short Croche Com Qualidade Altissma Tendencia Moda Verao Bege Fundo Liso Com Bordado P",
+      "preco": "R$ 183,38",
+      "url": "https://meli.la/28ce8BY",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Croche; Bege."
+    },
+    {
+      "nome": "Calça Com Amarração Na Frente Efeito Linho Saída De Praia",
+      "preco": "R$ 32,67",
+      "url": "https://meli.la/31aF2N9",
+      "categoria": "Moda praia",
+      "dica": "Detalhes citados no anúncio: Linho."
+    },
+    {
+      "nome": "Calça Feminina Plus Size Pantalona Básica Wide Leg Duna",
+      "preco": "R$ 49,62",
+      "url": "https://meli.la/1Jww4CT",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Plus Size; Pantalona; Wide Leg."
+    },
+    {
+      "nome": "Sandalia Zaxy Partner Feminina Papete Fivelas Birken Macia",
+      "preco": "R$ 78,99",
+      "url": "https://meli.la/2GK8diJ",
+      "categoria": "Calçados"
+    },
+    {
+      "nome": "Vestido Midi Farm Bordado Alça Bicolor Vermelho Amapola Florido G",
+      "preco": "R$ 242,99",
+      "url": "https://meli.la/12yfMyQ",
+      "categoria": "Vestidos",
+      "dica": "Detalhes citados no anúncio: Vermelho."
+    },
+    {
+      "nome": "Óculos de Sol Saint Germain Siena Oval Tartaruga para Mulher com Lente Marrom e Proteção UV400",
+      "preco": "R$ 70,14",
+      "url": "https://meli.la/284ZYce",
+      "categoria": "Bolsas e acessórios",
+      "dica": "Detalhes citados no anúncio: Marrom."
+    },
+    {
+      "nome": "Vestido Feminino Listrado Alcinha Tricoline Balse Azul Listras M",
+      "preco": "R$ 125,91",
+      "url": "https://meli.la/1ZfLQG9",
+      "categoria": "Vestidos",
+      "dica": "Detalhes citados no anúncio: Azul."
+    },
+    {
+      "nome": "Calça Cargo Feminina Wide Leg Cintura Alta Jeans  Stillger",
+      "preco": "R$ 62,48",
+      "url": "https://meli.la/2AUTzCF",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Wide Leg; Cintura Alta; Jeans."
+    },
+    {
+      "nome": "Calça Country Feminina Rodeio Premium Bordada Elastano",
+      "preco": "R$ 59,99",
+      "url": "https://meli.la/2pHnMiR",
+      "categoria": "Calças, shorts e saias"
+    },
+    {
+      "nome": "Sandália Crocs Bayaband Clog Winter White/multi",
+      "preco": "R$ 321,99",
+      "url": "https://meli.la/2MVAwdf",
+      "categoria": "Calçados"
+    },
+    {
+      "nome": "Short Saia Jeans Feminino Cintura Alta Com Lycra Stillger",
+      "preco": "R$ 47,39",
+      "url": "https://meli.la/1ugR4hW",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Jeans; Cintura Alta."
+    },
+    {
+      "nome": "Bolsa Tote Gocase Daily Feminina",
+      "preco": "R$ 180,40",
+      "url": "https://meli.la/1XmDFvt",
+      "categoria": "Bolsas e acessórios"
+    },
+    {
+      "nome": "Vestido Feminino Tubinho Barra Assimétrica Canelado Balse Marrom Canelado P",
+      "preco": "R$ 61,42",
+      "url": "https://meli.la/1Q2LDAe",
+      "categoria": "Vestidos",
+      "dica": "Detalhes citados no anúncio: Marrom."
+    },
+    {
+      "nome": "Regata Comfy Inlounge Feminino Insider Preta Liso P",
+      "preco": "R$ 135",
+      "url": "https://meli.la/1yRs11e",
+      "categoria": "Blusas e tops",
+      "dica": "Detalhes citados no anúncio: Preta."
+    },
+    {
+      "nome": "Tamanco Salto Acrílico Transparente Vinil Confortavel Moda",
+      "preco": "R$ 99,99",
+      "url": "https://meli.la/2pHUKsX",
+      "categoria": "Calçados",
+      "dica": "Detalhes citados no anúncio: Tamanco."
+    },
+    {
+      "nome": "Vestido Feminino Midi Romance Farm Romance_preto Florido Pp",
+      "preco": "R$ 312,99",
+      "url": "https://meli.la/2pikpBh",
+      "categoria": "Vestidos"
+    },
+    {
+      "nome": "Vestido Midi Feminino Alcinha Viscolycra Soltinho Elegante",
+      "preco": "R$ 49,89",
+      "url": "https://meli.la/2guJ3Tr",
+      "categoria": "Vestidos"
+    },
+    {
+      "nome": "Kit 3 T-shirts Oversized Classic Algodão Cléa Store",
+      "preco": "R$ 129,90",
+      "url": "https://meli.la/1oewL5z",
+      "categoria": "Blusas e tops",
+      "dica": "Detalhes citados no anúncio: Oversized; Algodão."
+    },
+    {
+      "nome": "Vestido Curto Feminino Farm Flor Celeste Flor Celeste_az Lual Florido P",
+      "preco": "R$ 263,99",
+      "url": "https://meli.la/2ziycTE",
+      "categoria": "Vestidos"
+    },
+    {
+      "nome": "Vestido Longo Alça Plus Size Florido Estampado Soltinho",
+      "preco": "R$ 71",
+      "url": "https://meli.la/1pAZkPb",
+      "categoria": "Vestidos",
+      "dica": "Detalhes citados no anúncio: Plus Size."
+    },
+    {
+      "nome": "Sandália Flat Rasteira Feminina Vizzano Helô Sofisticada",
+      "preco": "R$ 74,90",
+      "url": "https://meli.la/1cG4S3x",
+      "categoria": "Calçados"
+    },
+    {
+      "nome": "Tênis Nike Run Defy Feminino",
+      "preco": "R$ 249,99",
+      "url": "https://meli.la/2RnFwG2",
+      "categoria": "Calçados"
+    },
+    {
+      "nome": "Kit 4 Baby Tee Feminina Academia Blusa Dia A Dia Confortavel",
+      "preco": "R$ 47,49",
+      "url": "https://meli.la/2VwNUFf",
+      "categoria": "Blusas e tops"
+    },
+    {
+      "nome": "Bolsa Santa Lolla Shopper Sofisticada Espaçosa Original",
+      "preco": "R$ 264,71",
+      "url": "https://meli.la/1K7EH5f",
+      "categoria": "Bolsas e acessórios"
+    },
+    {
+      "nome": "Tênis Kappa Pulse Rx Unissex Corrida Conforto",
+      "preco": "R$ 119,99",
+      "url": "https://meli.la/1jqWoRP",
+      "categoria": "Calçados"
+    },
+    {
+      "nome": "Tênis Flyer Runner Mesh Feminino Puma",
+      "preco": "R$ 199,99",
+      "url": "https://meli.la/2dY3iFE",
+      "categoria": "Calçados"
+    },
+    {
+      "nome": "Tênis Feminino Moleca Flat Casual Macio Tendência Modinha",
+      "preco": "R$ 74,90",
+      "url": "https://meli.la/1kduCx4",
+      "categoria": "Calçados"
+    },
+    {
+      "nome": "Vestido Midi Feminino Veste Super Bem Crepe E Viscose",
+      "preco": "R$ 78,90",
+      "url": "https://meli.la/1y63w9Q",
+      "categoria": "Vestidos",
+      "dica": "Detalhes citados no anúncio: Viscose."
+    },
+    {
+      "nome": "Camiseta Listrada Feminina Basica Chic Algodão Macio Casual",
+      "preco": "R$ 36,28",
+      "url": "https://meli.la/2jA7pq4",
+      "categoria": "Blusas e tops",
+      "dica": "Detalhes citados no anúncio: Algodão."
+    },
+    {
+      "nome": "Bolsa Feminina De Ombro Baguete Pequena Festa Festival Rock",
+      "preco": "R$ 69",
+      "url": "https://meli.la/2diyCNS",
+      "categoria": "Bolsas e acessórios"
+    },
+    {
+      "nome": "Tênis Rbd Game Low Puma",
+      "preco": "R$ 279,99",
+      "url": "https://meli.la/1m3oG3D",
+      "categoria": "Calçados"
+    },
+    {
+      "nome": "Tênis Qix Chorão Park House Skate Original",
+      "preco": "R$ 237,40",
+      "url": "https://meli.la/1EvfjXK",
+      "categoria": "Calçados"
+    },
+    {
+      "nome": "Vestido Feminino Longo Alça Florecer Farm Florescer_rs Elisa Florido G",
+      "preco": "R$ 310,99",
+      "url": "https://meli.la/13gWzWT",
+      "categoria": "Vestidos"
+    },
+    {
+      "nome": "Calça Legging Lupo Max Feminino Academia Cintura Alta Treino",
+      "preco": "R$ 148,73",
+      "url": "https://meli.la/2rHcmE6",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Cintura Alta."
+    },
+    {
+      "nome": "Top Frente Única Cropped",
+      "preco": "R$ 83,10",
+      "url": "https://meli.la/2UzdH2m",
+      "categoria": "Blusas e tops"
+    },
+    {
+      "nome": "Gocase Bolsa Moove - Leve Essencial Dia A Dia Academia",
+      "preco": "R$ 177,47",
+      "url": "https://meli.la/265SF4Q",
+      "categoria": "Bolsas e acessórios"
+    },
+    {
+      "nome": "Jeans Sawary Feminino Calca Boot Cut Petit_283436 Índigo Liso 38",
+      "preco": "R$ 147,60",
+      "url": "https://meli.la/1btS7cc",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Jeans."
+    },
+    {
+      "nome": "Blusa Regata Canelada My Favorite",
+      "preco": "R$ 53,09",
+      "url": "https://meli.la/1ggMhF4",
+      "categoria": "Blusas e tops"
+    },
+    {
+      "nome": "Vestido Em Sarja Listrada Com Babado",
+      "preco": "R$ 99,90",
+      "url": "https://meli.la/1ZHL6KP",
+      "categoria": "Vestidos"
+    },
+    {
+      "nome": "Sandália Feminina Tamanco Mule Salto Geométrico Vazado Gigil",
+      "preco": "R$ 99,99",
+      "url": "https://meli.la/2Za6a2h",
+      "categoria": "Calçados",
+      "dica": "Detalhes citados no anúncio: Tamanco."
+    },
+    {
+      "nome": "Sandália Feminina Brilho Salto Alto Confortável Original",
+      "preco": "R$ 78,45",
+      "url": "https://meli.la/2GHrEi9",
+      "categoria": "Calçados"
+    },
+    {
+      "nome": "Vestido Festa De Um Ombro Só Plus Size Drapeado G1 G2 G3",
+      "preco": "R$ 80,75",
+      "url": "https://meli.la/1NEqX3x",
+      "categoria": "Vestidos",
+      "dica": "Detalhes citados no anúncio: Plus Size."
+    },
+    {
+      "nome": "Short Saia Alfaiataria Curto Com Fenda Zíper Lateral",
+      "preco": "R$ 35,89",
+      "url": "https://meli.la/2X5bLZ1",
+      "categoria": "Calças, shorts e saias"
+    },
+    {
+      "nome": "Sarja Sawary Feminina Calca Balloon_282846 Marrom Liso 34",
+      "preco": "R$ 146,01",
+      "url": "https://meli.la/11gAhys",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Marrom."
+    },
+    {
+      "nome": "Bermuda Fitness Feminina Elástico Fino Lateral Activity Dlk",
+      "preco": "R$ 93,76",
+      "url": "https://meli.la/1cgHjEP",
+      "categoria": "Calças, shorts e saias"
+    },
+    {
+      "nome": "Tênis Kappa Park 2.0 Original Unissex Caminhada Academia",
+      "preco": "R$ 99,89",
+      "url": "https://meli.la/1JxfGTb",
+      "categoria": "Calçados"
+    },
+    {
+      "nome": "Mochila Viagem Executiva Grande Notebook Masculina Feminina",
+      "preco": "R$ 649,98",
+      "url": "https://meli.la/28LGb6K",
+      "categoria": "Bolsas e acessórios"
+    },
+    {
+      "nome": "Calça Legging Fitness Cintura Alta Mercado Livre Basics Verde-musgo Liso P",
+      "preco": "R$ 77,46",
+      "url": "https://meli.la/2bFCBU7",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Cintura Alta; Verde."
+    },
+    {
+      "nome": "Jaqueta Moletom Feminina Com Capuz Mercado Livre Basics Preto P Liso",
+      "preco": "R$ 115,22",
+      "url": "https://meli.la/1yYvPse",
+      "categoria": "Outras peças",
+      "dica": "Detalhes citados no anúncio: Preto."
+    },
+    {
+      "nome": "Kit 10 Calcinhas Fio Duplo Lateral Renda Microfibra Atacado",
+      "preco": "R$ 49,98",
+      "url": "https://meli.la/1rs3Vwq",
+      "categoria": "Moda íntima",
+      "dica": "Detalhes citados no anúncio: Renda."
+    },
+    {
+      "nome": "Short Fitness Academia Cintura Alta Mercado Livre Basics Verde-musgo Liso P",
+      "preco": "R$ 73,01",
+      "url": "https://meli.la/1vr3NAE",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Cintura Alta; Verde."
+    },
+    {
+      "nome": "Calça Mom Jeans Feminina Cintura Alta Marmorizada",
+      "preco": "R$ 50,91",
+      "url": "https://meli.la/1JQjTuM",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Jeans; Cintura Alta."
+    },
+    {
+      "nome": "Kit 4 Baby Doll Conjunto Pijama Feminino Estampados",
+      "preco": "R$ 48,01",
+      "url": "https://meli.la/1iyUgmw",
+      "categoria": "Moda íntima"
+    },
+    {
+      "nome": "Calça Legging Fitness Zero Transparência Cintura Alta Koenig",
+      "preco": "R$ 29,90",
+      "url": "https://meli.la/2Dz7xgC",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Cintura Alta."
+    },
+    {
+      "nome": "Calça Jeans Wide Leg Feminina Pantalona Larga Cintura Alta",
+      "preco": "R$ 62,90",
+      "url": "https://meli.la/2Hiom7Y",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Jeans; Wide Leg; Pantalona; Cintura Alta."
+    },
+    {
+      "nome": "Calça Alfaiataria Feminina Wide Leg Social Cintura Alta",
+      "preco": "R$ 41,57",
+      "url": "https://meli.la/1zbQJzm",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Wide Leg; Cintura Alta."
+    },
+    {
+      "nome": "Calça Jeans Feminina Mom Cintura Alta Levanta Bumbum Algodão",
+      "preco": "R$ 49,59",
+      "url": "https://meli.la/1gLd7S2",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Jeans; Cintura Alta; Algodão."
+    },
+    {
+      "nome": "Calça Jeans Plus Size Cintura Alta Elastano Lycra Modeladora",
+      "preco": "R$ 59",
+      "url": "https://meli.la/1moydX3",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Jeans; Plus Size; Cintura Alta."
+    },
+    {
+      "nome": "Top Lupo Loba Fitness Confortável Ótima Sustentação Academia",
+      "preco": "R$ 38,67",
+      "url": "https://meli.la/1PLjcWY",
+      "categoria": "Blusas e tops"
+    },
+    {
+      "nome": "Calça Jeans Feminina Wide Leg Pantalona Cintura Alta Larga",
+      "preco": "R$ 64,99",
+      "url": "https://meli.la/2jNgMD1",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Jeans; Wide Leg; Pantalona; Cintura Alta."
+    },
+    {
+      "nome": "Sandália Crocs Bayaband Clog Ballerina Pink/candy Pink",
+      "preco": "R$ 295,89",
+      "url": "https://meli.la/2swffHm",
+      "categoria": "Calçados"
+    },
+    {
+      "nome": "Camiseta Térmica Feminina Uv50+ Puma Manga Curta Original",
+      "preco": "R$ 69,99",
+      "url": "https://meli.la/1SgXsLz",
+      "categoria": "Blusas e tops",
+      "dica": "Detalhes citados no anúncio: Manga Curta."
+    },
+    {
+      "nome": "3 Peças Bolsa Transversal Feminina Mochila De Mão Carterira",
+      "preco": "R$ 93,12",
+      "url": "https://meli.la/2DzZKvo",
+      "categoria": "Bolsas e acessórios"
+    },
+    {
+      "nome": "Calça Legging Leg Flare Zero Transparência Grossa Academia",
+      "preco": "R$ 35,90",
+      "url": "https://meli.la/21mcuN9",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Flare."
+    },
+    {
+      "nome": "Relógio Masculino Saint Germain Murray Full Black de Couro Sintético Preto",
+      "preco": "R$ 105,13",
+      "url": "https://meli.la/2oA4kZi",
+      "categoria": "Bolsas e acessórios",
+      "dica": "Detalhes citados no anúncio: Couro; Preto."
+    },
+    {
+      "nome": "Sandalia Feminina Classica Salto Alto Fino Vizzano",
+      "preco": "R$ 99,54",
+      "url": "https://meli.la/2yvNvCi",
+      "categoria": "Calçados"
+    },
+    {
+      "nome": "Kit 4 Blusa Dry Fit Feminina Academia Tapa Bumbum Treino",
+      "preco": "R$ 69,90",
+      "url": "https://meli.la/1uW2KcD",
+      "categoria": "Blusas e tops"
+    },
+    {
+      "nome": "Calça Jeans Flare Feminina Cintura Alta Com Elastano",
+      "preco": "R$ 67,90",
+      "url": "https://meli.la/2wbioi1",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Jeans; Flare; Cintura Alta."
+    },
+    {
+      "nome": "Calça Jeans Feminina Wide Leg Cintura Alta Cargo Pantalona",
+      "preco": "R$ 61",
+      "url": "https://meli.la/272v5WB",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Jeans; Wide Leg; Cintura Alta; Pantalona."
+    },
+    {
+      "nome": "Kit Relogio Feminino Co2036kvmsk3j Colar+brinco Prata Condor Prateado Dourado-escuro",
+      "preco": "R$ 258",
+      "url": "https://meli.la/2srdfp4",
+      "categoria": "Bolsas e acessórios"
+    },
+    {
+      "nome": "Calça Jeans Flare Feminina Cintura Alta Elastano Blogueira",
+      "preco": "R$ 69,90",
+      "url": "https://meli.la/2kkpgnk",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Jeans; Flare; Cintura Alta."
+    },
+    {
+      "nome": "Calça Feminina Em Sarja Com Elastano Power Lycra Hot Pants",
+      "preco": "R$ 69,69",
+      "url": "https://meli.la/2MZSWaq",
+      "categoria": "Calças, shorts e saias"
+    },
+    {
+      "nome": "Kit 3 Bermuda Feminina Ciclista Jeans Lycra (até O Joelho)",
+      "preco": "R$ 122,31",
+      "url": "https://meli.la/2jc3mSv",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Jeans."
+    },
+    {
+      "nome": "Bermuda Jeans Feminina Comprida Jorts Cintura Alta Casual",
+      "preco": "R$ 69,90",
+      "url": "https://meli.la/1UQ24iH",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Jeans; Cintura Alta."
+    },
+    {
+      "nome": "Calça Plus Size Jeans Feminina Wide Leg Levanta Bumbum",
+      "preco": "R$ 63",
+      "url": "https://meli.la/2kLmgcC",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Plus Size; Jeans; Wide Leg."
+    },
+    {
+      "nome": "Tenis Casual Masculino Original Skatista Nyc Shoes Skate",
+      "preco": "R$ 78,98",
+      "url": "https://meli.la/1F3K2jN",
+      "categoria": "Calçados"
+    },
+    {
+      "nome": "Calça Legging Lupo Fitness Não Fica Transparente Compressão",
+      "preco": "R$ 128,24",
+      "url": "https://meli.la/1bj6cxq",
+      "categoria": "Calças, shorts e saias"
+    },
+    {
+      "nome": "Sutiã Plus Size Base Cruzada Reforçado, Up C/bojo Do P Ao 56",
+      "preco": "R$ 35,50",
+      "url": "https://meli.la/2cW8rbu",
+      "categoria": "Moda íntima",
+      "dica": "Detalhes citados no anúncio: Plus Size."
+    },
+    {
+      "nome": "Calça Mom Jeans Feminina Cós Alto Com Pregas Levanta Bumbum",
+      "preco": "R$ 59,71",
+      "url": "https://meli.la/1PXt1UK",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Jeans."
+    },
+    {
+      "nome": "Calça Jeans Mom Stillger Feminina Cintura Alta Cor Clara",
+      "preco": "R$ 54,05",
+      "url": "https://meli.la/2awWx1k",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Jeans; Cintura Alta."
+    },
+    {
+      "nome": "Calça Jeans Pantalona Wide Leg Barra Larga Cintura Alta 100%",
+      "preco": "R$ 62,41",
+      "url": "https://meli.la/2axcBdk",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Jeans; Pantalona; Wide Leg; Cintura Alta."
+    },
+    {
+      "nome": "Sandália Feminina Salto Médio Taça Fino Agulha Festa Brilho",
+      "preco": "R$ 99,90",
+      "url": "https://meli.la/1Ka6HBg",
+      "categoria": "Calçados"
+    },
+    {
+      "nome": "Calça Jeans Wide Leg Feminina Plus Size Destroyed",
+      "preco": "R$ 58,89",
+      "url": "https://meli.la/2dJobHq",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Jeans; Wide Leg; Plus Size."
+    },
+    {
+      "nome": "Bolsa Tote Daily Clear Gocase - Leve, Moderna E Minimalista",
+      "preco": "R$ 174,71",
+      "url": "https://meli.la/2VDqPWs",
+      "categoria": "Bolsas e acessórios"
+    },
+    {
+      "nome": "Vestido Feminino Curto Alfaiataria Elegante Com Cinto Muscle",
+      "preco": "R$ 57",
+      "url": "https://meli.la/1Gk3A8z",
+      "categoria": "Vestidos"
+    },
+    {
+      "nome": "Saltinho Feminino Sandália Salto Alto Grosso Nobuck Festa",
+      "preco": "R$ 64,99",
+      "url": "https://meli.la/2YtLvD9",
+      "categoria": "Calçados"
+    },
+    {
+      "nome": "Kit 2 Calça Pantalona Feminina Alfaiataria Elegante C/ Cinto",
+      "preco": "R$ 77,88",
+      "url": "https://meli.la/2GY16KK",
+      "categoria": "Bolsas e acessórios",
+      "dica": "Detalhes citados no anúncio: Pantalona."
+    },
+    {
+      "nome": "Kit 7 Calcinhas Feminina Fio Sem Costura Não Marca",
+      "preco": "R$ 39,99",
+      "url": "https://meli.la/1wQHQYa",
+      "categoria": "Moda íntima"
+    },
+    {
+      "nome": "Blusa Feminina Delicada Social Confortável Linda Elegante",
+      "preco": "R$ 43,99",
+      "url": "https://meli.la/28KXfn7",
+      "categoria": "Blusas e tops"
+    },
+    {
+      "nome": "Blusa Regata Feminino Decote Quadrado Alça Grossa Casual",
+      "preco": "R$ 28,99",
+      "url": "https://meli.la/33e8XxE",
+      "categoria": "Blusas e tops"
+    },
+    {
+      "nome": "Shorts Jeans Feminino Cordão Cintura Alta Levanta Bumbum",
+      "preco": "R$ 52",
+      "url": "https://meli.la/1iXZemT",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Jeans; Cintura Alta."
+    },
+    {
+      "nome": "Kit 3 Calças Feminina Legging Grossa Para Academia Cós Alto",
+      "preco": "R$ 59,98",
+      "url": "https://meli.la/1gCns76",
+      "categoria": "Calças, shorts e saias"
+    },
+    {
+      "nome": "Vestido Longo Feminino Evangélico Gola V Detalhe Em Lastéx",
+      "preco": "R$ 48,30",
+      "url": "https://meli.la/2fwhDPS",
+      "categoria": "Vestidos"
+    },
+    {
+      "nome": "Sandália Rasteirinha Feminina H Confortável Elegante Casual",
+      "preco": "R$ 41,39",
+      "url": "https://meli.la/2f2ueti",
+      "categoria": "Calçados"
+    },
+    {
+      "nome": "Conjunto Linho Feminino Camisa E Short Linha Premium",
+      "preco": "R$ 72,11",
+      "url": "https://meli.la/1PsAu4h",
+      "categoria": "Blusas e tops",
+      "dica": "Detalhes citados no anúncio: Linho."
+    },
+    {
+      "nome": "Tênis Feminino Ortopédico Caminhada Academia Corrida Fitness",
+      "preco": "R$ 69,93",
+      "url": "https://meli.la/1h64Pki",
+      "categoria": "Calçados"
+    },
+    {
+      "nome": "Kit 2 Calças Legging Feminina Grossa Cintura Alta Com Bolso",
+      "preco": "R$ 65,71",
+      "url": "https://meli.la/2CaV4Sy",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Cintura Alta; Com Bolso."
+    },
+    {
+      "nome": "Calça Legging Feminina Cintura Alta Forrada Grossa Térmica",
+      "preco": "R$ 37,88",
+      "url": "https://meli.la/2Y2QXrX",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Cintura Alta."
+    },
+    {
+      "nome": "Calça Legging Leg Zero Transparência Cintura Alta Academia",
+      "preco": "R$ 31,90",
+      "url": "https://meli.la/1Xc3U1v",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Cintura Alta."
+    },
+    {
+      "nome": "Vestido Mídi Feminino Babados Festa Casual Elegante Premium",
+      "preco": "R$ 89,29",
+      "url": "https://meli.la/1v2TfPu",
+      "categoria": "Vestidos"
+    },
+    {
+      "nome": "Vestido Feminino Midi Florido Acinturado Camponesa Leve",
+      "preco": "R$ 55",
+      "url": "https://meli.la/1i3VWVz",
+      "categoria": "Vestidos"
+    },
+    {
+      "nome": "Calça Cargo Jogger Jeans Feminina Cintura Alta Com Lycra",
+      "preco": "R$ 67,90",
+      "url": "https://meli.la/1w3WzxE",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Jeans; Cintura Alta."
+    },
+    {
+      "nome": "Sutiã Nayane Rodrigues Tomara Que Caia Bojo Feminino",
+      "preco": "R$ 56,46",
+      "url": "https://meli.la/2xHXm24",
+      "categoria": "Moda íntima"
+    },
+    {
+      "nome": "Calça Jeans Feminina Wide Leg Cintura Alta Pantalona Larga",
+      "preco": "R$ 64,90",
+      "url": "https://meli.la/11PtXcG",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Jeans; Wide Leg; Cintura Alta; Pantalona."
+    },
+    {
+      "nome": "Sandália Slide Modare Laço Impermeável Palmilha Macia",
+      "preco": "R$ 85",
+      "url": "https://meli.la/34kNvsv",
+      "categoria": "Calçados"
+    },
+    {
+      "nome": "Conjunto Fitness Virginia Top Shorts Meia Coxa Cintura Alta",
+      "preco": "R$ 37,24",
+      "url": "https://meli.la/2kPT4zn",
+      "categoria": "Blusas e tops",
+      "dica": "Detalhes citados no anúncio: Cintura Alta."
+    },
+    {
+      "nome": "Vestido Longo Casual Festa Alça Grossa Fenda Moda Elegante",
+      "preco": "R$ 36,99",
+      "url": "https://meli.la/1C9cr5o",
+      "categoria": "Vestidos"
+    },
+    {
+      "nome": "Biquini 3 Peças Conjunto Trikini Short Praia Tendência Moda",
+      "preco": "R$ 42,28",
+      "url": "https://meli.la/1X1CFvD",
+      "categoria": "Moda praia"
+    },
+    {
+      "nome": "Relógio Anel Euro Dourado Unique Eu2035yyi/4d em Aço com aro de pedras Feminino",
+      "preco": "R$ 79,99",
+      "url": "https://meli.la/1KpMrrp",
+      "categoria": "Bolsas e acessórios"
+    },
+    {
+      "nome": "Short Jeans Feminino Cintura Alta C/ Lycra Hot Pant Stillger",
+      "preco": "R$ 47,51",
+      "url": "https://meli.la/1AHM5ZT",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Jeans; Cintura Alta."
+    },
+    {
+      "nome": "Kit Relógio Colar E Brincos Ponto De Luz Feminino Luxo Silver Saint Germain Presente Original Joias Prata Elegante Clássico 28mm",
+      "preco": "R$ 144,90",
+      "url": "https://meli.la/2kTW3va",
+      "categoria": "Bolsas e acessórios",
+      "dica": "Detalhes citados no anúncio: 28mm."
+    },
+    {
+      "nome": "Olevs Relógio Feminino A Prova D'água Aço Elegante 9970",
+      "preco": "R$ 124,07",
+      "url": "https://meli.la/1j7DmZM",
+      "categoria": "Bolsas e acessórios"
+    },
+    {
+      "nome": "Short Jeans Feminino Cintura Alta Cargo Com Lycra Hot Pants",
+      "preco": "R$ 44",
+      "url": "https://meli.la/13ur1hB",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Jeans; Cintura Alta."
+    },
+    {
+      "nome": "Vestido Longo Fenda Elegante Lastex Casual Confortavel Festa",
+      "preco": "R$ 69,90",
+      "url": "https://meli.la/2NAwkWn",
+      "categoria": "Vestidos"
+    },
+    {
+      "nome": "Relógio Feminino Dourado Chelsea Gold 32mm Fundo Branco Saint Germain",
+      "preco": "R$ 154,90",
+      "url": "https://meli.la/2zKx1ep",
+      "categoria": "Bolsas e acessórios",
+      "dica": "Detalhes citados no anúncio: 32mm; Branco."
+    },
+    {
+      "nome": "10 Calcinha De Algodão Lisa Cintura Alta Cós Em Elástico Kit",
+      "preco": "R$ 65,99",
+      "url": "https://meli.la/25EXTTX",
+      "categoria": "Moda íntima",
+      "dica": "Detalhes citados no anúncio: Algodão; Cintura Alta."
+    },
+    {
+      "nome": "Vestido Longo Tule Brilho Com Manga E Fenda Casamento",
+      "preco": "R$ 125",
+      "url": "https://meli.la/2pP8n1m",
+      "categoria": "Vestidos"
+    },
+    {
+      "nome": "Sandalia Feminina Classica Salto Alto Fino Vizzano",
+      "preco": "R$ 99,99",
+      "url": "https://meli.la/29yDD2T",
+      "categoria": "Calçados"
+    },
+    {
+      "nome": "Kit 10 Calcinha Fio Dental De Algodão Kyron Tanga Conforto",
+      "preco": "R$ 44,99",
+      "url": "https://meli.la/27pcvGC",
+      "categoria": "Moda íntima",
+      "dica": "Detalhes citados no anúncio: Algodão."
+    },
+    {
+      "nome": "Top Puma Original Feminino Alta Sustentação Academia Fitness Preto Lisa G 44-46",
+      "preco": "R$ 41,56",
+      "url": "https://meli.la/2wkvnXB",
+      "categoria": "Blusas e tops",
+      "dica": "Detalhes citados no anúncio: Preto."
+    },
+    {
+      "nome": "Sandália Feminina Salto Baixo Tres Tiras Bico Quadrado Moda",
+      "preco": "R$ 59,90",
+      "url": "https://meli.la/1KaR2zo",
+      "categoria": "Calçados"
+    },
+    {
+      "nome": "Sandalia Rasteirinha Feminina Brilho Pedra Strass Ajustavel",
+      "preco": "R$ 65,45",
+      "url": "https://meli.la/2MW6yoX",
+      "categoria": "Calçados"
+    },
+    {
+      "nome": "Kit 10 Calcinhas Cintura Alta Cós Duplo Calcinha Confortável",
+      "preco": "R$ 69,34",
+      "url": "https://meli.la/175kQ2Z",
+      "categoria": "Moda íntima",
+      "dica": "Detalhes citados no anúncio: Cintura Alta."
+    },
+    {
+      "nome": "Kit 3 Shorts Feminino Basico Cintura Alta Confortável",
+      "preco": "R$ 40",
+      "url": "https://meli.la/1FhqU91",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Cintura Alta."
+    },
+    {
+      "nome": "Conjunto Trikini Kit 3 Peças Biquini Short Moda Praia Lindo",
+      "preco": "R$ 52,90",
+      "url": "https://meli.la/289rpmT",
+      "categoria": "Moda praia"
+    },
+    {
+      "nome": "Sandália Feminina Rasteira Confortável Com Pingente Vizzano",
+      "preco": "R$ 69,83",
+      "url": "https://meli.la/11PqfVg",
+      "categoria": "Calçados"
+    },
+    {
+      "nome": "Tenis Masculino Original Skate Nyc Shoes Moda Skatista",
+      "preco": "R$ 75,03",
+      "url": "https://meli.la/1hFJF7m",
+      "categoria": "Calçados"
+    },
+    {
+      "nome": "Kit 2 Calça Pantalona Feminina Alfaiataria Elegante C/ Cinto",
+      "preco": "R$ 78,06",
+      "url": "https://meli.la/1ktNjz8",
+      "categoria": "Bolsas e acessórios",
+      "dica": "Detalhes citados no anúncio: Pantalona."
+    },
+    {
+      "nome": "Calça Jeans Feminina Cós Alto Com Lycra Empina Bumbum Skinny",
+      "preco": "R$ 72,90",
+      "url": "https://meli.la/1mofx1r",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Jeans."
+    },
+    {
+      "nome": "Short Saia Academia Feminino Cintura Alta Legging Fitness",
+      "preco": "R$ 29,90",
+      "url": "https://meli.la/2ihvrG5",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Cintura Alta."
+    },
+    {
+      "nome": "Cinto Feminino Estreito Couro Sintético Com Fivela Niquelada",
+      "preco": "R$ 22,90",
+      "url": "https://meli.la/33Y52Xw",
+      "categoria": "Bolsas e acessórios",
+      "dica": "Detalhes citados no anúncio: Couro."
+    },
+    {
+      "nome": "Calça Cinta Jeans Modeladora Reduz Afina Medidas Lipo",
+      "preco": "R$ 69,99",
+      "url": "https://meli.la/1CcfXv9",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Jeans."
+    },
+    {
+      "nome": "Kit Relógio Colar E Brincos Ponto De Luz Dourado Feminino Luxo Golden Saint Germain Presente Original Joias Elegante Clássico 28mm",
+      "preco": "R$ 144,90",
+      "url": "https://meli.la/1Jc7RdL",
+      "categoria": "Bolsas e acessórios",
+      "dica": "Detalhes citados no anúncio: 28mm."
+    },
+    {
+      "nome": "Vestido Lastex Alcinha Leve Decote V Feminino Longo Moda",
+      "preco": "R$ 57,60",
+      "url": "https://meli.la/2i27aWh",
+      "categoria": "Vestidos"
+    },
+    {
+      "nome": "Relógio Feminino Champion Digital Espelhado Prata Original  Prateado Prata Led Branco",
+      "preco": "R$ 328,70",
+      "url": "https://meli.la/19pgiET",
+      "categoria": "Bolsas e acessórios",
+      "dica": "Detalhes citados no anúncio: Branco."
+    },
+    {
+      "nome": "Shorts Corrida Adizero Essentials adidas",
+      "preco": "R$ 131,59",
+      "url": "https://meli.la/2Xko87A",
+      "categoria": "Calças, shorts e saias"
+    },
+    {
+      "nome": "Kit 2 Short Duplo Compressão Fitness Bermuda Treino Feminino",
+      "preco": "R$ 65,93",
+      "url": "https://meli.la/1dnR5PT",
+      "categoria": "Calças, shorts e saias"
+    },
+    {
+      "nome": "Bota Ecoboots Polytech Cano Longo Pu Fujiwara/bracol Campo",
+      "preco": "R$ 188",
+      "url": "https://meli.la/1sKVg9t",
+      "categoria": "Calçados"
+    },
+    {
+      "nome": "Calça Jeans Feminina Wide Leg Marmorizada 100% Algodão",
+      "preco": "R$ 58,90",
+      "url": "https://meli.la/26pjKTh",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: 100% Algodão; Jeans; Wide Leg; Algodão."
+    },
+    {
+      "nome": "Sandalia Papete Moleca Feminina Tiras Strass Macia Original",
+      "preco": "R$ 48",
+      "url": "https://meli.la/1oqfEQo",
+      "categoria": "Calçados"
+    },
+    {
+      "nome": "Sandália Feminina Salto Bloco Quadrado Novidade Fashion Moda",
+      "preco": "R$ 67,99",
+      "url": "https://meli.la/2H1YSeG",
+      "categoria": "Calçados"
+    },
+    {
+      "nome": "Sandália Rasteira Feminina Confortável Bico Quadrado Juta",
+      "preco": "R$ 69,91",
+      "url": "https://meli.la/2W8TwDC",
+      "categoria": "Calçados"
+    },
+    {
+      "nome": "Vestido Longo Feminino Evangélico Chique Soltinho Ciganinha",
+      "preco": "R$ 38,99",
+      "url": "https://meli.la/27EzGXH",
+      "categoria": "Vestidos"
+    },
+    {
+      "nome": "Calça Jeans Feminina Skinny Cintura Alta Levanta Bumbum",
+      "preco": "R$ 47,64",
+      "url": "https://meli.la/2XrPXJU",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Jeans; Cintura Alta."
+    },
+    {
+      "nome": "Calça Legging Max Esportiva Lupo",
+      "preco": "R$ 127,41",
+      "url": "https://meli.la/1FPTDRp",
+      "categoria": "Calças, shorts e saias"
+    },
+    {
+      "nome": "Sandália Rasteira Feminina Conforto Slide - 40",
+      "preco": "R$ 39,97",
+      "url": "https://meli.la/12994FR",
+      "categoria": "Calçados"
+    },
+    {
+      "nome": "Sandália Feminina Salto Baixo Tiras Trança Fivela Em X Moda",
+      "preco": "R$ 56,90",
+      "url": "https://meli.la/2qJ92F9",
+      "categoria": "Calçados"
+    },
+    {
+      "nome": "Vestido Feminino Madrinha Casamento Festa Convidada Formatur",
+      "preco": "R$ 141,81",
+      "url": "https://meli.la/2nk22AK",
+      "categoria": "Vestidos"
+    },
+    {
+      "nome": "Short Jeans Feminino Cintura Alta Com Lycra Barra Desfiada",
+      "preco": "R$ 47,90",
+      "url": "https://meli.la/1EFh3AV",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Jeans; Cintura Alta."
+    },
+    {
+      "nome": "Calça Jeans Feminina Cargo Pantalona Wide Leg Cintura Alta",
+      "preco": "R$ 79,90",
+      "url": "https://meli.la/2941LDt",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Jeans; Pantalona; Wide Leg; Cintura Alta."
+    },
+    {
+      "nome": "Calça Couro Feminina Wide Leg Cintura Alta Pantalona Premium",
+      "preco": "R$ 44,90",
+      "url": "https://meli.la/2uhmqes",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Couro; Wide Leg; Cintura Alta; Pantalona."
+    },
+    {
+      "nome": "Conjunto Suplex Blackout Zero Transparência Legging E Croppe",
+      "preco": "R$ 76,90",
+      "url": "https://meli.la/1NazDVD",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Suplex."
+    },
+    {
+      "nome": "Vestido Longo Moda Instagram Lindo Ombro A Ombro Com Bojos",
+      "preco": "R$ 121,26",
+      "url": "https://meli.la/2APfrLH",
+      "categoria": "Vestidos"
+    },
+    {
+      "nome": "Vestido Longo Festa Madrinha Formatura Convidada Fenda Nol",
+      "preco": "R$ 97",
+      "url": "https://meli.la/134Sg8m",
+      "categoria": "Vestidos"
+    },
+    {
+      "nome": "Vestido Midi Com Fenda Lateral Moda Verão 3.0 Girls Alça",
+      "preco": "R$ 65,99",
+      "url": "https://meli.la/25sdaVa",
+      "categoria": "Vestidos"
+    },
+    {
+      "nome": "Short Jeans Feminino Com Lycra Cintura Alta",
+      "preco": "R$ 54,90",
+      "url": "https://meli.la/2yv49bG",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Jeans; Cintura Alta."
+    },
+    {
+      "nome": "Tênis 603 Unissex New Balance Clássico Casual Original",
+      "preco": "R$ 595,02",
+      "url": "https://meli.la/1sCH3qg",
+      "categoria": "Calçados"
+    },
+    {
+      "nome": "Kit 3 Calça Jeans Feminina Siknny  Cintura Alta  Premium",
+      "preco": "R$ 126,71",
+      "url": "https://meli.la/24uqoar",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Jeans; Cintura Alta."
+    },
+    {
+      "nome": "Short Jeans Feminino Meia Coxa Cintura Alta Levanta Bumbum",
+      "preco": "R$ 50",
+      "url": "https://meli.la/315XKYN",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Jeans; Cintura Alta."
+    },
+    {
+      "nome": "Calça Cargo Jogger Jeans Feminina Com Bolso Lateral Premium",
+      "preco": "R$ 63,74",
+      "url": "https://meli.la/2mm1Qzb",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Jeans; Com Bolso."
+    },
+    {
+      "nome": "Coturno Militar Com Ziper Couro Extra Leve Kyllper+palmilha",
+      "preco": "R$ 236,92",
+      "url": "https://meli.la/15yAA1w",
+      "categoria": "Calçados",
+      "dica": "Detalhes citados no anúncio: Couro."
+    },
+    {
+      "nome": "Blusa Tule Transparente Feminina Segunda Pele Manga Longa",
+      "preco": "R$ 27,77",
+      "url": "https://meli.la/2sGaskb",
+      "categoria": "Blusas e tops",
+      "dica": "Detalhes citados no anúncio: Manga Longa."
+    },
+    {
+      "nome": "Conjunto Feminino Completo Look Calça E Blusa Clássico",
+      "preco": "R$ 75,04",
+      "url": "https://meli.la/2JXcnGT",
+      "categoria": "Blusas e tops"
+    },
+    {
+      "nome": "Kit 3 Calça Jeans Feminina Cintura Alta Skinny Com Elastano",
+      "preco": "R$ 136",
+      "url": "https://meli.la/2d1vhhy",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Jeans; Cintura Alta."
+    },
+    {
+      "nome": "Kit Bolsas Feminina Sacola Transversal Tira Colo Carteira Cor Preta",
+      "preco": "R$ 114,20",
+      "url": "https://meli.la/1CKNZDz",
+      "categoria": "Bolsas e acessórios",
+      "dica": "Detalhes citados no anúncio: Preta."
+    },
+    {
+      "nome": "Conjunto Feminino Social Calça Pantalona E Blusa Soltinha",
+      "preco": "R$ 64,01",
+      "url": "https://meli.la/1zXiZg6",
+      "categoria": "Blusas e tops",
+      "dica": "Detalhes citados no anúncio: Pantalona."
+    },
+    {
+      "nome": "Vestido Longo De Linho Forrado Com Lacinho No Ombro Bojo",
+      "preco": "R$ 138,46",
+      "url": "https://meli.la/1feQCAj",
+      "categoria": "Vestidos",
+      "dica": "Detalhes citados no anúncio: Linho."
+    },
+    {
+      "nome": "Bolsa Transversal Pequena De Ombro Feminina Top Balada",
+      "preco": "R$ 39,42",
+      "url": "https://meli.la/14jDEzK",
+      "categoria": "Bolsas e acessórios"
+    },
+    {
+      "nome": "Macaquinho Feminino Curto Em Camadas Com Zíper Na Costas",
+      "preco": "R$ 76,04",
+      "url": "https://meli.la/2TJeh1S",
+      "categoria": "Outras peças"
+    },
+    {
+      "nome": "Macaquinho Short Saia Frente Única Com Bojo Acinturado Lindo",
+      "preco": "R$ 54,12",
+      "url": "https://meli.la/29fX1ce",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Com Bojo."
+    },
+    {
+      "nome": "Conjunto Academia Feminino Compact Top E Short - Arm",
+      "preco": "R$ 70,01",
+      "url": "https://meli.la/2zFcwJy",
+      "categoria": "Blusas e tops"
+    },
+    {
+      "nome": "Saia Cargo Feminina Com Elastano Levanta Bumbum Cintura Alta",
+      "preco": "R$ 40,79",
+      "url": "https://meli.la/227GyTr",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Cintura Alta."
+    },
+    {
+      "nome": "Conjunto Colar Brinco Zirconia Folheado A Ouro Presente",
+      "preco": "R$ 38,70",
+      "url": "https://meli.la/19Wkci7",
+      "categoria": "Bolsas e acessórios"
+    },
+    {
+      "nome": "Vestido Midi Feminino Fenda Slip Dress Gola Degâge Costa Nua",
+      "preco": "R$ 52",
+      "url": "https://meli.la/2QAvVn9",
+      "categoria": "Vestidos"
+    },
+    {
+      "nome": "Vestido Feminino Midi Com Detalhe Elegante Na Cintura",
+      "preco": "R$ 88,91",
+      "url": "https://meli.la/1pgkkof",
+      "categoria": "Vestidos"
+    },
+    {
+      "nome": "Vestido Midi Tule Estampado Evangélico",
+      "preco": "R$ 85,31",
+      "url": "https://meli.la/1977P4V",
+      "categoria": "Vestidos"
+    },
+    {
+      "nome": "Kit 5 Pijamas Conjunto Baby Doll Feminino Microfibras Mulher",
+      "preco": "R$ 55,59",
+      "url": "https://meli.la/1T3qMf7",
+      "categoria": "Moda íntima"
+    },
+    {
+      "nome": "Vestido Moda Cristã Godê Mídi De Tule",
+      "preco": "R$ 57",
+      "url": "https://meli.la/2ns7C25",
+      "categoria": "Vestidos"
+    },
+    {
+      "nome": "Tênis Converse All Star Day One Animal Print Curto Bege Mostarda/preto/amendoa Animal Print 37 Br",
+      "preco": "R$ 212,41",
+      "url": "https://meli.la/2Ky7buQ",
+      "categoria": "Calçados",
+      "dica": "Detalhes citados no anúncio: Bege; preto."
+    },
+    {
+      "nome": "Calça Jeans Wide Leg Cargo Feminina Grafite 34 Ao 44",
+      "preco": "R$ 67,89",
+      "url": "https://meli.la/2EJo2Z2",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Jeans; Wide Leg."
+    },
+    {
+      "nome": "Mala Esportiva Duffel Defender 94 L adidas Preto Liso",
+      "preco": "R$ 251,59",
+      "url": "https://meli.la/2iuJBZ1",
+      "categoria": "Outras peças",
+      "dica": "Detalhes citados no anúncio: Preto."
+    },
+    {
+      "nome": "Vestido Longo Festa Feminino",
+      "preco": "R$ 109,37",
+      "url": "https://meli.la/2K9rGog",
+      "categoria": "Vestidos"
+    },
+    {
+      "nome": "Kit 10 Calcinha Feminina 100% Algodão Cós Largo Cintura Alta",
+      "preco": "R$ 56,90",
+      "url": "https://meli.la/2vyjfPT",
+      "categoria": "Moda íntima",
+      "dica": "Detalhes citados no anúncio: 100% Algodão Cós; Algodão; Cintura Alta."
+    },
+    {
+      "nome": "Tênis Nike Gamma Force Feminino",
+      "preco": "R$ 499,99",
+      "url": "https://meli.la/32rACPK",
+      "categoria": "Calçados"
+    },
+    {
+      "nome": "Calça Feminina Hering Alfaiataria Slim Cintura Média",
+      "preco": "R$ 149,70",
+      "url": "https://meli.la/23xB72h",
+      "categoria": "Calças, shorts e saias"
+    },
+    {
+      "nome": "Calça Pantalona Alfaiataria Premium Wide Leg Elegante",
+      "preco": "R$ 62,89",
+      "url": "https://meli.la/2m418Do",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Pantalona; Wide Leg."
+    },
+    {
+      "nome": "Calça Wide Leg Jeans Feminina Reta Perna Larga Empina Bumbum",
+      "preco": "R$ 56,90",
+      "url": "https://meli.la/1kjYTMS",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Wide Leg; Jeans."
+    },
+    {
+      "nome": "Kit 3 Sutiã De Renda Alça Reforçada Com Bojo Atacado Revenda",
+      "preco": "R$ 39,99",
+      "url": "https://meli.la/2EN2EQP",
+      "categoria": "Moda íntima",
+      "dica": "Detalhes citados no anúncio: Renda; Com Bojo."
+    },
+    {
+      "nome": "Top Lupo Loba Fitness Confortável Ótima Sustentação Academia",
+      "preco": "R$ 43,97",
+      "url": "https://meli.la/2ehNvbA",
+      "categoria": "Blusas e tops"
+    },
+    {
+      "nome": "Calça Wide Leg Alfaiataria Social Pantalona Cintura Alta",
+      "preco": "R$ 44,99",
+      "url": "https://meli.la/1cZX32B",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Wide Leg; Pantalona; Cintura Alta."
+    },
+    {
+      "nome": "Kit 5 Tanga Fio Dental Duplo Elástico Laterais Denise",
+      "preco": "R$ 39,59",
+      "url": "https://meli.la/24nT69P",
+      "categoria": "Conjuntos e kits"
+    },
+    {
+      "nome": "Vestido Longo Feminino Soltinho Nula Manga Elegante De Festa",
+      "preco": "R$ 68,47",
+      "url": "https://meli.la/1P5xJRA",
+      "categoria": "Vestidos"
+    },
+    {
+      "nome": "Maiô/body Moda Praia Feminino Cavado Fio Dental",
+      "preco": "R$ 67,99",
+      "url": "https://meli.la/2aGhpR7",
+      "categoria": "Moda praia"
+    },
+    {
+      "nome": "Regata Feminina Canelada Alça Larga Básica Casual Verão Regata Canelado Verde Praia Regata Verde Liso Unico - 38-42 Liso",
+      "preco": "R$ 20,59",
+      "url": "https://meli.la/2GyGQQ3",
+      "categoria": "Moda praia",
+      "dica": "Detalhes citados no anúncio: Verde."
+    },
+    {
+      "nome": "Vestido Longo Festa Um Ombro Só Com Bojo Poliamida Verde Agua Lisa Único",
+      "preco": "R$ 149,99",
+      "url": "https://meli.la/1iMqr7T",
+      "categoria": "Vestidos",
+      "dica": "Detalhes citados no anúncio: Com Bojo; Verde."
+    },
+    {
+      "nome": "Vestido Praia Tricot Premium Crochê Conjunto Verão 3 Peças Verde Agua Tricot Premiun 36 - 44",
+      "preco": "R$ 73,05",
+      "url": "https://meli.la/1uf8Y8m",
+      "categoria": "Moda praia",
+      "dica": "Detalhes citados no anúncio: Crochê; Verde."
+    },
+    {
+      "nome": "Vestido Midi Duna Lisa Com Babada Na Manga Renda Na Cintura Verde Menta Unico",
+      "preco": "R$ 61,74",
+      "url": "https://meli.la/1kKw3kv",
+      "categoria": "Vestidos",
+      "dica": "Detalhes citados no anúncio: Renda; Verde."
+    },
+    {
+      "nome": "Vestido Curto Feminino Gola Alta Detalhe Tule Drapeado Justo Verde Água Único 36-42",
+      "preco": "R$ 54,44",
+      "url": "https://meli.la/1svezYo",
+      "categoria": "Vestidos",
+      "dica": "Detalhes citados no anúncio: Verde."
+    },
+    {
+      "nome": "Vestido Curto Tricot  Brilhos",
+      "preco": "R$ 131,10",
+      "url": "https://meli.la/1vP164m",
+      "categoria": "Vestidos"
+    },
+    {
+      "nome": "Vestido Longo Feminino Soltinho Com Alças Verão Moda Casual",
+      "preco": "R$ 56,42",
+      "url": "https://meli.la/16PXwkQ",
+      "categoria": "Vestidos"
+    },
+    {
+      "nome": "Vestido Curto Feminino Tessa Amarração Pescoço E Costas",
+      "preco": "R$ 160,07",
+      "url": "https://meli.la/2pGKfuX",
+      "categoria": "Vestidos"
+    },
+    {
+      "nome": "Vestido Com Borla (franjas) Festa Noite Lindo!",
+      "preco": "R$ 172",
+      "url": "https://meli.la/2duRQ97",
+      "categoria": "Vestidos"
+    },
+    {
+      "nome": "Vestido Midi Malha Premium Feminino Festa",
+      "preco": "R$ 59,90",
+      "url": "https://meli.la/2VdRcZ5",
+      "categoria": "Vestidos"
+    },
+    {
+      "nome": "Vestido Trico Verão Elegante Costa Nua Crochê Luxo Blogueira",
+      "preco": "R$ 158,64",
+      "url": "https://meli.la/1gLzfCp",
+      "categoria": "Vestidos",
+      "dica": "Detalhes citados no anúncio: Crochê."
+    },
+    {
+      "nome": "Vestido Longo Estampado Com Franzidos",
+      "preco": "R$ 187,06",
+      "url": "https://meli.la/21Yp8pQ",
+      "categoria": "Vestidos"
+    },
+    {
+      "nome": "Vestido Longo  Poliamida Feminino Fluído",
+      "preco": "R$ 169,90",
+      "url": "https://meli.la/2t91K1q",
+      "categoria": "Vestidos"
+    },
+    {
+      "nome": "Vestido Curto Recorte Ombro Só Costas Abertas Assimétrico Preto Liso Gg",
+      "preco": "R$ 47,40",
+      "url": "https://meli.la/2iupsT9",
+      "categoria": "Vestidos",
+      "dica": "Detalhes citados no anúncio: Preto."
+    },
+    {
+      "nome": "Vestido Curto Assimétrico Crepe Em Alfaiataria Premium",
+      "preco": "R$ 171,80",
+      "url": "https://meli.la/2WPFbff",
+      "categoria": "Vestidos"
+    },
+    {
+      "nome": "Vestido Longo Lastex Feminino Fenda Festa Casual Madrinha",
+      "preco": "R$ 90,93",
+      "url": "https://meli.la/1sneMQY",
+      "categoria": "Vestidos"
+    },
+    {
+      "nome": "Vestido Curto Frente Única Soltinho Gola Alta Costas Nuas Marrom Único",
+      "preco": "R$ 59,41",
+      "url": "https://meli.la/2LQrcAX",
+      "categoria": "Vestidos",
+      "dica": "Detalhes citados no anúncio: Marrom."
+    },
+    {
+      "nome": "Vestido Longo Assimétrico Festa Casamento Civil Formatura",
+      "preco": "R$ 299,99",
+      "url": "https://meli.la/1zBseQb",
+      "categoria": "Vestidos"
+    },
+    {
+      "nome": "Anel Life Cupido Coração Em Prata 925 16",
+      "preco": "R$ 139,82",
+      "url": "https://meli.la/1g64CLj",
+      "categoria": "Outras peças"
+    },
+    {
+      "nome": "Relogio Champion Feminino Misto Quadrado Ca20134b",
+      "preco": "R$ 269",
+      "url": "https://meli.la/1twF2XD",
+      "categoria": "Bolsas e acessórios"
+    },
+    {
+      "nome": "Short Saia  Cós Alto Fitness Academia Suplex Feminino Suplex Preto G 44",
+      "preco": "R$ 29,90",
+      "url": "https://meli.la/1AxiTfF",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Suplex; Preto."
+    },
+    {
+      "nome": "Top Lupo Max Seamless Sustentação Sem Costura Fitness 71926",
+      "preco": "R$ 103,09",
+      "url": "https://meli.la/2zgYJUE",
+      "categoria": "Blusas e tops"
+    },
+    {
+      "nome": "Camiseta Bts Namjoon Army Arirang Tour Kpop Y2k Show Ot7 Bege Bts Y2k Merch Army Namjoon Gg",
+      "preco": "R$ 99",
+      "url": "https://meli.la/2F2mhVU",
+      "categoria": "Blusas e tops",
+      "dica": "Detalhes citados no anúncio: Bege."
+    },
+    {
+      "nome": "Saia Cargo Jeans Black",
+      "preco": "R$ 219,90",
+      "url": "https://meli.la/14vABhH",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Jeans."
+    },
+    {
+      "nome": "Kit 2 Blusa Feminina Elegante Mula Manga Assimétrica Casual Preto+marrom M",
+      "preco": "R$ 39,59",
+      "url": "https://meli.la/1T5x5wm",
+      "categoria": "Blusas e tops",
+      "dica": "Detalhes citados no anúncio: Preto; marrom."
+    },
+    {
+      "nome": "Kit 3 Camisetas Femininas Básicas Manga Curta Balse Off White / Marrom / Rosa M",
+      "preco": "R$ 89,91",
+      "url": "https://meli.la/2ZJfCKu",
+      "categoria": "Blusas e tops",
+      "dica": "Detalhes citados no anúncio: Manga Curta; Off White; Marrom; Rosa."
+    },
+    {
+      "nome": "Bolsa Feminina Baguete Média De Ombro Estilosa Casual",
+      "preco": "R$ 39,90",
+      "url": "https://meli.la/2UTd2NE",
+      "categoria": "Bolsas e acessórios"
+    },
+    {
+      "nome": "Camisa Seleção Amazônia Biomas Fc Edição Limitada Verde Biomas Amazônia G Personalizado",
+      "preco": "R$ 92,65",
+      "url": "https://meli.la/1Wo7ojb",
+      "categoria": "Blusas e tops",
+      "dica": "Detalhes citados no anúncio: Verde."
+    },
+    {
+      "nome": "Blusa Feminina Um Ombro Só Forrada Poliamida Premium",
+      "preco": "R$ 38,41",
+      "url": "https://meli.la/1yBXqpy",
+      "categoria": "Blusas e tops"
+    },
+    {
+      "nome": "Vestido Mídi Secretaria Nadador Cavado Malha Montaria",
+      "preco": "R$ 89,29",
+      "url": "https://meli.la/2JXZwK3",
+      "categoria": "Vestidos"
+    },
+    {
+      "nome": "Blusa Básica Feminina Regata Assimétrica Elegante Casual",
+      "preco": "R$ 32,99",
+      "url": "https://meli.la/1MreixN",
+      "categoria": "Blusas e tops"
+    },
+    {
+      "nome": "Bolsa Feminina Baguete Espaçosa De Ombro Estilosa Casual",
+      "preco": "R$ 33,90",
+      "url": "https://meli.la/2gRaeAC",
+      "categoria": "Bolsas e acessórios"
+    },
+    {
+      "nome": "Melissa Nabeela Ad    38083",
+      "preco": "R$ 332,40",
+      "url": "https://meli.la/1gY8zbr",
+      "categoria": "Outras peças"
+    },
+    {
+      "nome": "Vestido Midi Justo Tubinho Feminino Elegante Festa, Trabalho",
+      "preco": "R$ 89,29",
+      "url": "https://meli.la/2uXhjcY",
+      "categoria": "Vestidos"
+    },
+    {
+      "nome": "Short Saia Jeans Feminino Evolução, Alta, Curta, Adulto",
+      "preco": "R$ 52,99",
+      "url": "https://meli.la/2eTwAf1",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Jeans."
+    },
+    {
+      "nome": "Bolsa De Ombro Baguete Com Alça De Corrente Lançamento",
+      "preco": "R$ 29,79",
+      "url": "https://meli.la/2kL5kky",
+      "categoria": "Bolsas e acessórios"
+    },
+    {
+      "nome": "Baby Tee Feminina - Blusa Feminina Slim Fit Manga Curta Moda",
+      "preco": "R$ 20,90",
+      "url": "https://meli.la/23xDF1r",
+      "categoria": "Blusas e tops",
+      "dica": "Detalhes citados no anúncio: Manga Curta."
+    },
+    {
+      "nome": "Vestido Feminino Combinho Araras Namorando Farm Bananas Pintadas_az Estrelado Florido G",
+      "preco": "R$ 254,14",
+      "url": "https://meli.la/2SPnUdi",
+      "categoria": "Vestidos"
+    },
+    {
+      "nome": "Camisa Seleção Mata Atlântica Biomas Fc Edição Limitada Rosa Biomas Mata Atlântica G Personalizado",
+      "preco": "R$ 92,65",
+      "url": "https://meli.la/2hmseYV",
+      "categoria": "Blusas e tops",
+      "dica": "Detalhes citados no anúncio: Rosa."
+    },
+    {
+      "nome": "Rasteira Feminina Salto Grosso Tamanco Tiras Com Brilho",
+      "preco": "R$ 54,50",
+      "url": "https://meli.la/2wTfuzd",
+      "categoria": "Calçados",
+      "dica": "Detalhes citados no anúncio: Tamanco."
+    },
+    {
+      "nome": "Bolsa Feminina Baguete Ombro Transversal Elegante Luxo Cor C Acambamento Dos Ferragens Níquel Cor Preto Correia De Ombro Preto Desenho Do Tecido Lisa",
+      "preco": "R$ 53,89",
+      "url": "https://meli.la/2ieKnEP",
+      "categoria": "Bolsas e acessórios",
+      "dica": "Detalhes citados no anúncio: Preto."
+    },
+    {
+      "nome": "Blusa Regata Feminina Assimétrica Ribana Premium",
+      "preco": "R$ 29,89",
+      "url": "https://meli.la/1qGmMcc",
+      "categoria": "Blusas e tops"
+    },
+    {
+      "nome": "Melissa Dulce Bag",
+      "preco": "R$ 311,99",
+      "url": "https://meli.la/1qJxbX5",
+      "categoria": "Outras peças"
+    },
+    {
+      "nome": "Vestido Curto Feminino Farm Flor Celeste Flor Celeste_az Lual Florido M",
+      "preco": "R$ 263,99",
+      "url": "https://meli.la/1LdBKZr",
+      "categoria": "Vestidos"
+    },
+    {
+      "nome": "Calça Jeans Fem. Flare Cintura Baixa Elastano Consciencia Azul-escuro 42",
+      "preco": "R$ 252,10",
+      "url": "https://meli.la/27mEwYe",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Jeans; Flare; Cintura Baixa; Azul."
+    },
+    {
+      "nome": "Vestido Feminino Curto Floral Farm Floral Delicado_preto Florido P",
+      "preco": "R$ 247,99",
+      "url": "https://meli.la/1nKzePk",
+      "categoria": "Vestidos",
+      "dica": "Detalhes citados no anúncio: Floral."
+    },
+    {
+      "nome": "Cropped Costa Nua Manga Curta Babylook Suplex Moda Feminina",
+      "preco": "R$ 23,88",
+      "url": "https://meli.la/1yUiz5T",
+      "categoria": "Blusas e tops",
+      "dica": "Detalhes citados no anúncio: Manga Curta; Suplex."
+    },
+    {
+      "nome": "Sandalia Transparente Salto Bloco Luxo Confortavel",
+      "preco": "R$ 145,73",
+      "url": "https://meli.la/1R3MkU8",
+      "categoria": "Calçados"
+    },
+    {
+      "nome": "Bolsa Feminina Baguete Transversal Tiracolo Pequena Festa",
+      "preco": "R$ 76,62",
+      "url": "https://meli.la/21FY2sN",
+      "categoria": "Bolsas e acessórios"
+    },
+    {
+      "nome": "Short Saia Jeans Plus Size Botões Frontais Estiloso",
+      "preco": "R$ 88,19",
+      "url": "https://meli.la/26CWGgb",
+      "categoria": "Calças, shorts e saias",
+      "dica": "Detalhes citados no anúncio: Jeans; Plus Size."
+    },
+    {
+      "nome": "Vestido Longo Com Alças Feminino Marialícia Azul Claro",
+      "preco": "Preço não informado — confira no anúncio.",
+      "url": "https://produto.mercadolivre.com.br/MLB-5541480510-vestido-longo-com-alcas-feminino-marialicia-azul-claro-_JM#origin=share&sid=share",
+      "categoria": "Vestidos",
+      "dica": "Cor azul claro; alças finas; comprimento longo; gola quadrada; tricô texturizado; estilos casual e boho; ocasiões informadas: dia a dia e praia."
+    }
+  ]
+},
   {
     "id": "pin-moveis-mercado-livre",
     "slug": "moveis-mercado-livre",
