@@ -19,8 +19,8 @@ export const pins: Pin[] = [
   "id": "pin-achadinhos-moda-mercado-livre",
   "slug": "achadinhos-moda-mercado-livre",
   "locale": "pt",
-  "titulo": "Achadinhos de moda no Mercado Livre: roupas, calçados e acessórios",
-  "descricao": "Uma seleção de achadinhos de moda do Mercado Livre, com vestidos, calças, blusas, bolsas, calçados e acessórios. Os preços podem mudar; confira no anúncio o valor atual, as opções de tamanho e cor, a composição, o frete e as condições de compra. Alguns links podem gerar comissão para o site, sem custo adicional para você.",
+  "titulo": "12.12 do Mercado Livre: achadinhos de moda por categoria",
+  "descricao": "Vai aproveitar o 12.12 do Mercado Livre? Reuni achadinhos de moda e separei as ofertas por categoria para facilitar sua busca. Confira no app ou no site quais cupons estão ativos e se cada produto participa da promoção. As regras podem variar por cupom; confira os produtos elegíveis, o valor mínimo e a validade. Antes de comprar, veja também o preço final, o frete, o tamanho e a cor no anúncio. Alguns links podem gerar comissão para o site, sem custo adicional para você.",
   "imagem": "/assets/images/capa-moda-feminina-mercado-livre.jpg",
   "destaque": true,
   "categoriaId": "moda-feminina",
@@ -28,6 +28,7 @@ export const pins: Pin[] = [
   "tags": [
     "Moda feminina",
     "Moda",
+    "12.12",
     "Roupas",
     "Vestidos",
     "Calçados",
@@ -35,7 +36,7 @@ export const pins: Pin[] = [
     "Mercado Livre",
     "Ofertas"
   ],
-  "dicaUso": "Confira no anúncio os tamanhos, cores, materiais, medidas e preço final antes de comprar. Preços, disponibilidade, frete e condições podem mudar.",
+  "dicaUso": "Dica: escolha uma categoria e abra a oferta. Se usar cupom, confira os produtos elegíveis, o valor mínimo e a validade. Veja também o preço final, o frete, o tamanho e a cor antes de pagar.",
   "links": [
     {
       "nome": "Maiô Amarração Nas Costas Amir + Tati Única M",
