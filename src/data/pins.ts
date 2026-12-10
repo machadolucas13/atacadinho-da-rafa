@@ -1,3 +1,5 @@
+import modaShopee1212 from "./moda-shopee-1212.json";
+
 export interface Pin {
   id: string;
   slug: string;
@@ -15,6 +17,7 @@ export interface Pin {
 }
 
 export const pins: Pin[] = [
+  modaShopee1212,
 {
   "id": "pin-achadinhos-moda-mercado-livre",
   "slug": "achadinhos-moda-mercado-livre",

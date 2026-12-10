@@ -144,8 +144,17 @@ export default async function PinClient({ params }: { params: { slug: string } }
                    </span>
                  </div>
                  <div className="space-y-6">
-                    {Object.entries(linksByCategory).map(([category, categoryLinks]) => (
-                      <section key={category}>
+                    {Object.keys(linksByCategory).length > 1 && (
+                      <nav aria-label="Ir para uma categoria" className="flex flex-wrap gap-2">
+                        {Object.keys(linksByCategory).map((category, index) => (
+                          <a key={category} href={`#categoria-${index + 1}`} className="rounded-full border border-white/20 px-3 py-2 text-sm text-white hover:border-[#F4A7B9]">
+                            {category}
+                          </a>
+                        ))}
+                      </nav>
+                    )}
+                    {Object.entries(linksByCategory).map(([category, categoryLinks], categoryIndex) => (
+                      <section key={category} id={`categoria-${categoryIndex + 1}`} className="scroll-mt-24">
                         {category !== "Ofertas" && <h3 className="mb-3 text-base font-semibold text-[#F4A7B9]">{category}</h3>}
                         <div className="grid gap-3">
                           {categoryLinks.map((link, index) => (
