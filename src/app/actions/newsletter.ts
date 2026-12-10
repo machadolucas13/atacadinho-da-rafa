@@ -1,7 +1,7 @@
 "use server";
 
 import { cookies } from "next/headers";
-import { signSession, verifySession, isAdminAuthenticated } from "@/server/admin-session";
+import { isAdminAuthenticated } from "@/server/admin-session";
 import { adminDb } from "@/server/firebase-admin";
 import { FieldValue } from "firebase-admin/firestore";
 

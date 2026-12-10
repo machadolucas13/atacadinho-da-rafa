@@ -1,60 +1,25 @@
 "use client";
 
-import { useState, useEffect, useCallback } from "react";
+import { useEffect, useState } from "react";
 
-const countCache = new Map<string, number>();
-
-export function useViewCount(slug: string | undefined | null) {
-  const [views, setViews] = useState<number>(() => {
-    if (!slug) return 0;
-    return countCache.get(slug) ?? 0;
-  });
-  const [loading, setLoading] = useState(!slug || !countCache.has(slug));
-
+export function useViewCount(slug: string, tipo: string, locale: string, record: boolean) {
+  const [views, setViews] = useState<number | null>(null);
   useEffect(() => {
-    if (!slug) return;
-    if (countCache.has(slug)) {
-      setViews(countCache.get(slug)!);
-      setLoading(false);
-      return;
-    }
-
     let cancelled = false;
-    fetch(`/api/views/increment?slug=${encodeURIComponent(slug)}`)
-      .then((r) => (r.ok ? r.json() : Promise.reject()))
-      .then((data) => {
-        if (cancelled) return;
-        const v = typeof data?.views === "number" ? data.views : 0;
-        countCache.set(slug, v);
-        setViews(v);
-        setLoading(false);
-      })
-      .catch(() => {
-        if (!cancelled) setLoading(false);
-      });
-
-    return () => {
-      cancelled = true;
-    };
-  }, [slug]);
-
-  const increment = useCallback(async () => {
-    if (!slug) return;
-    try {
-      const res = await fetch("/api/views/increment", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ slug }),
-      });
-      const data = await res.json();
-      if (typeof data?.views === "number") {
-        countCache.set(slug, data.views);
-        setViews(data.views);
+    setViews(null);
+    const url = "/api/views/increment?" + new URLSearchParams({ slug, tipo, locale });
+    async function load() {
+      if (record) {
+        const saved = await fetch(url, { method: "POST", keepalive: true });
+        if (!saved.ok) return;
       }
-    } catch {
-      // ignore
+      const response = await fetch(url, { cache: "no-store" });
+      if (!response.ok) return;
+      const data = await response.json();
+      if (!cancelled) setViews(data.views);
     }
-  }, [slug]);
-
-  return { views, loading, increment };
+    const timer = setTimeout(() => { void load().catch(() => {}); }, 0);
+    return () => { cancelled = true; clearTimeout(timer); };
+  }, [slug, tipo, locale, record]);
+  return views;
 }

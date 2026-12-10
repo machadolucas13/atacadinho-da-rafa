@@ -1,18 +1,18 @@
 "use server";
 
 import { cookies } from "next/headers";
-import { signSession } from "@/server/admin-session";
+import { signSession } from "@/lib/session-token";
 
 const SESSION_COOKIE = "admin_session";
 
 export async function loginWithSecret(secret: string) {
   const ADMIN_SECRET = process.env.ADMIN_SECRET;
 
-  if (!ADMIN_SECRET || secret !== ADMIN_SECRET) {
+  if (!ADMIN_SECRET || secret !== (process.env.ADMIN_PASSWORD || ADMIN_SECRET)) {
     return { error: "Segredo inválido" };
   }
 
-  const session = signSession(ADMIN_SECRET);
+  const session = await signSession(ADMIN_SECRET);
 
   cookies().set(SESSION_COOKIE, session, {
     httpOnly: true,

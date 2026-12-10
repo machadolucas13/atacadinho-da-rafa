@@ -117,7 +117,7 @@ export default function ProdutoPage({
               <h1 className="text-3xl font-bold text-white tracking-tight">
                 {produto.nome}
               </h1>
-              <ViewCountBadge slug={produto.slug} />
+              <ViewCountBadge slug={produto.slug} tipo="produto" record />
 
               {produto.avaliacao && (
                 <div className="mt-3 flex items-center gap-2">

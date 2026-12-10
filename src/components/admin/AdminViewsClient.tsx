@@ -1,18 +1,16 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import AdminNav from "@/components/admin/AdminNav";
+
 
 type ViewItem = {
+  locale: string;
   slug: string;
   tipo: "artigo" | "pin" | "produto";
   titulo: string;
   views: number;
 };
 
-type AdminViewsResponse = {
-  views: Record<string, number>;
-};
 
 export default function AdminViewsClient() {
   const [items, setItems] = useState<ViewItem[]>([]);
@@ -22,29 +20,17 @@ export default function AdminViewsClient() {
 
   useEffect(() => {
     let cancelled = false;
-    const interval = setInterval(async () => {
+    let timer: ReturnType<typeof setTimeout>;
+    async function refresh() {
       try {
-        setError(null);
-        const [allRes, viewsRes] = await Promise.all([
-          fetch("/api/admin/all-content"),
-          fetch("/api/admin/views"),
-        ]);
-
-        const allData = allRes.ok ? await allRes.json() : { items: [] };
-        const viewsData: AdminViewsResponse = viewsRes.ok ? await viewsRes.json() : { views: {} };
-
+        const response = await fetch("/api/admin/views", { cache: "no-store" });
+        if (!response.ok) throw new Error(response.status === 401
+          ? "Sua sessão expirou. Entre novamente no painel."
+          : "Não foi possível carregar as visualizações.");
+        const data = await response.json();
         if (cancelled) return;
-        const map = new Map(
-          Object.entries(viewsData.views || {}).map(([k, v]) => [k, typeof v === "number" ? v : 0])
-        );
-        const rawItems = (allData.items || []) as Array<{ slug: string; tipo: string; titulo: string }>;
-        const next: ViewItem[] = rawItems.map((item) => ({
-          slug: item.slug,
-          tipo: item.tipo as ViewItem["tipo"],
-          titulo: item.titulo,
-          views: map.get(item.slug) || 0,
-        }));
-        next.sort((a, b) => b.views - a.views);
+        const next: ViewItem[] = data.items;
+        setError(null);
         setItems(next);
         setTotalViews(next.reduce((acc: number, item: ViewItem) => acc + item.views, 0));
         setReady(true);
@@ -54,11 +40,13 @@ export default function AdminViewsClient() {
           console.error("[admin/views] polling error:", err);
         }
       }
-    }, 2000);
+      if (!cancelled) timer = setTimeout(refresh, 30000);
+    }
+    void refresh();
 
     return () => {
       cancelled = true;
-      clearInterval(interval);
+      clearTimeout(timer);
     };
   }, []);
 
@@ -80,12 +68,12 @@ export default function AdminViewsClient() {
         <div>
           <h1 className="text-2xl font-bold text-white tracking-tight">Visualizações</h1>
           <p className="mt-2 text-sm text-gray-400">
-            Contagem real de acessos por artigo, pin e produto. Atualizada em tempo real.
+            Contagem real de acessos por artigo, pin e produto. Atualizada a cada 30 segundos.
           </p>
         </div>
         <div className="rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-right">
           <p className="text-xs text-gray-400">Total</p>
-          <p className="text-xl font-bold text-white">{totalViews.toLocaleString("pt-BR")}</p>
+          <p className="text-xl font-bold text-white">{ready ? totalViews.toLocaleString("pt-BR") : "—"}</p>
         </div>
       </div>
 
@@ -104,7 +92,7 @@ export default function AdminViewsClient() {
             </tr>
           </thead>
           <tbody className="divide-y divide-white/10">
-            {!ready && (
+            {!ready && !error && (
               <tr>
                 <td colSpan={3} className="px-4 py-8 text-center text-gray-400">
                   Carregando visualizações...
@@ -119,7 +107,7 @@ export default function AdminViewsClient() {
               </tr>
             )}
             {items.map((item) => (
-              <tr key={`${item.tipo}-${item.slug}`} className="hover:bg-white/5 transition-colors">
+              <tr key={`${item.locale}-${item.tipo}-${item.slug}`} className="hover:bg-white/5 transition-colors">
                 <td className="px-4 py-3">
                   <span className={`inline-flex items-center rounded-full px-2.5 py-1 text-[11px] font-bold ${tipoClass[item.tipo]}`}>
                     {tipoLabel[item.tipo]}
@@ -127,7 +115,7 @@ export default function AdminViewsClient() {
                 </td>
                 <td className="px-4 py-3">
                   <p className="text-white font-medium line-clamp-1">{item.titulo}</p>
-                  <p className="text-xs text-gray-500">/{item.slug}</p>
+                  <p className="text-xs text-gray-500">{item.locale.toUpperCase()} · {item.slug}</p>
                 </td>
                 <td className="px-4 py-3 text-right">
                   <span className="text-white font-semibold">{item.views.toLocaleString("pt-BR")}</span>

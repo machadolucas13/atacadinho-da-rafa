@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { useRouter } from "next/navigation";
 import { Eye, Heart, Share2, ShoppingBag, Sparkles, Tag, TrendingUp, ChevronRight } from "lucide-react";
-import { useEffect, useRef, useState } from "react";
+import { useState } from "react";
 import { Pin } from "@/data/pins";
 import SaveButton from "@/components/ui/SaveButton";
 import TagBadge from "@/components/ui/TagBadge";
@@ -25,9 +25,7 @@ function isRecent(date: string | undefined): boolean {
 export default function PinCard({ pin, locale }: PinCardProps) {
   const router = useRouter();
   const href = `/${locale}/pins/${pin.slug}`;
-  const [tracked, setTracked] = useState(false);
   const [isHovered, setIsHovered] = useState(false);
-  const ref = useRef<HTMLDivElement>(null);
 
   const statusTags = [];
   if (pin.destaque) statusTags.push({ label: "🔥 HOT", variant: "hot" as const });
@@ -43,35 +41,9 @@ export default function PinCard({ pin, locale }: PinCardProps) {
   const minPrice = pin.links?.length ? pin.links[0].preco : null;
   const productCount = pin.links?.length || 0;
 
-  useEffect(() => {
-    if (tracked || typeof window === "undefined") return;
-    const el = ref.current;
-    if (!el) return;
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            fetch("/api/views/increment", {
-              method: "POST",
-              headers: { "Content-Type": "application/json" },
-              body: JSON.stringify({ slug: pin.slug }),
-            }).catch(() => {});
-            setTracked(true);
-            observer.disconnect();
-          }
-        });
-      },
-      { root: null, threshold: 0.6 }
-    );
-
-    observer.observe(el);
-    return () => observer.disconnect();
-  }, [pin.slug, tracked]);
 
   return (
     <article
-      ref={ref}
       onClick={() => router.push(href)}
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
@@ -241,7 +213,7 @@ export default function PinCard({ pin, locale }: PinCardProps) {
 
           {/* View Count */}
           <div className="mt-3 flex items-center justify-between">
-            <ViewCountBadge slug={pin.slug} locale={locale} />
+            <ViewCountBadge slug={pin.slug} tipo="pin" locale={locale} />
           </div>
         </div>
       </div>

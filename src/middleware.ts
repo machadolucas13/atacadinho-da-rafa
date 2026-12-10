@@ -1,8 +1,19 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 
-export function middleware(request: NextRequest) {
+import { verifySession } from "@/lib/session-token";
+
+export async function middleware(request: NextRequest) {
   const pathname = request.nextUrl.pathname;
+
+  if (pathname === "/admin" || pathname === "/admin/login") return NextResponse.next();
+  if (pathname.startsWith("/admin/") || pathname.startsWith("/api/admin/")) {
+    const cookie = request.cookies.get("admin_session")?.value;
+    if (await verifySession(process.env.ADMIN_SECRET, cookie)) return NextResponse.next();
+    return pathname.startsWith("/api/")
+      ? NextResponse.json({ error: "Não autorizado" }, { status: 401 })
+      : NextResponse.redirect(new URL("/admin/login", request.url));
+  }
 
   if (pathname === "/" || pathname === "") {
     const acceptLanguage = request.headers.get("accept-language") || "";
@@ -27,6 +38,8 @@ export const config = {
   matcher: [
     "/",
     "/(en|pt)/:path*",
+    "/admin/:path*",
+    "/api/admin/:path*",
   ],
 };
 

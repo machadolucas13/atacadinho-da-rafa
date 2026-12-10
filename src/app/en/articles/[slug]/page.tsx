@@ -112,7 +112,7 @@ export default async function ArtigoPage({
               <h1 className="text-3xl md:text-5xl font-bold text-white leading-tight">
                 {artigo.titulo}
               </h1>
-              <ViewCountBadge slug={artigo.slug} />
+              <ViewCountBadge locale="en" slug={artigo.slug} tipo="artigo" record />
             </div>
 
             <p className="text-lg text-gray-300 mb-8 leading-relaxed">

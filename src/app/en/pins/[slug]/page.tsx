@@ -5,7 +5,7 @@ import ShareButtons from "@/components/social/ShareButtons";
 import { Eye, Sparkles, ArrowLeft, ArrowRight } from "lucide-react";
 import { Metadata } from "next";
 import { getPins } from "@/lib/pins";
-import { getItemViews } from "@/lib/views";
+import ViewCountBadge from "@/components/common/ViewCountBadge";
 import { getBaseUrl } from "@/lib/base-url";
 
 interface ShopeeLink {
@@ -55,7 +55,7 @@ export default async function PinClient({ params }: { params: { slug: string } }
   const prevPin = currentIndex > 0 ? allPins[currentIndex - 1] : null;
   const nextPin = currentIndex < allPins.length - 1 ? allPins[currentIndex + 1] : null;
   const shareUrl = pin?.slug ? `/en/pins/${pin.slug}` : "/en/pins";
-  const visualizacoes = getItemViews(params.slug);
+
 
   if (!pin) {
     return (
@@ -96,6 +96,7 @@ export default async function PinClient({ params }: { params: { slug: string } }
               />
             </div>
 
+            <ViewCountBadge slug={pin.slug} tipo="pin" locale="en" record />
             <h1 className="text-3xl md:text-4xl font-bold text-white mb-4 leading-tight">
               Best Women's Jeans Under R$50
             </h1>

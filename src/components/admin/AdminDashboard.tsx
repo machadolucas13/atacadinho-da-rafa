@@ -18,8 +18,6 @@ export default function AdminDashboard() {
     try {
       const res = await fetch("/api/admin/cupons/sync", {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ secret: process.env.NEXT_PUBLIC_ADMIN_SECRET }),
       });
       const data = await res.json();
       if (data.ok) {

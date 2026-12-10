@@ -4,7 +4,7 @@ import Image from "next/image";
 import { useRouter } from "next/navigation";
 import { Clock } from "lucide-react";
 import ViewCountBadge from "@/components/common/ViewCountBadge";
-import { useEffect, useRef, useState } from "react";
+
 import { Artigo } from "@/types";
 import SaveButton from "@/components/ui/SaveButton";
 import TagBadge from "@/components/ui/TagBadge";
@@ -30,8 +30,6 @@ function isRecent(date: Date | string | undefined): boolean {
 
 export default function ArtigoPinCard({ artigo, locale = artigo.locale }: ArtigoPinCardProps) {
   const router = useRouter();
-  const [tracked, setTracked] = useState(false);
-  const ref = useRef<HTMLDivElement>(null);
 
   const href = locale === "en"
     ? `/en/articles/${artigo.slug}`
@@ -41,35 +39,9 @@ export default function ArtigoPinCard({ artigo, locale = artigo.locale }: Artigo
   if (artigo.destaque) statusTags.push({ label: "HOT", variant: "hot" as const });
   if (isRecent(artigo.publicadoEm)) statusTags.push({ label: "NOVO", variant: "new" as const });
 
-  useEffect(() => {
-    if (tracked || typeof window === "undefined") return;
-    const el = ref.current;
-    if (!el) return;
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            fetch("/api/views/increment", {
-              method: "POST",
-              headers: { "Content-Type": "application/json" },
-              body: JSON.stringify({ slug: artigo.slug }),
-            }).catch(() => {});
-            setTracked(true);
-            observer.disconnect();
-          }
-        });
-      },
-      { root: null, threshold: 0.6 }
-    );
-
-    observer.observe(el);
-    return () => observer.disconnect();
-  }, [artigo.slug, tracked]);
 
   return (
     <article
-      ref={ref}
       onClick={() => router.push(href)}
       className="group block cursor-pointer"
       role="link"
@@ -100,7 +72,7 @@ export default function ArtigoPinCard({ artigo, locale = artigo.locale }: Artigo
           </div>
 
           <div className="absolute top-3 right-3 opacity-0 transition-opacity duration-300 group-hover:opacity-100 md:opacity-100 md:group-hover:opacity-100">
-            <ViewCountBadge slug={artigo.slug} locale={locale} />
+            <ViewCountBadge slug={artigo.slug} tipo="artigo" locale={locale} />
           </div>
         </div>
 

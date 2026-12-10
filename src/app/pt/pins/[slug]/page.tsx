@@ -112,7 +112,7 @@ export default async function PinClient({ params }: { params: { slug: string } }
               <h1 className="text-3xl md:text-4xl font-bold text-white leading-tight">
                 {pin.titulo}
               </h1>
-              <ViewCountBadge slug={pin.slug} />
+              <ViewCountBadge slug={pin.slug} tipo="pin" record />
             </div>
             <p className="text-gray-300 mb-6 text-lg leading-relaxed">
               {pin.descricao}

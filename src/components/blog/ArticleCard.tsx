@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Clock, Heart } from "lucide-react";
-import { useEffect, useRef, useState } from "react";
+
 import { Artigo } from "@/types";
 import TagBadge from "@/components/ui/TagBadge";
 import ViewCountBadge from "@/components/common/ViewCountBadge";
@@ -21,43 +21,15 @@ function isRecent(date: Date | string | undefined): boolean {
 }
 
 export default function ArticleCard({ artigo, featured = false }: ArticleCardProps) {
-  const [tracked, setTracked] = useState(false);
-  const ref = useRef<HTMLDivElement>(null);
 
   const statusTags = [];
   if (artigo.destaque) statusTags.push({ label: "HOT", variant: "hot" as const });
   if (isRecent(artigo.publicadoEm)) statusTags.push({ label: "NOVO", variant: "new" as const });
 
-  useEffect(() => {
-    if (tracked || typeof window === "undefined") return;
-    const el = ref.current;
-    if (!el) return;
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            fetch("/api/views/increment", {
-              method: "POST",
-              headers: { "Content-Type": "application/json" },
-              body: JSON.stringify({ slug: artigo.slug }),
-            }).catch(() => {});
-            setTracked(true);
-            observer.disconnect();
-          }
-        });
-      },
-      { root: null, threshold: 0.6 }
-    );
-
-    observer.observe(el);
-    return () => observer.disconnect();
-   }, [artigo.slug, tracked]);
 
   return (
     <Link href={`/pt/artigos/${artigo.slug}`} className="group block">
       <div
-        ref={ref}
         className={`overflow-hidden rounded-3xl border border-white/10 bg-white/5 shadow-soft transition-all duration-400 card-hover ${
           featured ? "md:col-span-2 md:row-span-2" : ""
         }`}
@@ -85,7 +57,7 @@ export default function ArticleCard({ artigo, featured = false }: ArticleCardPro
                 <TagBadge key={tag.label} label={tag.label} variant={tag.variant} />
               ))}
             </div>
-            <ViewCountBadge slug={artigo.slug} />
+            <ViewCountBadge slug={artigo.slug} tipo="artigo" />
           </div>
         </div>
         <div className="p-5">

@@ -20,6 +20,7 @@ export default function AdminNav() {
           <Link href="/admin/dashboard" className="text-sm font-medium text-gray-300 hover:text-white transition-colors">
             Dashboard
           </Link>
+          <Link href="/admin/views" className="text-sm font-medium text-gray-300 hover:text-white">Visualizações</Link>
           <Link href="/admin/novo-post" className="text-sm font-medium text-gray-300 hover:text-white transition-colors">
             Novo Post
           </Link>

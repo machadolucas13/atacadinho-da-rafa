@@ -5,7 +5,7 @@ import { adminDb } from "@/server/firebase-admin";
 import { FieldValue } from "firebase-admin/firestore";
 
 export async function criarProduto(formData: FormData) {
-  if (!isAdminAuthenticated()) {
+  if (!(await isAdminAuthenticated())) {
     return { error: "Não autorizado" };
   }
 
@@ -38,7 +38,7 @@ export async function criarProduto(formData: FormData) {
 }
 
 export async function atualizarProduto(id: string, formData: FormData) {
-  if (!isAdminAuthenticated()) {
+  if (!(await isAdminAuthenticated())) {
     return { error: "Não autorizado" };
   }
 
@@ -63,7 +63,7 @@ export async function atualizarProduto(id: string, formData: FormData) {
 }
 
 export async function excluirProduto(id: string) {
-  if (!isAdminAuthenticated()) {
+  if (!(await isAdminAuthenticated())) {
     return { error: "Não autorizado" };
   }
 
@@ -76,7 +76,7 @@ export async function excluirProduto(id: string) {
 }
 
 export async function criarArtigo(formData: FormData) {
-  if (!isAdminAuthenticated()) {
+  if (!(await isAdminAuthenticated())) {
     return { error: "Não autorizado" };
   }
 
@@ -101,7 +101,7 @@ export async function criarArtigo(formData: FormData) {
 }
 
 export async function atualizarArtigo(id: string, formData: FormData) {
-  if (!isAdminAuthenticated()) {
+  if (!(await isAdminAuthenticated())) {
     return { error: "Não autorizado" };
   }
 
@@ -123,7 +123,7 @@ export async function atualizarArtigo(id: string, formData: FormData) {
 }
 
 export async function excluirArtigo(id: string) {
-  if (!isAdminAuthenticated()) {
+  if (!(await isAdminAuthenticated())) {
     return { error: "Não autorizado" };
   }
 
@@ -136,7 +136,7 @@ export async function excluirArtigo(id: string) {
 }
 
 export async function criarPasta(formData: FormData) {
-  if (!isAdminAuthenticated()) {
+  if (!(await isAdminAuthenticated())) {
     return { error: "Não autorizado" };
   }
 
@@ -156,7 +156,7 @@ export async function criarPasta(formData: FormData) {
 }
 
 export async function atualizarPasta(id: string, formData: FormData) {
-  if (!isAdminAuthenticated()) {
+  if (!(await isAdminAuthenticated())) {
     return { error: "Não autorizado" };
   }
 
@@ -174,7 +174,7 @@ export async function atualizarPasta(id: string, formData: FormData) {
 }
 
 export async function excluirPasta(id: string) {
-  if (!isAdminAuthenticated()) {
+  if (!(await isAdminAuthenticated())) {
     return { error: "Não autorizado" };
   }
 
@@ -187,7 +187,7 @@ export async function excluirPasta(id: string) {
 }
 
 export async function criarArtigoCompleto(formData: FormData) {
-  if (!isAdminAuthenticated()) {
+  if (!(await isAdminAuthenticated())) {
     return { error: "Não autorizado" };
   }
 
@@ -228,7 +228,7 @@ export async function criarArtigoCompleto(formData: FormData) {
 }
 
 export async function criarCupom(formData: FormData) {
-  if (!isAdminAuthenticated()) {
+  if (!(await isAdminAuthenticated())) {
     return { error: "Não autorizado" };
   }
 
@@ -246,7 +246,7 @@ export async function criarCupom(formData: FormData) {
 }
 
 export async function atualizarCupom(id: string, formData: FormData) {
-  if (!isAdminAuthenticated()) {
+  if (!(await isAdminAuthenticated())) {
     return { error: "Não autorizado" };
   }
 
@@ -263,7 +263,7 @@ export async function atualizarCupom(id: string, formData: FormData) {
 }
 
 export async function excluirCupom(id: string) {
-  if (!isAdminAuthenticated()) {
+  if (!(await isAdminAuthenticated())) {
     return { error: "Não autorizado" };
   }
 
