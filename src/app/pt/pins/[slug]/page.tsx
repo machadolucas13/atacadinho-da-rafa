@@ -200,25 +200,6 @@ export default async function PinClient({ params }: { params: { slug: string } }
                </div>
              )}
 
-            {!!pin.linksAdicionais?.length && (
-              <details className="mb-8 rounded-3xl border border-white/10 bg-white/5 p-6">
-                <summary className="cursor-pointer font-semibold text-white">
-                  Mais links da seleção ({pin.linksAdicionais.length})
-                </summary>
-                <p className="my-4 text-sm text-gray-300">
-                  Abra cada link para consultar o modelo e o preço no Mercado Livre.
-                </p>
-                <div className="flex flex-wrap gap-2">
-                  {pin.linksAdicionais.map((url, index) => (
-                    <PinAffiliateLink key={url} nome={`Link da seleção ${index + 1}`} preco="" url={url}
-                      className="rounded-full border border-white/20 px-3 py-2 text-sm text-white hover:border-[#F4A7B9]">
-                      Ver anúncio {index + 1}
-                    </PinAffiliateLink>
-                  ))}
-                </div>
-              </details>
-            )}
-
             <div className="flex flex-wrap gap-3 mb-8">
               <LocaleAwareLink
                 href={`/pt/categorias/${pin.categoriaId}`}
