@@ -6,6 +6,7 @@ import { Eye, Sparkles, ArrowLeft, ArrowRight, Tag, TrendingUp, ShoppingBag } fr
 import { Metadata } from "next";
 import { getPinBySlug, getPins } from "@/lib/pins";
 import ViewCountBadge from "@/components/common/ViewCountBadge";
+import MercadoLivreCodes from "@/components/pinterest/MercadoLivreCodes";
 import PinAffiliateLink from "@/components/pinterest/PinAffiliateLink";
 import { getBaseUrl } from "@/lib/base-url";
 
@@ -156,7 +157,9 @@ export default async function PinClient({ params }: { params: { slug: string } }
                     {Object.entries(linksByCategory).map(([category, categoryLinks], categoryIndex) => (
                       <section key={category} id={`categoria-${categoryIndex + 1}`} className="scroll-mt-24">
                         {category !== "Ofertas" && <h3 className="mb-3 text-base font-semibold text-[#F4A7B9]">{category}</h3>}
-                        <div className="grid gap-3">
+                        {category === "Mais tênis do Mercado Livre" ? (
+                          <MercadoLivreCodes links={categoryLinks} />
+                        ) : <div className="grid gap-3">
                           {categoryLinks.map((link, index) => (
                       <div key={link.url} className="group relative overflow-hidden rounded-2xl border border-white/5 bg-white/5 p-4 transition-all duration-300 hover:border-[#F4A7B9]/30 hover:bg-white/10 hover:shadow-lg hover:shadow-[#F4A7B9]/5">
                         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
@@ -193,7 +196,7 @@ export default async function PinClient({ params }: { params: { slug: string } }
                         </div>
                       </div>
                     ))}
-                        </div>
+                        </div>}
                       </section>
                     ))}
                   </div>
