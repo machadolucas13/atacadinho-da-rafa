@@ -4,7 +4,7 @@
   "locale": "pt",
   "titulo": "Guia de tênis do Mercado Livre por modelo",
   "descricao": "Do Shox de 12 molas ao Dunk Court Purple, escolha sua linha de tênis e compare as cores, numerações e versões da seleção.",
-  "imagem": "/assets/images/guia-tenis-ml.webp",
+  "imagem": "/assets/images/guia-tenis-ilustrado.webp",
   "destaque": true,
   "categoriaId": "calcados",
   "publicadoEm": "2026-12-14",
@@ -17,7 +17,7 @@
     "Oakley",
     "Yeezy"
   ],
-  "dicaUso": "Os tamanhos e as cores indicados vêm dos títulos dos anúncios. Confira a numeração disponível, a condição do par e o preço no Mercado Livre. Links de afiliado podem gerar comissão para o Atacadinho da Rafa.",
+  "dicaUso": "Os tamanhos e as cores indicados vêm dos títulos dos anúncios. Confira a numeração disponível, a condição do par e o preço no Mercado Livre. Links de afiliado podem gerar comissão para o Atacadinho da Rafa. Os preços exibidos são referências dos anúncios e podem variar por cor, tamanho e forma de pagamento.",
   "links": [
     {
       "categoria": "Nike Shox",
@@ -222,6 +222,60 @@
       "nome": "Tênis de corrida com amortecimento de ar",
       "preco": "",
       "url": "https://www.mercadolivre.com.br/sapatos-esportivos-com-amortecimento-de-ar-tenis-de-corrida/up/MLBU3935062840?pdp_filters=item_id%3AMLB4641117161#origin=share&sid=share&wid=MLB4641117161"
+    },
+    {
+      "categoria": "Nike Air Max Excee",
+      "nome": "Tênis Nike Air Max Excee masculino preto e prata",
+      "preco": "R$ 529,99",
+      "url": "https://www.mercadolivre.com.br/tenis-nike-air-max-excee-masculino/up/MLBU4177095237"
+    },
+    {
+      "categoria": "Nike Air Max Excee",
+      "nome": "Tênis Nike Air Max Excee masculino branco",
+      "preco": "R$ 519,99",
+      "url": "https://www.mercadolivre.com.br/tenis-nike-air-max-excee-masculino/up/MLBU4195597400"
+    },
+    {
+      "categoria": "Nike Air Max Excee",
+      "nome": "Tênis Nike Air Max Excee masculino branco e prata",
+      "preco": "R$ 515,78",
+      "url": "https://www.mercadolivre.com.br/tenis-nike-air-max-excee-masculino/up/MLBU4195624486"
+    },
+    {
+      "categoria": "Mizuno Wave e Prophecy",
+      "nome": "Tênis Mizuno Wave Creation masculino azul royal para corrida e academia",
+      "preco": "R$ 99,90",
+      "url": "https://www.mercadolivre.com.br/tenis-mizuno-wave-creation-masculino-para-corrida-e-academia/up/MLBU6009878115"
+    },
+    {
+      "categoria": "Mizuno Wave e Prophecy",
+      "nome": "Tênis Mizuno Wave Creation 26 feminino rosa para caminhada e treino",
+      "preco": "R$ 552,80",
+      "url": "https://www.mercadolivre.com.br/tenis-mizuno-wave-creation-26-feminino-caminhada-treino/up/MLBU4052171888"
+    },
+    {
+      "categoria": "Mizuno Wave e Prophecy",
+      "nome": "Tênis Mizuno Wave Creation 20 preto para academia, caminhada e corrida",
+      "preco": "R$ 89,90",
+      "url": "https://www.mercadolivre.com.br/tenis-mizuno-wave-creation-20-academia-caminhada-corrida/up/MLBU5955593286"
+    },
+    {
+      "categoria": "Mizuno Wave e Prophecy",
+      "nome": "Tênis Mizuno Wave Rider 28 masculino cinza e vermelho",
+      "preco": "R$ 699,90",
+      "url": "https://produto.mercadolivre.com.br/MLB-4161427797-tnis-mizuno-wave-rider-28-cinzavermelho-masculino-_JM"
+    },
+    {
+      "categoria": "Oakley Fade e Modoc",
+      "nome": "Tênis Oakley Mod Fade masculino Blackout",
+      "preco": "R$ 290,99",
+      "url": "https://www.mercadolivre.com.br/tenis-masculino-mod-fade-oakley/p/MLB65642852?gallery_type=horizontal&sizeForPhoto=416"
+    },
+    {
+      "categoria": "Oakley Fade e Modoc",
+      "nome": "Tênis Oakley Modoc Low II Jet Black",
+      "preco": "R$ 446,40 no Pix",
+      "url": "https://produto.mercadolivre.com.br/MLB-3743478742-tnis-oakley-modoc-low-ii-jet-black-_JM"
     }
   ]
 }
