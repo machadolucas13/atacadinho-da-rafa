@@ -1,5 +1,4 @@
 import modaShopee1212 from "./moda-shopee-1212.json";
-import tenisMarcaMl2026 from "./tenis-marca-ml-2026.json";
 import tenisAchadinhosMl2026 from "./tenis-achadinhos-ml-2026.json";
 
 export interface Pin {
@@ -19,9 +18,8 @@ export interface Pin {
 }
 
 export const pins: Pin[] = [
-  modaShopee1212,
-  tenisMarcaMl2026,
   tenisAchadinhosMl2026,
+  modaShopee1212,
 {
   "id": "pin-achadinhos-moda-mercado-livre",
   "slug": "achadinhos-moda-mercado-livre",
