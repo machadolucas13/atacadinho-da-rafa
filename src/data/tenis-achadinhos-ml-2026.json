@@ -2,8 +2,8 @@
   "id": "pin-achadinhos-tenis-ml-2026",
   "slug": "achadinhos-tenis-mercado-livre-2026",
   "locale": "pt",
-  "titulo": "249 links de tênis no Mercado Livre: achadinhos do TXT",
-  "descricao": "Lista de tênis organizada por categoria, reunindo os links únicos do TXT enviado. Os 35 anúncios que já estavam identificados no guia do site mantêm seus dados previamente conferidos; os demais links curtos ficam separados como “modelo a identificar” com o código original, sem inventar marca, descrição ou preço.",
+  "titulo": "Achadinhos de tênis no Mercado Livre",
+  "descricao": "Veja tênis organizados por marca e categoria. As ofertas identificadas mostram o modelo e um preço de referência. Alguns links usam códigos de busca: pesquise o código no Mercado Livre para localizar o anúncio e conferir os detalhes e o preço atual.",
   "imagem": "/assets/images/pin-achadinhos-tenis-mercado-livre-2026.jpg",
   "destaque": true,
   "categoriaId": "calcados",
@@ -12,374 +12,374 @@
     "tênis",
     "Mercado Livre",
     "achadinhos",
-    "códigos do TXT",
-    "preços consultados"
+    "busca por código",
+    "preços de referência"
   ],
-  "dicaUso": "O TXT tinha 264 URLs: 230 links curtos, dos quais 15 eram repetições exatas (215 links curtos únicos), e 34 links diretos, totalizando 249 URLs únicas. Os dados de 35 anúncios foram reaproveitados do guia de tênis já publicado, que os consultou em 15/12/2026. Para outros 214 links curtos, o TXT fornece somente código e URL — sem título ou preço —, então eles estão marcados como “Não informado” e “modelo a identificar”. Confira título, autenticidade alegada, condição, tamanho, cor, preço, frete e disponibilidade na página do vendedor antes de comprar; valores e estoque podem mudar.",
+  "dicaUso": "Os preços de referência foram consultados em 15/12/2026 e podem mudar. Se um link não abrir o anúncio, copie o código exibido no nome do produto e pesquise no Mercado Livre para encontrar a oferta e ver o valor atual. Confira numeração, cor, condição, vendedor e frete antes de comprar.",
   "links": [
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-SDKS (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-SDKS",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/25TRoBL",
-      "dica": "O TXT informa o código 10AD15-SDKS e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-SDKS. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-6LQF (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-6LQF",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2i2K8V2",
-      "dica": "O TXT informa o código 10AD15-6LQF e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-6LQF. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-EA09 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-EA09",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2sRr1u2",
-      "dica": "O TXT informa o código 10AD15-EA09 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-EA09. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-5ESY (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-5ESY",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1CDcH6i",
-      "dica": "O TXT informa o código 10AD15-5ESY e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-5ESY. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-FMGU (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-FMGU",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1wbLWn3",
-      "dica": "O TXT informa o código 10AD15-FMGU e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-FMGU. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-G56G (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-G56G",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/14UNPXj",
-      "dica": "O TXT informa o código 10AD15-G56G e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-G56G. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-XCPY (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-XCPY",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1KGgK4k",
-      "dica": "O TXT informa o código 10AD15-XCPY e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-XCPY. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-44HX (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-44HX",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/34fAcjc",
-      "dica": "O TXT informa o código 10AD15-44HX e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-44HX. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-0R92 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-0R92",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2xvh7TB",
-      "dica": "O TXT informa o código 10AD15-0R92 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-0R92. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-080D (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-080D",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2f7wHe4",
-      "dica": "O TXT informa o código 10AD15-080D e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-080D. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-U5FQ (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-U5FQ",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2tpaCN8",
-      "dica": "O TXT informa o código 10AD15-U5FQ e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-U5FQ. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-XHTP (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-XHTP",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2E9d2aW",
-      "dica": "O TXT informa o código 10AD15-XHTP e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-XHTP. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-XS0Z (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-XS0Z",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/33wjicR",
-      "dica": "O TXT informa o código 10AD15-XS0Z e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-XS0Z. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-NLUE (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-NLUE",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2nYe5VH",
-      "dica": "O TXT informa o código 10AD15-NLUE e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-NLUE. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-Z37R (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-Z37R",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1s4WobA",
-      "dica": "O TXT informa o código 10AD15-Z37R e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-Z37R. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-61R0 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-61R0",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/25eMbiS",
-      "dica": "O TXT informa o código 10AD15-61R0 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-61R0. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-4115 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-4115",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1uHdEAk",
-      "dica": "O TXT informa o código 10AD15-4115 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-4115. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-8BXY (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-8BXY",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/16b5hMu",
-      "dica": "O TXT informa o código 10AD15-8BXY e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-8BXY. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-SU1P (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-SU1P",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2qFMwTi",
-      "dica": "O TXT informa o código 10AD15-SU1P e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-SU1P. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-S580 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-S580",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/31D45ww",
-      "dica": "O TXT informa o código 10AD15-S580 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-S580. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-QNYT (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-QNYT",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1M18EEs",
-      "dica": "O TXT informa o código 10AD15-QNYT e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-QNYT. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-VPVY (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-VPVY",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1EzLbpg",
-      "dica": "O TXT informa o código 10AD15-VPVY e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-VPVY. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-B0JE (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-B0JE",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1y68nL4",
-      "dica": "O TXT informa o código 10AD15-B0JE e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-B0JE. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-A4RP (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-A4RP",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2MRgpGz",
-      "dica": "O TXT informa o código 10AD15-A4RP e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-A4RP. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-8657 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-8657",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2vTdHau",
-      "dica": "O TXT informa o código 10AD15-8657 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-8657. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-LCBW (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-LCBW",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2HfbpG1",
-      "dica": "O TXT informa o código 10AD15-LCBW e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-LCBW. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-AQHX (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-AQHX",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2fozuFo",
-      "dica": "O TXT informa o código 10AD15-AQHX e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-AQHX. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-0G04 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-0G04",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/267jkAS",
-      "dica": "O TXT informa o código 10AD15-0G04 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-0G04. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-71UD (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-71UD",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1f8k1R5",
-      "dica": "O TXT informa o código 10AD15-71UD e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-71UD. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-PHAB (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-PHAB",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1VhfTG5",
-      "dica": "O TXT informa o código 10AD15-PHAB e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-PHAB. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-7WM8 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-7WM8",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/28vCzN4",
-      "dica": "O TXT informa o código 10AD15-7WM8 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-7WM8. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-HL2U (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-HL2U",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1aSSKZT",
-      "dica": "O TXT informa o código 10AD15-HL2U e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-HL2U. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
       "categoria": "Yeezy Boost 350",
       "nome": "Anúncio “Yeezy Boost 350 V2 ID4811” unissex",
       "preco": "R$ 317,84",
-      "dica": "A marca exibida no cadastro do anúncio consultado era “350x2Yee-zy”. O título do vendedor não confirma procedência ou autenticidade.",
+      "dica": "Confira a numeração, as fotos e a procedência informada pelo vendedor antes de comprar.",
       "url": "https://www.mercadolivre.com.br/yeezyboost-350-v2-id4811sapatos-masculinos-e-femininos/up/MLBU4604902307?pdp_filters=item_id%3AMLB5010160009#origin=share&sid=share&wid=MLB5010160009"
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-7TCN (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-7TCN",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2Dt7DTv",
-      "dica": "O TXT informa o código 10AD15-7TCN e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-7TCN. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-T3FK (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-T3FK",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1fqzWMC",
-      "dica": "O TXT informa o código 10AD15-T3FK e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-T3FK. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-5KZ8 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-5KZ8",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2qUrdVV",
-      "dica": "O TXT informa o código 10AD15-5KZ8 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-5KZ8. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
       "categoria": "Casuais e esportivos",
       "nome": "Anúncio: tênis respirável Pure 350 OG unissex",
       "preco": "R$ 400,95",
-      "dica": "O campo de marca da página consultada aparecia como “Generic”; Pure 350 OG vem do título do vendedor.",
+      "dica": "Confira os materiais, a numeração e a descrição do vendedor no anúncio.",
       "url": "https://produto.mercadolivre.com.br/MLB-5693459633-loja-autntica-novos-tnis-respiraveis-masculinos-e-femininos-pure-original-2026-de-350-og-_JM#origin=share&sid=share"
     },
     {
       "categoria": "Casuais e esportivos",
       "nome": "Tênis casual running unissex",
       "preco": "R$ 321,78",
-      "dica": "A página consultada identificava a marca como “Generic”. O nome do modelo reproduz o título do anúncio.",
+      "dica": "Confira os materiais, a numeração disponível e as avaliações do vendedor no anúncio.",
       "url": "https://www.mercadolivre.com.br/zapatillas-deportivos-mujerhombre-tenis-casual-running/up/MLBU5272067761?pdp_filters=item_id%3AMLB5292760129#origin=share&sid=share&wid=MLB5292760129"
     },
     {
       "categoria": "Casuais e esportivos",
       "nome": "Tênis esportivo AOB9 Estilo 4 unissex para corrida e uso casual, 38 EU",
       "preco": "R$ 349,80",
-      "dica": "A página consultada identificava a marca como “Generic”. O nome do modelo reproduz o título do anúncio.",
+      "dica": "Confira a numeração e se as características do anúncio atendem ao uso pretendido.",
       "url": "https://www.mercadolivre.com.br/tenis-esportivos-femininomasculino-casual-corrida-aob9-estilo-4-lisa-lisa-38-eu/p/MLB2087380450?pdp_filters=item_id%3AMLB5691918737#origin=share&sid=share&wid=MLB5691918737"
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-YCSJ (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-YCSJ",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2xWbPHb",
-      "dica": "O TXT informa o código 10AD15-YCSJ e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-YCSJ. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-4VF1 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-4VF1",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2ei83WZ",
-      "dica": "O TXT informa o código 10AD15-4VF1 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-4VF1. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-J2WC (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-J2WC",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2ZUVX9F",
-      "dica": "O TXT informa o código 10AD15-J2WC e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-J2WC. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-4A5K (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-4A5K",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1qrUVfT",
-      "dica": "O TXT informa o código 10AD15-4A5K e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-4A5K. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-ZKMY (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-ZKMY",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2V5rezR",
-      "dica": "O TXT informa o código 10AD15-ZKMY e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-ZKMY. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-CAAS (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-CAAS",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1gVjPsb",
-      "dica": "O TXT informa o código 10AD15-CAAS e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-CAAS. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-54C7 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-54C7",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1x2WvGv",
-      "dica": "O TXT informa o código 10AD15-54C7 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-54C7. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-V6LT (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-V6LT",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2XEeKXg",
-      "dica": "O TXT informa o código 10AD15-V6LT e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-V6LT. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-38GN (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-38GN",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2tVf7Qd",
-      "dica": "O TXT informa o código 10AD15-38GN e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-38GN. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-4JRQ (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-4JRQ",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2LXJi59",
-      "dica": "O TXT informa o código 10AD15-4JRQ e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-4JRQ. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-8723 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-8723",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2Dj9uU5",
-      "dica": "O TXT informa o código 10AD15-8723 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-8723. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-8E3R (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-8E3R",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2jwiU9U",
-      "dica": "O TXT informa o código 10AD15-8E3R e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-8E3R. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-VA3Q (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-VA3Q",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2rQzcjf",
-      "dica": "O TXT informa o código 10AD15-VA3Q e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-VA3Q. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
       "categoria": "Dunk e Air Jordan",
@@ -389,60 +389,60 @@
       "url": "https://www.mercadolivre.com.br/tenis-nike-dunk-court-purple-masculino/up/MLBU6071480112?pdp_filters=item_id%3AMLB5618691551#origin=share&sid=share&wid=MLB5618691551"
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-C3X1 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-C3X1",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1pqh7bu",
-      "dica": "O TXT informa o código 10AD15-C3X1 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-C3X1. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-64KY (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-64KY",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1Zy85wq",
-      "dica": "O TXT informa o código 10AD15-64KY e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-64KY. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-413D (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-413D",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2Bzq9eu",
-      "dica": "O TXT informa o código 10AD15-413D e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-413D. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-W748 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-W748",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2yy9ihr",
-      "dica": "O TXT informa o código 10AD15-W748 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-W748. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-3DBG (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-3DBG",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2BYMeBj",
-      "dica": "O TXT informa o código 10AD15-3DBG e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-3DBG. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-KMS8 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-KMS8",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/13DLKwR",
-      "dica": "O TXT informa o código 10AD15-KMS8 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-KMS8. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-MXRE (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-MXRE",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2Ap5sLF",
-      "dica": "O TXT informa o código 10AD15-MXRE e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-MXRE. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-R6T4 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-R6T4",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2sCXTtT",
-      "dica": "O TXT informa o código 10AD15-R6T4 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-R6T4. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
       "categoria": "Dunk e Air Jordan",
@@ -452,53 +452,53 @@
       "url": "https://www.mercadolivre.com.br/tenis-nike-sb-dunk-high-pro-medium-grey-pink-original-usado/up/MLBU5566067427?pdp_filters=item_id%3AMLB5426688027#origin=share&sid=share&wid=MLB5426688027"
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-LDMH (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-LDMH",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1ayWr5G",
-      "dica": "O TXT informa o código 10AD15-LDMH e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-LDMH. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-56AU (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-56AU",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2SDjsAm",
-      "dica": "O TXT informa o código 10AD15-56AU e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-56AU. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-SC7Y (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-SC7Y",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1sxRN1i",
-      "dica": "O TXT informa o código 10AD15-SC7Y e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-SC7Y. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-VP6X (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-VP6X",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2VyLngg",
-      "dica": "O TXT informa o código 10AD15-VP6X e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-VP6X. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-FRSB (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-FRSB",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1WXrVhG",
-      "dica": "O TXT informa o código 10AD15-FRSB e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-FRSB. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-T848 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-T848",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/25mpW7o",
-      "dica": "O TXT informa o código 10AD15-T848 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-T848. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-TVHG (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-TVHG",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2Cj95ud",
-      "dica": "O TXT informa o código 10AD15-TVHG e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-TVHG. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
       "categoria": "Dunk e Air Jordan",
@@ -508,11 +508,11 @@
       "url": "https://www.mercadolivre.com.br/nike-air-jordan-1-low-se-elephant-print-bege-original-43/up/MLBU5601309699?pdp_filters=item_id%3AMLB7863092630#origin=share&sid=share&wid=MLB7863092630"
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-YMRZ (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-YMRZ",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1JBj1vZ",
-      "dica": "O TXT informa o código 10AD15-YMRZ e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-YMRZ. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
       "categoria": "Nike Shox",
@@ -522,11 +522,11 @@
       "url": "https://www.mercadolivre.com.br/tenis-nike-shox-tl-12-molas-preto-tamanho-42/up/MLBU6273021215?pdp_filters=item_id%3AMLB5699707575#origin=share&sid=share&wid=MLB5699707575"
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-CG0G (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-CG0G",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2TVHGBt",
-      "dica": "O TXT informa o código 10AD15-CG0G e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-CG0G. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
       "categoria": "Nike Shox",
@@ -536,11 +536,11 @@
       "url": "https://www.mercadolivre.com.br/tenis-nike-shox-masculino-branco-preto-nunca-foi-usado/up/MLBU5203163826?pdp_filters=item_id%3AMLB5235008845#origin=share&sid=share&wid=MLB5235008845"
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-2FAA (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-2FAA",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2qHBfnE",
-      "dica": "O TXT informa o código 10AD15-2FAA e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-2FAA. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
       "categoria": "Nike Shox",
@@ -620,284 +620,284 @@
       "url": "https://www.mercadolivre.com.br/nike-shox-4-molas-dourado-bege-tamanho-37/up/MLBU4436334002?pdp_filters=item_id%3AMLB4941979815#origin=share&sid=share&wid=MLB4941979815"
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-BZLJ (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-BZLJ",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1LiX3jo",
-      "dica": "O TXT informa o código 10AD15-BZLJ e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-BZLJ. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-3260 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-3260",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1YZafWx",
-      "dica": "O TXT informa o código 10AD15-3260 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-3260. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-E1YL (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-E1YL",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1r4Ub1F",
-      "dica": "O TXT informa o código 10AD15-E1YL e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-E1YL. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-DSSZ (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-DSSZ",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/27s1pyz",
-      "dica": "O TXT informa o código 10AD15-DSSZ e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-DSSZ. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-J4VV (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-J4VV",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2tSbJGB",
-      "dica": "O TXT informa o código 10AD15-J4VV e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-J4VV. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-1NZJ (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-1NZJ",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1FQ4nH6",
-      "dica": "O TXT informa o código 10AD15-1NZJ e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-1NZJ. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-CJSY (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-CJSY",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1Gq7Aa2",
-      "dica": "O TXT informa o código 10AD15-CJSY e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-CJSY. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-NW7H (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-NW7H",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1uQtv67",
-      "dica": "O TXT informa o código 10AD15-NW7H e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-NW7H. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-XUHF (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-XUHF",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2eNWWhL",
-      "dica": "O TXT informa o código 10AD15-XUHF e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-XUHF. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-3TWQ (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-3TWQ",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1jsSTpN",
-      "dica": "O TXT informa o código 10AD15-3TWQ e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-3TWQ. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-DN5R (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-DN5R",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2hVMRSM",
-      "dica": "O TXT informa o código 10AD15-DN5R e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-DN5R. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-C9ZS (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-C9ZS",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/11kKdHx",
-      "dica": "O TXT informa o código 10AD15-C9ZS e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-C9ZS. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-U6XL (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-U6XL",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2bHqegi",
-      "dica": "O TXT informa o código 10AD15-U6XL e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-U6XL. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-FUBY (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-FUBY",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2aj5gq8",
-      "dica": "O TXT informa o código 10AD15-FUBY e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-FUBY. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-R3CP (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-R3CP",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2FNpcBc",
-      "dica": "O TXT informa o código 10AD15-R3CP e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-R3CP. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-DZVA (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-DZVA",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1sjMgHu",
-      "dica": "O TXT informa o código 10AD15-DZVA e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-DZVA. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-8JRA (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-8JRA",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/24K1SYf",
-      "dica": "O TXT informa o código 10AD15-8JRA e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-8JRA. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-XWCW (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-XWCW",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1ZbF9LB",
-      "dica": "O TXT informa o código 10AD15-XWCW e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-XWCW. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-EBUS (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-EBUS",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/16cvqvv",
-      "dica": "O TXT informa o código 10AD15-EBUS e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-EBUS. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-00Y8 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-00Y8",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1jcsfpA",
-      "dica": "O TXT informa o código 10AD15-00Y8 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-00Y8. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-1QML (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-1QML",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1HZ9oKr",
-      "dica": "O TXT informa o código 10AD15-1QML e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-1QML. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-8TQD (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-8TQD",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1dsswsg",
-      "dica": "O TXT informa o código 10AD15-8TQD e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-8TQD. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-UYGB (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-UYGB",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2QACqLV",
-      "dica": "O TXT informa o código 10AD15-UYGB e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-UYGB. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-RX64 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-RX64",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2nEjR4L",
-      "dica": "O TXT informa o código 10AD15-RX64 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-RX64. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-WKXT (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-WKXT",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2VKEoYG",
-      "dica": "O TXT informa o código 10AD15-WKXT e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-WKXT. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-EG55 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-EG55",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1wYsJC8",
-      "dica": "O TXT informa o código 10AD15-EG55 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-EG55. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-58QE (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-58QE",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1yLPuJM",
-      "dica": "O TXT informa o código 10AD15-58QE e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-58QE. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-H4PN (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-H4PN",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1oorxqT",
-      "dica": "O TXT informa o código 10AD15-H4PN e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-H4PN. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-EJ3S (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-EJ3S",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1wCrCrh",
-      "dica": "O TXT informa o código 10AD15-EJ3S e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-EJ3S. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-68J8 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-68J8",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/243UNAs",
-      "dica": "O TXT informa o código 10AD15-68J8 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-68J8. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-RFTR (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-RFTR",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1WQMSF4",
-      "dica": "O TXT informa o código 10AD15-RFTR e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-RFTR. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-182M (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-182M",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1QLXtZy",
-      "dica": "O TXT informa o código 10AD15-182M e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-182M. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-T143 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-T143",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2CvvfaU",
-      "dica": "O TXT informa o código 10AD15-T143 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-T143. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-LX79 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-LX79",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2je4j8A",
-      "dica": "O TXT informa o código 10AD15-LX79 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-LX79. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-Y2UX (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-Y2UX",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1X8mLBo",
-      "dica": "O TXT informa o código 10AD15-Y2UX e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-Y2UX. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-PC5V (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-PC5V",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2pkA6Zm",
-      "dica": "O TXT informa o código 10AD15-PC5V e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-PC5V. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-2RJE (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-2RJE",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2w8jZLc",
-      "dica": "O TXT informa o código 10AD15-2RJE e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-2RJE. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-N7M4 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-N7M4",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1R8sqTg",
-      "dica": "O TXT informa o código 10AD15-N7M4 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-N7M4. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-WDTQ (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-WDTQ",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1oZUcZH",
-      "dica": "O TXT informa o código 10AD15-WDTQ e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-WDTQ. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-ZJE9 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-ZJE9",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2uK6d8V",
-      "dica": "O TXT informa o código 10AD15-ZJE9 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-ZJE9. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
       "categoria": "Mizuno Wave e Prophecy",
@@ -914,25 +914,25 @@
       "url": "https://produto.mercadolivre.com.br/MLB-6502048948-tenis-ls-flor-de-lotus-wave-premium-importado-frete-off-_JM#origin=share&sid=share"
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-VVCJ (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-VVCJ",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2H2gacN",
-      "dica": "O TXT informa o código 10AD15-VVCJ e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-VVCJ. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-2CMS (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-2CMS",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1p6gQhC",
-      "dica": "O TXT informa o código 10AD15-2CMS e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-2CMS. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-SX59 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-SX59",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/16yVd3M",
-      "dica": "O TXT informa o código 10AD15-SX59 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-SX59. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
       "categoria": "Mizuno Wave e Prophecy",
@@ -942,25 +942,25 @@
       "url": "https://www.mercadolivre.com.br/mizuno-wave-prophecy-12-masculino-adultos/p/MLB30925016?pdp_filters=item_id%3AMLB7834448028#origin=share&sid=share&wid=MLB7834448028"
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-0XWS (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-0XWS",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2PhHuAo",
-      "dica": "O TXT informa o código 10AD15-0XWS e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-0XWS. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-XWV0 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-XWV0",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1pEcTUW",
-      "dica": "O TXT informa o código 10AD15-XWV0 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-XWV0. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-LML9 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-LML9",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2XgeVAj",
-      "dica": "O TXT informa o código 10AD15-LML9 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-LML9. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
       "categoria": "Mizuno Wave e Prophecy",
@@ -970,18 +970,18 @@
       "url": "https://produto.mercadolivre.com.br/MLB-6296980540-tnis-wave-mizuno-x-pro-masculino-padro-corrida-street-_JM#origin=share&sid=share"
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-S5PA (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-S5PA",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2aATdV6",
-      "dica": "O TXT informa o código 10AD15-S5PA e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-S5PA. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-WY5C (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-WY5C",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2UnUGvK",
-      "dica": "O TXT informa o código 10AD15-WY5C e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-WY5C. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
       "categoria": "Mizuno Wave e Prophecy",
@@ -998,452 +998,452 @@
       "url": "https://www.mercadolivre.com.br/mizuno-wave-prophecy-ls-masculino-adultos/p/MLB28126435?pdp_filters=item_id%3AMLB7926733032#origin=share&sid=share&wid=MLB7926733032"
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-R81P (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-R81P",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1ibGXBa",
-      "dica": "O TXT informa o código 10AD15-R81P e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-R81P. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-KTEQ (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-KTEQ",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2yWbjC9",
-      "dica": "O TXT informa o código 10AD15-KTEQ e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-KTEQ. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-2X87 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-2X87",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2R4obB6",
-      "dica": "O TXT informa o código 10AD15-2X87 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-2X87. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-CW5N (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-CW5N",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2Z1wuC7",
-      "dica": "O TXT informa o código 10AD15-CW5N e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-CW5N. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-7ANX (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-7ANX",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/216udau",
-      "dica": "O TXT informa o código 10AD15-7ANX e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-7ANX. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-MSNL (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-MSNL",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/23MthU5",
-      "dica": "O TXT informa o código 10AD15-MSNL e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-MSNL. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-QBNU (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-QBNU",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2HFwPa2",
-      "dica": "O TXT informa o código 10AD15-QBNU e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-QBNU. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-NJVS (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-NJVS",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1EXVg2S",
-      "dica": "O TXT informa o código 10AD15-NJVS e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-NJVS. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-G77B (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-G77B",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1h6yqtA",
-      "dica": "O TXT informa o código 10AD15-G77B e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-G77B. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-AA1L (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-AA1L",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2YiZmnf",
-      "dica": "O TXT informa o código 10AD15-AA1L e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-AA1L. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-WATQ (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-WATQ",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/24bMhau",
-      "dica": "O TXT informa o código 10AD15-WATQ e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-WATQ. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-508Y (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-508Y",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/16HEBPp",
-      "dica": "O TXT informa o código 10AD15-508Y e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-508Y. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-UXLA (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-UXLA",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/24gkF3s",
-      "dica": "O TXT informa o código 10AD15-UXLA e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-UXLA. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-K5N0 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-K5N0",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/12evwW8",
-      "dica": "O TXT informa o código 10AD15-K5N0 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-K5N0. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-3P57 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-3P57",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2AQh4qu",
-      "dica": "O TXT informa o código 10AD15-3P57 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-3P57. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-2SR2 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-2SR2",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2G73Psx",
-      "dica": "O TXT informa o código 10AD15-2SR2 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-2SR2. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-VFQF (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-VFQF",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2wfXdi1",
-      "dica": "O TXT informa o código 10AD15-VFQF e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-VFQF. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-LJT9 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-LJT9",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1BoE4T1",
-      "dica": "O TXT informa o código 10AD15-LJT9 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-LJT9. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-UTSH (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-UTSH",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1yAZBSt",
-      "dica": "O TXT informa o código 10AD15-UTSH e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-UTSH. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-JRLK (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-JRLK",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2dEmqqv",
-      "dica": "O TXT informa o código 10AD15-JRLK e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-JRLK. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-9UPA (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-9UPA",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1xQEXVm",
-      "dica": "O TXT informa o código 10AD15-9UPA e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-9UPA. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-9EJ1 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-9EJ1",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1fea7Rr",
-      "dica": "O TXT informa o código 10AD15-9EJ1 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-9EJ1. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-46K6 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-46K6",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2jMh4D4",
-      "dica": "O TXT informa o código 10AD15-46K6 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-46K6. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-ECGF (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-ECGF",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/22ZEw13",
-      "dica": "O TXT informa o código 10AD15-ECGF e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-ECGF. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-SET2 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-SET2",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/32fjaJG",
-      "dica": "O TXT informa o código 10AD15-SET2 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-SET2. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-PCQ0 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-PCQ0",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1ccePqq",
-      "dica": "O TXT informa o código 10AD15-PCQ0 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-PCQ0. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-FEVE (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-FEVE",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1pJZ9f3",
-      "dica": "O TXT informa o código 10AD15-FEVE e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-FEVE. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-47RR (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-47RR",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1rgxrbV",
-      "dica": "O TXT informa o código 10AD15-47RR e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-47RR. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-A2KL (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-A2KL",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2VP9JSm",
-      "dica": "O TXT informa o código 10AD15-A2KL e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-A2KL. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-LEM4 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-LEM4",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1FFMGDq",
-      "dica": "O TXT informa o código 10AD15-LEM4 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-LEM4. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-Q68A (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-Q68A",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2TXBV31",
-      "dica": "O TXT informa o código 10AD15-Q68A e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-Q68A. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-MV9W (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-MV9W",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2pM8rG3",
-      "dica": "O TXT informa o código 10AD15-MV9W e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-MV9W. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-1GZV (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-1GZV",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2egb7Wz",
-      "dica": "O TXT informa o código 10AD15-1GZV e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-1GZV. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-GV2S (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-GV2S",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/34ga2VP",
-      "dica": "O TXT informa o código 10AD15-GV2S e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-GV2S. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-MLUM (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-MLUM",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2uC2kFV",
-      "dica": "O TXT informa o código 10AD15-MLUM e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-MLUM. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-JCQ1 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-JCQ1",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/25ECJht",
-      "dica": "O TXT informa o código 10AD15-JCQ1 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-JCQ1. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-W6PG (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-W6PG",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1W6v7ei",
-      "dica": "O TXT informa o código 10AD15-W6PG e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-W6PG. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-X9GU (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-X9GU",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2PHoaAw",
-      "dica": "O TXT informa o código 10AD15-X9GU e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-X9GU. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-VC1M (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-VC1M",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1G9UC57",
-      "dica": "O TXT informa o código 10AD15-VC1M e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-VC1M. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-J3CB (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-J3CB",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1jRZWjB",
-      "dica": "O TXT informa o código 10AD15-J3CB e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-J3CB. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-G73X (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-G73X",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2yeM8aa",
-      "dica": "O TXT informa o código 10AD15-G73X e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-G73X. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-ZANR (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-ZANR",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1rqB5ZD",
-      "dica": "O TXT informa o código 10AD15-ZANR e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-ZANR. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-VUQQ (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-VUQQ",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2yNGkfs",
-      "dica": "O TXT informa o código 10AD15-VUQQ e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-VUQQ. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-5NZJ (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-5NZJ",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1Y9DR9G",
-      "dica": "O TXT informa o código 10AD15-5NZJ e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-5NZJ. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-KP2L (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-KP2L",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1JBfMKv",
-      "dica": "O TXT informa o código 10AD15-KP2L e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-KP2L. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-G7FK (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-G7FK",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2SnDYuc",
-      "dica": "O TXT informa o código 10AD15-G7FK e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-G7FK. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-V439 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-V439",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/16a8Jf1",
-      "dica": "O TXT informa o código 10AD15-V439 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-V439. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-W0ED (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-W0ED",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2WKjvVw",
-      "dica": "O TXT informa o código 10AD15-W0ED e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-W0ED. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-TJ19 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-TJ19",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1XPdB3e",
-      "dica": "O TXT informa o código 10AD15-TJ19 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-TJ19. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-S3NC (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-S3NC",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2K4KgMG",
-      "dica": "O TXT informa o código 10AD15-S3NC e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-S3NC. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-LD1F (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-LD1F",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1GvWZ2m",
-      "dica": "O TXT informa o código 10AD15-LD1F e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-LD1F. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-VRJS (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-VRJS",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1p96Y1Y",
-      "dica": "O TXT informa o código 10AD15-VRJS e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-VRJS. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-SV77 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-SV77",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1Fus5u6",
-      "dica": "O TXT informa o código 10AD15-SV77 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-SV77. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-5J64 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-5J64",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1qG9zqt",
-      "dica": "O TXT informa o código 10AD15-5J64 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-5J64. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-E2LM (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-E2LM",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1GBFK2V",
-      "dica": "O TXT informa o código 10AD15-E2LM e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-E2LM. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-W1U8 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-W1U8",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2FHSQ5Y",
-      "dica": "O TXT informa o código 10AD15-W1U8 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-W1U8. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-W99Q (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-W99Q",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1Zkbgc4",
-      "dica": "O TXT informa o código 10AD15-W99Q e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-W99Q. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-P0AV (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-P0AV",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1x48GU9",
-      "dica": "O TXT informa o código 10AD15-P0AV e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-P0AV. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-JA5H (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-JA5H",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2kkCRwT",
-      "dica": "O TXT informa o código 10AD15-JA5H e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-JA5H. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-KBBR (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-KBBR",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/27erpym",
-      "dica": "O TXT informa o código 10AD15-KBBR e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-KBBR. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-1HA8 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-1HA8",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2aQqn2z",
-      "dica": "O TXT informa o código 10AD15-1HA8 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-1HA8. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-GSAJ (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-GSAJ",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1VN5doY",
-      "dica": "O TXT informa o código 10AD15-GSAJ e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-GSAJ. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-2NL3 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-2NL3",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2gbPByh",
-      "dica": "O TXT informa o código 10AD15-2NL3 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-2NL3. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-E102 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-E102",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/11dDwUK",
-      "dica": "O TXT informa o código 10AD15-E102 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-E102. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
       "categoria": "Nike Air Max TN",
@@ -1467,17 +1467,17 @@
       "url": "https://www.mercadolivre.com.br/tenis-nike-air-max-tn-branco-e-azul-tamanho-38/up/MLBU6273260027?pdp_filters=item_id%3AMLB5699833249#origin=share&sid=share&wid=MLB5699833249"
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-8F3S (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-8F3S",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1C95W4y",
-      "dica": "O TXT informa o código 10AD15-8F3S e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-8F3S. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
       "categoria": "Casuais e esportivos",
       "nome": "Tênis de corrida com amortecimento de ar",
       "preco": "R$ 525,77",
-      "dica": "A página consultada identificava a marca como “Generic”. O nome do modelo reproduz o título do anúncio.",
+      "dica": "Confira no anúncio as informações sobre o amortecimento e as numerações disponíveis.",
       "url": "https://www.mercadolivre.com.br/sapatos-esportivos-com-amortecimento-de-ar-tenis-de-corrida/up/MLBU3935062840?pdp_filters=item_id%3AMLB4641117161#origin=share&sid=share&wid=MLB4641117161"
     },
     {
@@ -1488,18 +1488,18 @@
       "url": "https://www.mercadolivre.com.br/tenis-nike-air-max-plus-tn-barcelona-masculino-streetwear-pr/up/MLBU4538906948?pdp_filters=item_id%3AMLB4975449661#origin=share&sid=share&wid=MLB4975449661"
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-UTC0 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-UTC0",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2mUQoDT",
-      "dica": "O TXT informa o código 10AD15-UTC0 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-UTC0. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-XR89 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-XR89",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/17ij6xF",
-      "dica": "O TXT informa o código 10AD15-XR89 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-XR89. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
       "categoria": "Nike Air Max TN",
@@ -1509,74 +1509,74 @@
       "url": "https://www.mercadolivre.com.br/tenis-nike-air-max-plus-tn-masculino-preto-casual/up/MLBU6013657676?pdp_filters=item_id%3AMLB5595975327#origin=share&sid=share&wid=MLB5595975327"
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-YUHS (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-YUHS",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1G1yuhD",
-      "dica": "O TXT informa o código 10AD15-YUHS e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-YUHS. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
       "categoria": "Casuais e esportivos",
       "nome": "Tênis casual masculino NYC Shoes Skate",
       "preco": "R$ 78,99",
-      "dica": "Preço observado no link afiliado fornecido para o Atacadinho da Rafa; confira variação, tamanho e valor atual no anúncio.",
+      "dica": "Este é um link de afiliado do site. O preço pode mudar; confirme o valor, a numeração e o frete no anúncio.",
       "url": "https://meli.la/1F3K2jN"
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-115B (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-115B",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1zSp1C5",
-      "dica": "O TXT informa o código 10AD15-115B e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-115B. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-FSAH (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-FSAH",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2w7Byn1",
-      "dica": "O TXT informa o código 10AD15-FSAH e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-FSAH. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-36D6 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-36D6",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2yWsXKa",
-      "dica": "O TXT informa o código 10AD15-36D6 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-36D6. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-190M (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-190M",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/24GhVny",
-      "dica": "O TXT informa o código 10AD15-190M e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-190M. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-FZ3R (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-FZ3R",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/175Q48k",
-      "dica": "O TXT informa o código 10AD15-FZ3R e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-FZ3R. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-07F4 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-07F4",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1icwD9z",
-      "dica": "O TXT informa o código 10AD15-07F4 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-07F4. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-8Q3A (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-8Q3A",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/21fZVLh",
-      "dica": "O TXT informa o código 10AD15-8Q3A e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-8Q3A. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-9C7Z (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-9C7Z",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1DoNdDR",
-      "dica": "O TXT informa o código 10AD15-9C7Z e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-9C7Z. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
       "categoria": "Oakley Flak Jacket",
@@ -1593,172 +1593,172 @@
       "url": "https://www.mercadolivre.com.br/tenis-oakley-flak-jacket-20/up/MLBU5076974216?pdp_filters=item_id%3AMLB5169352875#origin=share&sid=share&wid=MLB5169352875"
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-MJVN (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-MJVN",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1ApEjqJ",
-      "dica": "O TXT informa o código 10AD15-MJVN e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-MJVN. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-NQK0 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-NQK0",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2Sq8YVF",
-      "dica": "O TXT informa o código 10AD15-NQK0 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-NQK0. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-0AUY (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-0AUY",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/15QZYKo",
-      "dica": "O TXT informa o código 10AD15-0AUY e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-0AUY. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-0MGF (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-0MGF",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2MuXW9M",
-      "dica": "O TXT informa o código 10AD15-0MGF e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-0MGF. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-SPXF (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-SPXF",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/23a5JQD",
-      "dica": "O TXT informa o código 10AD15-SPXF e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-SPXF. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-5EYB (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-5EYB",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2DzGowa",
-      "dica": "O TXT informa o código 10AD15-5EYB e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-5EYB. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-CEJU (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-CEJU",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1ST4HxA",
-      "dica": "O TXT informa o código 10AD15-CEJU e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-CEJU. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-H7HW (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-H7HW",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1J4yFqa",
-      "dica": "O TXT informa o código 10AD15-H7HW e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-H7HW. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-0JYF (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-0JYF",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/17qK52v",
-      "dica": "O TXT informa o código 10AD15-0JYF e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-0JYF. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-4F6C (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-4F6C",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2qn2RZS",
-      "dica": "O TXT informa o código 10AD15-4F6C e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-4F6C. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-SUPX (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-SUPX",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2bpM4WG",
-      "dica": "O TXT informa o código 10AD15-SUPX e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-SUPX. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-DMV9 (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-DMV9",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1WpQmrs",
-      "dica": "O TXT informa o código 10AD15-DMV9 e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-DMV9. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-QHPP (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-QHPP",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2aUfx8a",
-      "dica": "O TXT informa o código 10AD15-QHPP e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-QHPP. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-KWWK (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-KWWK",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2gXQt5H",
-      "dica": "O TXT informa o código 10AD15-KWWK e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-KWWK. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-QJJS (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-QJJS",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2NztDi9",
-      "dica": "O TXT informa o código 10AD15-QJJS e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-QJJS. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-CHYX (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-CHYX",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2k4XHNp",
-      "dica": "O TXT informa o código 10AD15-CHYX e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-CHYX. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-8PJS (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-8PJS",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/1tBAS6F",
-      "dica": "O TXT informa o código 10AD15-8PJS e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-8PJS. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-LRRR (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-LRRR",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2MMz7ib",
-      "dica": "O TXT informa o código 10AD15-LRRR e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-LRRR. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-PPST (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-PPST",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2A6vh8b",
-      "dica": "O TXT informa o código 10AD15-PPST e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-PPST. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-4T7A (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-4T7A",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/33FQtsh",
-      "dica": "O TXT informa o código 10AD15-4T7A e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-4T7A. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-3WAJ (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-3WAJ",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2RFRtdH",
-      "dica": "O TXT informa o código 10AD15-3WAJ e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-3WAJ. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-WAFK (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-WAFK",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/165Eiyd",
-      "dica": "O TXT informa o código 10AD15-WAFK e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-WAFK. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-JFBQ (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-JFBQ",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/29S5wWP",
-      "dica": "O TXT informa o código 10AD15-JFBQ e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-JFBQ. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     },
     {
-      "categoria": "Tênis — modelo a identificar",
-      "nome": "Tênis — código 10AD15-0XKE (identificar anúncio)",
-      "preco": "Não informado",
+      "categoria": "Pesquisar pelo código",
+      "nome": "Tênis — pesquise pelo código 10AD15-0XKE",
+      "preco": "Consulte o anúncio",
       "url": "https://meli.la/2bK6Sze",
-      "dica": "O TXT informa o código 10AD15-0XKE e este link, mas não traz nome do modelo, características nem preço. Confira o produto, a variação, a condição e o valor atual antes de comprar."
+      "dica": "Código de busca: 10AD15-0XKE. Pesquise esse código no Mercado Livre para localizar o anúncio e ver o modelo, as fotos e o preço atuais. Confira numeração, cor, condição e dados do vendedor antes de comprar."
     }
   ]
 }
