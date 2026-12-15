@@ -1,0 +1,48 @@
+# Consulta de preços — 15/12/2026
+
+Valores observados nas páginas dos anúncios do Mercado Livre em 15/12/2026. Os preços podem mudar por vendedor, cor, tamanho, condição, estoque, frete e promoções. Os links e nomes abaixo identificam anúncios, não autenticam marca ou procedência.
+
+| # | Nome do anúncio usado no post | Preço visto | Página consultada |
+|---:|---|---:|---|
+| 1 | Tênis Nike Shox TL 12 Molas preto, 42 | R$ 230,00 | [Abrir anúncio](https://www.mercadolivre.com.br/tenis-nike-shox-tl-12-molas-preto-tamanho-42/up/MLBU6273021215?pdp_filters=item_id%3AMLB5699707575#origin=share&sid=share&wid=MLB5699707575) |
+| 2 | Tênis Nike Shox masculino branco e preto, anunciado como nunca usado | R$ 750,00 | [Abrir anúncio](https://www.mercadolivre.com.br/tenis-nike-shox-masculino-branco-preto-nunca-foi-usado/up/MLBU5203163826?pdp_filters=item_id%3AMLB5235008845#origin=share&sid=share&wid=MLB5235008845) |
+| 3 | Tênis Nike Shox R4 masculino casual branco | R$ 950,00 | [Abrir anúncio](https://www.mercadolivre.com.br/tenis-nike-shox-r4-masculino-casual-branco-original/up/MLBU5362256184?pdp_filters=item_id%3AMLB5318137337#origin=share&sid=share&wid=MLB5318137337) |
+| 4 | Tênis Nike Shox TL 12 Molas branco, 42 | R$ 230,00 | [Abrir anúncio](https://www.mercadolivre.com.br/tenis-nike-shox-tl-12-molas-branco-tamanho-42/up/MLBU6244530994?pdp_filters=item_id%3AMLB5673018123#origin=share&sid=share&wid=MLB5673018123) |
+| 5 | Tênis Nike Shox 12 Molas masculino vermelho e branco | R$ 350,00 | [Abrir anúncio](https://www.mercadolivre.com.br/tenis-nike-shox-12-molas-masculino-vermelho-branco-original/up/MLBU3986735950?pdp_filters=item_id%3AMLB6802861330#origin=share&sid=share&wid=MLB6802861330) |
+| 6 | Tênis Nike Shox TL 12 Molas | R$ 1.350,00 | [Abrir anúncio](https://www.mercadolivre.com.br/nike-shox-tl-12-molas/up/MLBU6081904098?pdp_filters=item_id%3AMLB5622076303#origin=share&sid=share&wid=MLB5622076303) |
+| 7 | Tênis Nike Shox 12 Molas masculino preto e vermelho | R$ 1.399,00 | [Abrir anúncio](https://www.mercadolivre.com.br/tenis-nike-shox-12-molas-masculino-pretovermelho/up/MLBU5898722455?pdp_filters=item_id%3AMLB5574250473#origin=share&sid=share&wid=MLB5574250473) |
+| 8 | Tênis Nike Shox R4 | R$ 1.100,00 | [Abrir anúncio](https://www.mercadolivre.com.br/nike-shox-r4-original/up/MLBU5689249772?pdp_filters=item_id%3AMLB5458671469#origin=share&sid=share&wid=MLB5458671469) |
+| 9 | Tênis Nike Shox TL 12 Molas feminino preto e rosa | R$ 700,00 | [Abrir anúncio](https://www.mercadolivre.com.br/tenis-nike-shox-tl-12-molas-feminino-preto-e-rosa/up/MLBU5965758699?pdp_filters=item_id%3AMLB5599213835#origin=share&sid=share&wid=MLB5599213835) |
+| 10 | Tênis Nike Shox feminino vinho | R$ 795,00 | [Abrir anúncio](https://www.mercadolivre.com.br/tenis-nike-shox-feminino-na-cor-vinho/up/MLBU4324377174?pdp_filters=item_id%3AMLB4893415293#origin=share&sid=share&wid=MLB4893415293) |
+| 11 | Tênis Nike Shox TL IB7670-001 azul e amarelo | R$ 1.980,00 | [Abrir anúncio](https://www.mercadolivre.com.br/nike-shox-tl-ib7670001-azul-amarelo/up/MLBU3522573337?pdp_filters=item_id%3AMLB5878892692#origin=share&sid=share&wid=MLB5878892692) |
+| 12 | Tênis Nike x Neymar Jr. Shox Watermelon (São Paulo Markets) | R$ 1.249,79 | [Abrir anúncio](https://www.mercadolivre.com.br/nike-x-neymar-jr-shox--watermelonsao-paulo-markets/up/MLBU5458076864?pdp_filters=item_id%3AMLB5360172117#origin=share&sid=share&wid=MLB5360172117) |
+| 13 | Tênis Nike Shox 4 Molas dourado e bege, 37 | R$ 999,00 | [Abrir anúncio](https://www.mercadolivre.com.br/nike-shox-4-molas-dourado-bege-tamanho-37/up/MLBU4436334002?pdp_filters=item_id%3AMLB4941979815#origin=share&sid=share&wid=MLB4941979815) |
+| 14 | Tênis Nike Air Max Plus TN University Blue, 38 a 43, com caixa | R$ 529,90 | [Abrir anúncio](https://www.mercadolivre.com.br/tenis-nike-air-max-plus-tn-university-blue-38-a-43-caixa/up/MLBU6114410511?pdp_filters=item_id%3AMLB5649933375#origin=share&sid=share&wid=MLB5649933375) |
+| 15 | Tênis Nike Air Max Plus TN Killer Whale, 38 a 43, com caixa | R$ 499,90 | [Abrir anúncio](https://www.mercadolivre.com.br/tenis-nike-air-max-plus-tn-killer-whale-38-a-43-caixa/up/MLBU6175779650?pdp_filters=item_id%3AMLB5699964119#origin=share&sid=share&wid=MLB5699964119) |
+| 16 | Tênis Nike Air Max TN branco e azul, 38 | R$ 350,00 | [Abrir anúncio](https://www.mercadolivre.com.br/tenis-nike-air-max-tn-branco-e-azul-tamanho-38/up/MLBU6273260027?pdp_filters=item_id%3AMLB5699833249#origin=share&sid=share&wid=MLB5699833249) |
+| 17 | Tênis Nike Air Max Plus TN Barcelona masculino streetwear | R$ 259,00 | [Abrir anúncio](https://www.mercadolivre.com.br/tenis-nike-air-max-plus-tn-barcelona-masculino-streetwear-pr/up/MLBU4538906948?pdp_filters=item_id%3AMLB4975449661#origin=share&sid=share&wid=MLB4975449661) |
+| 18 | Tênis Nike Air Max Plus TN masculino preto casual | R$ 340,00 | [Abrir anúncio](https://www.mercadolivre.com.br/tenis-nike-air-max-plus-tn-masculino-preto-casual/up/MLBU6013657676?pdp_filters=item_id%3AMLB5595975327#origin=share&sid=share&wid=MLB5595975327) |
+| 19 | Tênis Nike Dunk Court Purple masculino | R$ 450,00 | [Abrir anúncio](https://www.mercadolivre.com.br/tenis-nike-dunk-court-purple-masculino/up/MLBU6071480112?pdp_filters=item_id%3AMLB5618691551#origin=share&sid=share&wid=MLB5618691551) |
+| 20 | Tênis Nike SB Dunk High Pro Medium Grey/Pink, usado | R$ 459,90 | [Abrir anúncio](https://www.mercadolivre.com.br/tenis-nike-sb-dunk-high-pro-medium-grey-pink-original-usado/up/MLBU5566067427?pdp_filters=item_id%3AMLB5426688027#origin=share&sid=share&wid=MLB5426688027) |
+| 21 | Tênis Nike Air Jordan 1 Low SE Elephant Print bege, tamanho 43 | R$ 399,00 | [Abrir anúncio](https://www.mercadolivre.com.br/nike-air-jordan-1-low-se-elephant-print-bege-original-43/up/MLBU5601309699?pdp_filters=item_id%3AMLB7863092630#origin=share&sid=share&wid=MLB7863092630) |
+| 22 | Tênis Mizuno Prophecy 15 | R$ 700,00 | [Abrir anúncio](https://www.mercadolivre.com.br/mizuno-prophecy-15/up/MLBU6055468044?pdp_filters=item_id%3AMLB8055100496#origin=share&sid=share&wid=MLB8055100496) |
+| 23 | Tênis Mizuno Wave Prophecy 12 masculino adulto | R$ 500,00 | [Abrir anúncio](https://www.mercadolivre.com.br/mizuno-wave-prophecy-12-masculino-adultos/p/MLB30925016?pdp_filters=item_id%3AMLB7834448028#origin=share&sid=share&wid=MLB7834448028) |
+| 24 | Tênis Mizuno Wave X Pro masculino, corrida e street | R$ 799,00 | [Abrir anúncio](https://produto.mercadolivre.com.br/MLB-6296980540-tnis-wave-mizuno-x-pro-masculino-padro-corrida-street-_JM#origin=share&sid=share) |
+| 25 | Tênis Mizuno Wave Prophecy 13 masculino adulto | R$ 399,99 | [Abrir anúncio](https://www.mercadolivre.com.br/mizuno-wave-prophecy-13-masculino-adultos/p/MLB29082227?pdp_filters=item_id%3AMLB5865996866#origin=share&sid=share&wid=MLB5865996866) |
+| 26 | Tênis Mizuno Wave Prophecy LS masculino adulto | R$ 349,00 | [Abrir anúncio](https://www.mercadolivre.com.br/mizuno-wave-prophecy-ls-masculino-adultos/p/MLB28126435?pdp_filters=item_id%3AMLB7926733032#origin=share&sid=share&wid=MLB7926733032) |
+| 27 | Tênis Oakley Flak Jacket masculino preto | R$ 750,00 | [Abrir anúncio](https://www.mercadolivre.com.br/tenis-oakley-flak-jacket-preto-masculino-original-com-nota/up/MLBU3835400199?pdp_filters=item_id%3AMLB4525306245#origin=share&sid=share&wid=MLB4525306245) |
+| 28 | Tênis Oakley Flak Jacket 2.0 | R$ 950,00 | [Abrir anúncio](https://www.mercadolivre.com.br/tenis-oakley-flak-jacket-20/up/MLBU5076974216?pdp_filters=item_id%3AMLB5169352875#origin=share&sid=share&wid=MLB5169352875) |
+| 29 | Anúncio “Yeezy Boost 350 V2 ID4811” unissex | R$ 317,84 | [Abrir anúncio](https://www.mercadolivre.com.br/yeezyboost-350-v2-id4811sapatos-masculinos-e-femininos/up/MLBU4604902307?pdp_filters=item_id%3AMLB5010160009#origin=share&sid=share&wid=MLB5010160009) |
+| 30 | Anúncio: tênis respirável Pure 350 OG unissex | R$ 400,95 | [Abrir anúncio](https://produto.mercadolivre.com.br/MLB-5693459633-loja-autntica-novos-tnis-respiraveis-masculinos-e-femininos-pure-original-2026-de-350-og-_JM#origin=share&sid=share) |
+| 31 | Tênis casual masculino NYC Shoes Skate | R$ 78,99 | [Abrir anúncio](https://meli.la/1F3K2jN) |
+| 32 | Tênis casual running unissex | R$ 321,78 | [Abrir anúncio](https://www.mercadolivre.com.br/zapatillas-deportivos-mujerhombre-tenis-casual-running/up/MLBU5272067761?pdp_filters=item_id%3AMLB5292760129#origin=share&sid=share&wid=MLB5292760129) |
+| 33 | Tênis esportivo AOB9 Estilo 4 unissex para corrida e uso casual, 38 EU | R$ 349,80 | [Abrir anúncio](https://www.mercadolivre.com.br/tenis-esportivos-femininomasculino-casual-corrida-aob9-estilo-4-lisa-lisa-38-eu/p/MLB2087380450?pdp_filters=item_id%3AMLB5691918737#origin=share&sid=share&wid=MLB5691918737) |
+| 34 | Tênis LS Flor de Lótus Wave Premium importado | R$ 420,00 | [Abrir anúncio](https://produto.mercadolivre.com.br/MLB-6502048948-tenis-ls-flor-de-lotus-wave-premium-importado-frete-off-_JM#origin=share&sid=share) |
+| 35 | Tênis de corrida com amortecimento de ar | R$ 525,77 | [Abrir anúncio](https://www.mercadolivre.com.br/sapatos-esportivos-com-amortecimento-de-ar-tenis-de-corrida/up/MLBU3935062840?pdp_filters=item_id%3AMLB4641117161#origin=share&sid=share&wid=MLB4641117161) |
+
+## Notas
+
+- Os títulos reproduzem os anúncios. Não foi realizada autenticação independente.
+- A página de NYC Shoes foi acessada pelo link afiliado `https://meli.la/1F3K2jN` e mostrou R$ 78,99.
+- Os outros produtos usam os URLs diretos dos anúncios do arquivo histórico.
+- Valores foram observados em consulta ao vivo em 15/12/2026 e devem ser atualizados antes de republicação posterior.
